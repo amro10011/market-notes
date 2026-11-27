@@ -1,5 +1,5 @@
 {
- "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped.",
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image.",
  "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
  "categoryId": "cookers",
  "products": [
@@ -873,6 +873,518 @@
    "name": "Men's Galaxy 7 Running Non-Football Low Shoes, Royal Blue/Cloud White/Dark Blue, 9 UK",
    "type": "sneaker",
    "image": "https://m.media-amazon.com/images/I/61O8XYd9plL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D25TMM4N",
+   "categoryId": "bags",
+   "id": "bag-kids-b0d25tmm4n",
+   "name": "Kids Backpack for Girls, Spacious School Bag with Adjustable Straps, Ergonomic Kindergarten Backpack for 4-8 Year Olds, Waterproof and Suitable for Laptops for Girls, purple., 42*28*17cm",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81rZAANwsML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BQHMJMXQ",
+   "categoryId": "bags",
+   "id": "bag-3-piece-b0bqhmjmxq",
+   "name": "3-Piece Backpack Set for Women and Men Laptop Backpack Shoulder Bag Small Pocket for Travel School Business Work College Fits up to 14.5 Inches",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61nfbwVKcML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DWXWJQ1D",
+   "categoryId": "bags",
+   "id": "bag-expandable-b0dwxwjq1d",
+   "name": "Expandable Backpack 26L, Waterproof 15.6-Inch Laptop Bag with USB Port, Anti-Theft, Multi-Pocket Lightweight Backpack for Men & Women, Ideal for Office, School, and Travel RAL5306- Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/41n1zS3QpTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BN495GCB",
+   "categoryId": "bags",
+   "id": "bag-handbag-b0bn495gcb",
+   "name": "Handbag And Shoulder Bag Crocodile With Prefect Design - Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61PFA-MoEdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FDC533SG",
+   "categoryId": "bags",
+   "id": "bag-smart-b0fdc533sg",
+   "name": "Smart School Backpack for Boys/Girls, 35L Waterproof Bag, Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/316Xg7s8DgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HC6YKP5X",
+   "categoryId": "bags",
+   "id": "bag-elegant-b0hc6ykp5x",
+   "name": "Elegant Women's Shoulder Bag - Mist Gray",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61+SY0PcBGL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGGKYLG6",
+   "categoryId": "bags",
+   "id": "bag-kids-b0hggkylg6",
+   "name": "Kids Backpack for Girls and Boys, Lightweight School Bag with Multiple Compartments, Front and Side Pockets, Padded Shoulder Straps, Water Resistant Bear Design Backpack-563",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71ZhAsnBNCL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGG5TC7Y",
+   "categoryId": "bags",
+   "id": "bag-bunny-b0hgg5tc7y",
+   "name": "Bunny Girls School Backpack Water-Resistant Lightweight Bookbag with Detachable Small Pouch, black (46x31x16 cm)476-black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71cEM1vqpbL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BQXJJ99Z",
+   "categoryId": "toys",
+   "id": "toy-tszcoo-b0bqxjj99z",
+   "name": "TSZCOO Scooters for Kids, 3 Wheel Scooter with LED Lights, Adjustable Devil Skates Outdoor Folding, Kids Scooter Toy Gift for Boys Girls 4-12 Years Old",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/517ofTQigpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F7T5V3KF",
+   "categoryId": "toys",
+   "id": "toy-tricycle-b0f7t5v3kf",
+   "name": "Tricycle for Kids, Baby Cycle with Light and Music, Kids Tricycle with Back Storage Basket & 3 Wheels, Baby Cycle Bike For 2 to 5 Years Boys Girls (Multi Color)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71Z-H+GC3qL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091NYCXQJ",
+   "categoryId": "toys",
+   "id": "toy-generic-b091nycxqj",
+   "name": "Generic Ride on Scooter for Children, Green, 2 Wheels, Adjustable Handlebar & Interactive Steering, 5 Years & Above",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61Ae8yOIzmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FK45DY3T",
+   "categoryId": "toys",
+   "id": "toy-3-b0fk45dy3t",
+   "name": "3 Wheel Scooter for Kids with Anti-Slip Deck, 3 in 1 Tricycle for Toddlers, Ride on Scooter Toys (Without Trolley Handle) BY HAPPY KIDDO (BLUE)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/41GBi9wklGL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D3CD78FX",
+   "categoryId": "toys",
+   "id": "toy-3-b0d3cd78fx",
+   "name": "3 Wheel Kick Scooter for Kids Boys Girls Adjustable Height PU Wheels Best Gifts for Children from 3 to 12 Year-Old(Blue, Pink)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61ZFcqt1zZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07DG3MF8F",
+   "categoryId": "toys",
+   "id": "toy-fast-b07dg3mf8f",
+   "name": "Fast 88 Kids/Adult Scooter With 3 Seconds Easy-Folding System, 220Lb Folding Adjustable Scooter With Disc Brake And 200Mm Large Wheels (Multi Color)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61vKxGDATqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GF2MVXP1",
+   "categoryId": "toys",
+   "id": "toy-smart-b0gf2mvxp1",
+   "name": "SMART FIT ®- 3 Wheel Scooter for Kids Kick Scooter with Anti-Slip Deck Kids Tricycle 3 in 1 Toddler Balance Bike Scooter Ride On Toys (Blue) - 6222305608574",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/41yV70xByeL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BCMTZT3P",
+   "categoryId": "toys",
+   "id": "toy-megawheels-b0bcmtzt3p",
+   "name": "MEGAWHEELS 3 Wheel Kids Scooter Kick Scooter with Anti-Slip Deck Kids Tricycle 3 in 1 Balance Bike for Children's Best Gift Toddler",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/31AaIAOdxfL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DLFNTG7P",
+   "categoryId": "toys",
+   "id": "toy-lc-b0dlfntg7p",
+   "name": "LC Happy Kiddo Scooters for Kids - Aluminum 3 Wheel Glider, Adjustable Handlebar Height, Lean 2 Turn Wheels, Step 4 Brake, Toddlers Training Toy for Boys & Girls - Red",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51odAEZMOWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09HKM6HN4",
+   "categoryId": "toys",
+   "id": "toy-coolbaby-b09hkm6hn4",
+   "name": "COOLBABY Kids Drifting Scooter 360 Degree Drift Car High Speed 3 Wheel Scooter Toy RIDE ON",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51J6xmW+UuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HFF6PZSH",
+   "categoryId": "toys",
+   "id": "toy-foldable-b0hff6pzsh",
+   "name": "Foldable Aluminum Hand and Metal Body 3B Wheels pink Scooter – 673 boy toys, girl toys, birthday gift, Christmas gift, growth, fun, for kids.",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/31Yg7zjAk6L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08FT9C317",
+   "categoryId": "toys",
+   "id": "toy-scooter-b08ft9c317",
+   "name": "Scooter for Kids 3 Wheel Mini Adjustable Height With Wide Deck Kick Scooter with LED Light Up Wheels for Children 3 to 12 Years Old (Black&Yellow)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61d7ts9GnKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H9HZBLW5",
+   "categoryId": "toys",
+   "id": "toy-kids-b0h9hzblw5",
+   "name": "Kids Bike Scooter 3 in 1 Adjustable Balance Bike with Durable Plastic Body for Boys Girls Item Code 1888 (Orange)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/412-JQrLqHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B071D4N4MM",
+   "categoryId": "fragrances",
+   "id": "frag-dunhill-b071d4n4mm",
+   "name": "Dunhill london icon racing green perfume for men - eau de parfum, 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61Jglvk3LdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00F9927SK",
+   "categoryId": "fragrances",
+   "id": "frag-colour-b00f9927sk",
+   "name": "Colour Me Pearl Edp For Women, Eau De Parfum, 100 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71ykq4lTN1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DJC76SM3",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0djc76sm3",
+   "name": "Emper Intimation Eau De Parfum For Men - 3.4 Fl.Oz | Long-Lasting Masculine Fragrance | Elegant New Packaging",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51pavtWrSlL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00EPJKFXE",
+   "categoryId": "fragrances",
+   "id": "frag-ajmal-b00epjkfxe",
+   "name": "Ajmal Perfumes NEUTERON EAU DE PARFUM 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61GbAMl1sqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09LLZ7WY2",
+   "categoryId": "fragrances",
+   "id": "frag-my-b09llz7wy2",
+   "name": "My Perfumes LAMSAT HARIR from ARABIYAT Eau De Parfum for Men and Women Long Lasting Arabian Perfume, 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71xhIwdNALL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G44CDY69",
+   "categoryId": "fragrances",
+   "id": "frag-zimaya-b0g44cdy69",
+   "name": "Zimaya Daiman Eden Pour Femme Eau De Parfum, 100Ml (3.4 Oz)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61PzI+85tUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B007SE4ZT8",
+   "categoryId": "fragrances",
+   "id": "frag-al-rehab-b007se4zt8",
+   "name": "Al-Rehab Sultan Eau De Parfum For Unisex 35ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41TqINJuNKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFW5ZMDP",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cfw5zmdp",
+   "name": "Maa Althahab Frutti N190 Gold Eau de Parfum Burberry Her for Women 50 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51Wwn9UCY9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFW2DMNT",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cfw2dmnt",
+   "name": "Maa Althahab Freshie R128 Lacoste White Eau de Parfum Gold Eau de Parfum for Men 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41YLcuYSVPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F4PK59MP",
+   "categoryId": "fragrances",
+   "id": "frag-my-b0f4pk59mp",
+   "name": "My Way - Perfume, Ego, Eau De Parfum For Men, Long Lasting Perfume Spray, 60ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/618tMQRQIFL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CZTTXDGW",
+   "categoryId": "fragrances",
+   "id": "frag-milestone-b0czttxdgw",
+   "name": "Milestone perfumes Safran Noir Eau De Parfum Unisex 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51YWI6CdI+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00B4TW48C",
+   "categoryId": "fragrances",
+   "id": "frag-geparlys-b00b4tw48c",
+   "name": "Geparlys Pure Sensual Perfume for women 100ml eau de parfum",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61DVLVQXf7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01LMNCBRI",
+   "categoryId": "fragrances",
+   "id": "frag-karen-b01lmncbri",
+   "name": "Karen Low Code 37 Perfume for women 100ml eau de parfum",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51GoFEBaIrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D11FXYZK",
+   "categoryId": "fragrances",
+   "id": "frag-milestone-b0d11fxyzk",
+   "name": "Milestone perfumes Mouj Gradens Eau De Parfum For Unisex 95ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/610P3vC5hNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GH19ZT6F",
+   "categoryId": "fragrances",
+   "id": "frag-horizon-perfumes-b0gh19zt6f",
+   "name": "Horizon.perfumes SpicePomb Extreme Eau de Parfum for Men, Sweet Tobacco Scent, 50 Milliliters",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71P7Bta25xL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091J6G7KZ",
+   "categoryId": "fragrances",
+   "id": "frag-bill-b091j6g7kz",
+   "name": "Bill Blass Amazing Pink Perfume for Women 100 ml Eau de Parfum",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61LhtyOB4oL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CVS2FXPH",
+   "categoryId": "fragrances",
+   "id": "frag-memwa-b0cvs2fxph",
+   "name": "Memwa Coco Memwa Long Lasting Perfume Fragrance Luxury Eau De Parfum EDP Perfume for Women",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51EiBseCbcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D2Y9FNNJ",
+   "categoryId": "fragrances",
+   "id": "frag-le-b0d2y9fnnj",
+   "name": "Le Bonheur Kayan Perfume For Unisex Eau De Parfum 100Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71s8Bi-SxnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D2Y9X8RY",
+   "categoryId": "fragrances",
+   "id": "frag-le-b0d2y9x8ry",
+   "name": "Le Bonheur Sapphire Rouge Perfume For Women Eau De Parfum 100Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61urhQEJirL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPYFR2YR",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cpyfr2yr",
+   "name": "Maa Al Thahab Unlimited 1 Eau De Parfum For Unisex 75 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61Vdrzt1byL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMNNC7C",
+   "categoryId": "fragrances",
+   "id": "frag-al-b0hhmnnc7c",
+   "name": "Al Dirgham Men Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81EfsNhePBL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMNYG3N",
+   "categoryId": "fragrances",
+   "id": "frag-wow-b0hhmnyg3n",
+   "name": "Wow For Women Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/8184m73PnQL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMTM8RM",
+   "categoryId": "fragrances",
+   "id": "frag-sugar-b0hhmtm8rm",
+   "name": "Sugar Pink For Women Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71cYLvZwQuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMPFNMC",
+   "categoryId": "fragrances",
+   "id": "frag-maya-b0hhmpfnmc",
+   "name": "Maya For Women Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81haz4wSl0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMVYGVM",
+   "categoryId": "fragrances",
+   "id": "frag-maya-b0hhmvygvm",
+   "name": "Maya Intense For Women Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81mOlgZu7vL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H14DGRX9",
+   "categoryId": "fragrances",
+   "id": "frag-al-rehab-b0h14dgrx9",
+   "name": "Al-Rehab Diala Eau De Parfum For Women 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/716wSgUx+5L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMVVB2Z",
+   "categoryId": "fragrances",
+   "id": "frag-imperial-b0hhmvvb2z",
+   "name": "Imperial For Unisex Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81A7wJ1MEZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FSSS4XN2",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0fsss4xn2",
+   "name": "Maa Althahab Ma Tuberose Grasse Elegant Floral Eau de Parfum for Women 75 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61hx0ezwO1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DMP64Z4N",
+   "categoryId": "fragrances",
+   "id": "frag-jean-b0dmp64z4n",
+   "name": "Jean Antoine Aura Addiction Eau De Parfum For Unisex 100 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71LjY-p-dQL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHN2QZMC",
+   "categoryId": "fragrances",
+   "id": "frag-mosul-b0hhn2qzmc",
+   "name": "Mosul Waadi For Women Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81FhdG3t9xL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GSMZ7M3G",
+   "categoryId": "clothes",
+   "id": "cloth-maniian-b0gsmz7m3g",
+   "name": "MANIIAN Women's Bodycon Cotton Cherry Print Slip Home Dress, White, V-Neck with Lace Trim, Spaghetti Strap, Mini Dress",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/61jPajX1RqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H6N1QNWN",
+   "categoryId": "clothes",
+   "id": "cloth-manikan-b0h6n1qnwn",
+   "name": "MANIKAN Women's Sleepshirt Blended Cotton Soft Material Mini Bodycon Dress White Spaghetti Strap with Cat Face Graphic Print Nightgown",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/616Ssee0tyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FKNFDS2C",
+   "categoryId": "clothes",
+   "id": "cloth-men-s-b0fknfds2c",
+   "name": "Men's Oversized Cotton T-Shirt, 100% Cotton, Comfortable Fit (Light Mint, XL)",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/71Iq808BLIL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CBZVFWMG",
+   "categoryId": "clothes",
+   "id": "cloth-women-s-b0cbzvfwmg",
+   "name": "Women's Oversized Cotton T-Shirt Dress, Fuchsia, 3XL/4XL",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/51G8qCXfn7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLZKM8B1",
+   "categoryId": "clothes",
+   "id": "cloth-women-s-b0hlzkm8b1",
+   "name": "Women's Cotton Long Dress – Comfortable for Daily and Outdoor Use with Breathable & Moisture Wicking",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/31j665wmo2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GXRZTCFJ",
+   "categoryId": "electronics",
+   "id": "bud-choetech-b0gxrztcfj",
+   "name": "CHOETECH Aura BH-T83 True Wireless Earbuds, Bluetooth 6.0, Hybrid ANC & ENC Noise Cancellation, 4 Microphones for Clear Calls, Deep Bass Stereo Sound, IPX4 Water Resistant – Black | 2 Years Warranty",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61p0K31hEjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GCTQ3J5W",
+   "categoryId": "electronics",
+   "id": "bud-pro-b0gctq3j5w",
+   "name": "Pro 2 Wireless Earbuds – 4 Noise Cancelling Mics, Deep & Clear Sound, Bluetooth 5.3, Type-C Fast Charging, Touch Control, Compatible with iPhone & Android",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/41ceV1z2EdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DM9F26QH",
+   "categoryId": "electronics",
+   "id": "bud-infinix-b0dm9f26qh",
+   "name": "Infinix Buds Nc XE28 : Bluetooth Earbuds, Clear Calls & Sound with 4 Mics, ENC Noise Cancellation, Long Battery life 35 hours, Wireless earphone, IPX4 Water resistant, 1 Year Warranty",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51fLsE3JOdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H3WSQ3ZC",
+   "categoryId": "electronics",
+   "id": "bud-oraimo-b0h3wsq3zc",
+   "name": "Oraimo SpaceBuds 2 AI Smart Wireless Earbuds (OTW-631) – Next-Gen Bluetooth V6.0 In-Ear Headphones with Advanced Active Noise Cancelling (ANC), Up to 45 Hours Playtime & Type-C Charging – Space Gray",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51QcdUk+JLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HN2CKHZB",
+   "categoryId": "electronics",
+   "id": "bud-m19-b0hn2ckhzb",
+   "name": "M19 Wireless Earbuds Bluetooth 5.3 HiFi Stereo Sound Touch Control LED",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51YEmXdsR9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HFKDJY8L",
+   "categoryId": "electronics",
+   "id": "bud-wireless-b0hfkdjy8l",
+   "name": "Wireless Earbuds Bluetooth 5.3 Mini LED Display (Air 39 Pro) Crystal in-Ear Headphones with Wireless Charging Case Touch Control Built-in Mic for Sports Waterproof",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/71p4l6EmoXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQKGZ8XZ",
+   "categoryId": "electronics",
+   "id": "bud-wireless-b0hqkgz8xz",
+   "name": "Wireless Bluetooth Earbuds Pro 2 + Protective Case, IPX5 Waterproof Earbuds, Touch Control, HD Mic for Calls, Stereo Sound, Compatible with All Devices - White",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61lum2B19mL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HBF78V1V",
+   "categoryId": "electronics",
+   "id": "bud-spkexa-b0hbf78v1v",
+   "name": "Spkexa A9 Pro Wireless Earbuds with ANC & ENC, Smart Touch Display Charging Case, Bluetooth 5.4, HiFi Stereo Sound, Touch Control, USB-C, Black",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51eBJHLST7L._AC_UL320_.jpg"
   }
  ],
  "sample": false
