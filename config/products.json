@@ -1,5 +1,5 @@
 {
- "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة).",
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED.",
  "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
  "categoryId": "cookers",
  "products": [
@@ -648,6 +648,13 @@
    "id": "electronics-ugreen-kb-mouse-combo-mk006",
    "name": "UGREEN Wireless Keyboard and Mouse Combo, 2.4GHz Ergonomic Keyboard Mouse, Compact Silent Cordless Full Size Computer Keyboard, Mouse 5 DPI Levels up to 4000, for Computer, Laptop (Arabic)",
    "type": "keyboard-mouse-combo"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08WLC8GMS",
+   "categoryId": "blenders",
+   "id": "blender-tornado-hand-thb-1000mk",
+   "name": "TORNADO Hand Blender 1000 Watt Food Processor Whisk Black THB-1000MK",
+   "type": "hand-blender-set"
   }
  ],
  "sample": false
