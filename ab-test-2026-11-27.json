@@ -1,0 +1,2524 @@
+{
+ "started_at": "2026-11-27T15:43:20+0000",
+ "asins": [
+  "B01J5KSPM0",
+  "B01J5KTUJW",
+  "B01JGBMNGM",
+  "B01KXFGXU2",
+  "B01KXFL4N8",
+  "B01KZODP48",
+  "B07Y8VFFF2",
+  "B08Y8VMLYL",
+  "B08Y8XW56C",
+  "B091NY1NHJ",
+  "B096L78VYF",
+  "B096L7WZ9N",
+  "B0971GRKGP",
+  "B09B8VX138",
+  "B09B91NLYM",
+  "B09BG43W14",
+  "B09GFDT5HB",
+  "B09GFDW73W",
+  "B0B3DQK14Z",
+  "B0B3DTH9YP",
+  "B0BBRRHSVK",
+  "B0BD5WX5RL",
+  "B0BKWFM4Y7",
+  "B0BWSMRSYT",
+  "B0BYTHN8LY",
+  "B0CDWVW1W6",
+  "B0CGM871S9",
+  "B0CHMTJLMM",
+  "B0CJGMSPHG",
+  "B0CJYFLTHP",
+  "B0CJYG4SX7",
+  "B0CQ316R5M",
+  "B0CQTM5NPN",
+  "B0CXMLZ1QK",
+  "B0CXNFRS21",
+  "B0CXNG6F14",
+  "B0CYF5YV3H",
+  "B0D1YBJ51T",
+  "B0D1YCJX25",
+  "B0D6T7TKRR",
+  "B0D8ZXRS5H",
+  "B0D9P3KWQT",
+  "B0D9P3XDKF",
+  "B0D9W9T3WW",
+  "B0DBVCLM1H",
+  "B0DNKBXPB1",
+  "B0DPDLXT1W",
+  "B0DPN5FNSY",
+  "B0DSRC3W8Z",
+  "B0DST71HJX",
+  "B0DVC8B3KW",
+  "B0DVT35JNN",
+  "B0DWV58N9Z",
+  "B0FCXWLWNC",
+  "B0FD8SGHNP",
+  "B0FD8VGW4V",
+  "B0FF3MG52Y",
+  "B0FFN8RKKG",
+  "B0FG1LZLCV",
+  "B0FJ5VNSSX",
+  "B0FQKJN6LC",
+  "B0FQKVKVV9",
+  "B0FRK65VD9",
+  "B0G4XJGW77",
+  "B0G5BHJFHN",
+  "B0GBMYZQCP",
+  "B0GCGRX6WW",
+  "B0GHL1MS87",
+  "B0GNK2TNPJ",
+  "B0GRRJGDQ3",
+  "B0GSXQ94PZ",
+  "B0GTW5N31X",
+  "B0GV1FGSBF",
+  "B0GYHZV8GX",
+  "B0GYLJ1MWT",
+  "B0GYLS7TLT",
+  "B0GYPWHJZ3",
+  "B0H2R8D7ZN",
+  "B0H3R7GHRD",
+  "B0H55L54QX",
+  "B0H5RH5CSG",
+  "B0H7X2D5PT",
+  "B0H9JGPSXK",
+  "B0HH432K77",
+  "B0HHF73KX3",
+  "B0HHFH5LP5",
+  "B0HKND2M79",
+  "B0HLXTRMBD",
+  "B0HLXVP7V6",
+  "B0HLXWX56K",
+  "B0HLY14SFC",
+  "B0HMM28D5L",
+  "B0HMWBS4Y5",
+  "B0HQ5C1JL6",
+  "B0HQ73GLVQ",
+  "B0HQVF51T2",
+  "B0HR3N526Q",
+  "B0HR6D2H65",
+  "B0HR6M8124",
+  "B0HSLX1YM3"
+ ],
+ "arms": {
+  "worker": {
+   "results": [
+    {
+     "asin": "B01J5KSPM0",
+     "outcome": "priced",
+     "price": 31000,
+     "ms": 1852,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B01J5KTUJW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1396,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B01JGBMNGM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1298,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B01KXFGXU2",
+     "outcome": "priced",
+     "price": 10999,
+     "ms": 1690,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B01KXFL4N8",
+     "outcome": "error",
+     "price": null,
+     "ms": 993,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B01KZODP48",
+     "outcome": "priced",
+     "price": 21999,
+     "ms": 1174,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B07Y8VFFF2",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 614,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B08Y8VMLYL",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 443,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B08Y8XW56C",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 1276,
+     "detail": null
+    },
+    {
+     "asin": "B091NY1NHJ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1223,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B096L78VYF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 794,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B096L7WZ9N",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 1363,
+     "detail": null
+    },
+    {
+     "asin": "B0971GRKGP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 617,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B09B8VX138",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 385,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B09B91NLYM",
+     "outcome": "priced",
+     "price": 10990,
+     "ms": 1179,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B09BG43W14",
+     "outcome": "priced",
+     "price": 16799,
+     "ms": 1368,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B09GFDT5HB",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 561,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B09GFDW73W",
+     "outcome": "priced",
+     "price": 4999,
+     "ms": 1459,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0B3DQK14Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 601,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0B3DTH9YP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 611,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0BBRRHSVK",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 479,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0BD5WX5RL",
+     "outcome": "priced",
+     "price": 10800,
+     "ms": 1227,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0BKWFM4Y7",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 641,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0BWSMRSYT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 684,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0BYTHN8LY",
+     "outcome": "priced",
+     "price": 17649,
+     "ms": 1297,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CDWVW1W6",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 751,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0CGM871S9",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 541,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0CHMTJLMM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 783,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0CJGMSPHG",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 1130,
+     "detail": null
+    },
+    {
+     "asin": "B0CJYFLTHP",
+     "outcome": "error",
+     "price": null,
+     "ms": 453,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0CJYG4SX7",
+     "outcome": "error",
+     "price": null,
+     "ms": 1209,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0CQ316R5M",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1098,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0CQTM5NPN",
+     "outcome": "no-price",
+     "price": null,
+     "ms": 967,
+     "detail": "selling price not found in page"
+    },
+    {
+     "asin": "B0CXMLZ1QK",
+     "outcome": "error",
+     "price": null,
+     "ms": 481,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0CXNFRS21",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 718,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0CXNG6F14",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 706,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0CYF5YV3H",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 729,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0D1YBJ51T",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 579,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0D1YCJX25",
+     "outcome": "priced",
+     "price": 16536,
+     "ms": 1589,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D6T7TKRR",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 383,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0D8ZXRS5H",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 661,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0D9P3KWQT",
+     "outcome": "priced",
+     "price": 6749,
+     "ms": 1323,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D9P3XDKF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 649,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0D9W9T3WW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 674,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DBVCLM1H",
+     "outcome": "error",
+     "price": null,
+     "ms": 383,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0DNKBXPB1",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 479,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DPDLXT1W",
+     "outcome": "priced",
+     "price": 15299.15,
+     "ms": 1440,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0DPN5FNSY",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 948,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DSRC3W8Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 681,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DST71HJX",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 405,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DVC8B3KW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 673,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DVT35JNN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 394,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0DWV58N9Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1001,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0FCXWLWNC",
+     "outcome": "priced",
+     "price": 12087,
+     "ms": 1305,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FD8SGHNP",
+     "outcome": "error",
+     "price": null,
+     "ms": 1192,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0FD8VGW4V",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 695,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0FF3MG52Y",
+     "outcome": "priced",
+     "price": 11750,
+     "ms": 1369,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FFN8RKKG",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 726,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0FG1LZLCV",
+     "outcome": "priced",
+     "price": 11499,
+     "ms": 1174,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FJ5VNSSX",
+     "outcome": "error",
+     "price": null,
+     "ms": 460,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0FQKJN6LC",
+     "outcome": "priced",
+     "price": 25804,
+     "ms": 1042,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FQKVKVV9",
+     "outcome": "error",
+     "price": null,
+     "ms": 778,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0FRK65VD9",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 591,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0G4XJGW77",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 507,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0G5BHJFHN",
+     "outcome": "priced",
+     "price": 6199,
+     "ms": 1044,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0GBMYZQCP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 378,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GCGRX6WW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 464,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GHL1MS87",
+     "outcome": "priced",
+     "price": 15979,
+     "ms": 1335,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0GNK2TNPJ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 357,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GRRJGDQ3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 615,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GSXQ94PZ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 474,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GTW5N31X",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 528,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GV1FGSBF",
+     "outcome": "error",
+     "price": null,
+     "ms": 558,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0GYHZV8GX",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 353,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GYLJ1MWT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 648,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0GYLS7TLT",
+     "outcome": "error",
+     "price": null,
+     "ms": 385,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0GYPWHJZ3",
+     "outcome": "priced",
+     "price": 13370,
+     "ms": 1132,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0H2R8D7ZN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 441,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0H3R7GHRD",
+     "outcome": "priced",
+     "price": 4699,
+     "ms": 1154,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0H55L54QX",
+     "outcome": "error",
+     "price": null,
+     "ms": 1408,
+     "detail": "Remote end closed connection without response"
+    },
+    {
+     "asin": "B0H5RH5CSG",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 380,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0H7X2D5PT",
+     "outcome": "priced",
+     "price": 13400,
+     "ms": 1227,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0H9JGPSXK",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 608,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HH432K77",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 748,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HHF73KX3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 369,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HHFH5LP5",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 425,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HKND2M79",
+     "outcome": "priced",
+     "price": 7800,
+     "ms": 1321,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXTRMBD",
+     "outcome": "priced",
+     "price": 23155,
+     "ms": 1382,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXVP7V6",
+     "outcome": "priced",
+     "price": 31950,
+     "ms": 1474,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXWX56K",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 861,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HLY14SFC",
+     "outcome": "priced",
+     "price": 20350,
+     "ms": 949,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HMM28D5L",
+     "outcome": "priced",
+     "price": 4899,
+     "ms": 1350,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HMWBS4Y5",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 368,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HQ5C1JL6",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 548,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HQ73GLVQ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 634,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HQVF51T2",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 645,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HR3N526Q",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 616,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HR6D2H65",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 407,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HR6M8124",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 596,
+     "detail": "الوصول الآلي"
+    },
+    {
+     "asin": "B0HSLX1YM3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 424,
+     "detail": "الوصول الآلي"
+    }
+   ],
+   "total_s": 17.0
+  },
+  "curl_cffi": {
+   "results": [
+    {
+     "asin": "B01J5KSPM0",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1138,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01J5KTUJW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1353,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01JGBMNGM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1257,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01KXFGXU2",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1178,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01KXFL4N8",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1085,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01KZODP48",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1023,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B07Y8VFFF2",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 854,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B08Y8VMLYL",
+     "outcome": "priced",
+     "price": 11000.0,
+     "ms": 1475,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B08Y8XW56C",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 1796,
+     "detail": "id=\"outOfStock\""
+    },
+    {
+     "asin": "B091NY1NHJ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1044,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B096L78VYF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1433,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B096L7WZ9N",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 1858,
+     "detail": "id=\"outOfStock\""
+    },
+    {
+     "asin": "B0971GRKGP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1012,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09B8VX138",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1046,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09B91NLYM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 964,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09BG43W14",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1100,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09GFDT5HB",
+     "outcome": "priced",
+     "price": 4990.0,
+     "ms": 1809,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B09GFDW73W",
+     "outcome": "priced",
+     "price": 4999.0,
+     "ms": 1843,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0B3DQK14Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 975,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0B3DTH9YP",
+     "outcome": "priced",
+     "price": 5073.0,
+     "ms": 1891,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0BBRRHSVK",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1048,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BD5WX5RL",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 935,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BKWFM4Y7",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 785,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BWSMRSYT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 999,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BYTHN8LY",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1150,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CDWVW1W6",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1059,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CGM871S9",
+     "outcome": "priced",
+     "price": 7799.0,
+     "ms": 1949,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CHMTJLMM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1145,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CJGMSPHG",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1058,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CJYFLTHP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 790,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CJYG4SX7",
+     "outcome": "priced",
+     "price": 4500.0,
+     "ms": 1785,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0CQ316R5M",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1115,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CQTM5NPN",
+     "outcome": "no-price",
+     "price": null,
+     "ms": 1574,
+     "detail": "selling price not found",
+     "bytes": 550915
+    },
+    {
+     "asin": "B0CXMLZ1QK",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1157,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CXNFRS21",
+     "outcome": "priced",
+     "price": 17699.0,
+     "ms": 1729,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CXNG6F14",
+     "outcome": "no-price",
+     "price": null,
+     "ms": 1754,
+     "detail": "selling price not found",
+     "bytes": 559375
+    },
+    {
+     "asin": "B0CYF5YV3H",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1143,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D1YBJ51T",
+     "outcome": "priced",
+     "price": 15840.0,
+     "ms": 1619,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D1YCJX25",
+     "outcome": "priced",
+     "price": 16536.0,
+     "ms": 1774,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D6T7TKRR",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1045,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D8ZXRS5H",
+     "outcome": "priced",
+     "price": 17999.0,
+     "ms": 1428,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D9P3KWQT",
+     "outcome": "priced",
+     "price": 6749.0,
+     "ms": 1754,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D9P3XDKF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 855,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D9W9T3WW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1157,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DBVCLM1H",
+     "outcome": "priced",
+     "price": 10765.44,
+     "ms": 1496,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0DNKBXPB1",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1043,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DPDLXT1W",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1264,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DPN5FNSY",
+     "outcome": "priced",
+     "price": 4849.0,
+     "ms": 1601,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0DSRC3W8Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 975,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DST71HJX",
+     "outcome": "priced",
+     "price": 18495.0,
+     "ms": 1899,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0DVC8B3KW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1067,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DVT35JNN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1040,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DWV58N9Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 878,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FCXWLWNC",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1092,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FD8SGHNP",
+     "outcome": "priced",
+     "price": 16666.0,
+     "ms": 1914,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FD8VGW4V",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 782,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FF3MG52Y",
+     "outcome": "priced",
+     "price": 11750.0,
+     "ms": 1801,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FFN8RKKG",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1109,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FG1LZLCV",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1148,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FJ5VNSSX",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1176,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FQKJN6LC",
+     "outcome": "priced",
+     "price": 25804.0,
+     "ms": 1699,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FQKVKVV9",
+     "outcome": "priced",
+     "price": 32892.56,
+     "ms": 1651,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FRK65VD9",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 845,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0G4XJGW77",
+     "outcome": "priced",
+     "price": 12350.0,
+     "ms": 1900,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0G5BHJFHN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1085,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GBMYZQCP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 972,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GCGRX6WW",
+     "outcome": "priced",
+     "price": 10499.0,
+     "ms": 1837,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GHL1MS87",
+     "outcome": "priced",
+     "price": 15979.0,
+     "ms": 2020,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0GNK2TNPJ",
+     "outcome": "priced",
+     "price": 16189.0,
+     "ms": 1718,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GRRJGDQ3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1176,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GSXQ94PZ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1054,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GTW5N31X",
+     "outcome": "priced",
+     "price": 16099.0,
+     "ms": 2052,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GV1FGSBF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1089,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GYHZV8GX",
+     "outcome": "priced",
+     "price": 14451.0,
+     "ms": 1916,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GYLJ1MWT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1137,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GYLS7TLT",
+     "outcome": "priced",
+     "price": 12749.0,
+     "ms": 1858,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0GYPWHJZ3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 999,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H2R8D7ZN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 940,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H3R7GHRD",
+     "outcome": "priced",
+     "price": 4699.0,
+     "ms": 1884,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0H55L54QX",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1068,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H5RH5CSG",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1017,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H7X2D5PT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 519,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H9JGPSXK",
+     "outcome": "priced",
+     "price": 9999.0,
+     "ms": 1524,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HH432K77",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 937,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HHF73KX3",
+     "outcome": "priced",
+     "price": 21999.0,
+     "ms": 1539,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HHFH5LP5",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 926,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HKND2M79",
+     "outcome": "priced",
+     "price": 7800.0,
+     "ms": 1977,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXTRMBD",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1012,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HLXVP7V6",
+     "outcome": "priced",
+     "price": 31950.0,
+     "ms": 1726,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXWX56K",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1273,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HLY14SFC",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 844,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HMM28D5L",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 735,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HMWBS4Y5",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1057,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HQ5C1JL6",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1091,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HQ73GLVQ",
+     "outcome": "priced",
+     "price": 11665.0,
+     "ms": 1891,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HQVF51T2",
+     "outcome": "priced",
+     "price": 13400.0,
+     "ms": 1839,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HR3N526Q",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 826,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HR6D2H65",
+     "outcome": "priced",
+     "price": 17390.0,
+     "ms": 2108,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HR6M8124",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 856,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HSLX1YM3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1256,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    }
+   ],
+   "total_s": 27.0
+  },
+  "plain_urllib": {
+   "results": [
+    {
+     "asin": "B01J5KSPM0",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1715,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01J5KTUJW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1283,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01JGBMNGM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1217,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01KXFGXU2",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1298,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B01KXFL4N8",
+     "outcome": "priced",
+     "price": 19999.0,
+     "ms": 2544,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B01KZODP48",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1032,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B07Y8VFFF2",
+     "outcome": "priced",
+     "price": 25950.0,
+     "ms": 2875,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B08Y8VMLYL",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 781,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B08Y8XW56C",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 2204,
+     "detail": "id=\"outOfStock\""
+    },
+    {
+     "asin": "B091NY1NHJ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 974,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B096L78VYF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 794,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B096L7WZ9N",
+     "outcome": "unavailable",
+     "price": null,
+     "ms": 2185,
+     "detail": "id=\"outOfStock\""
+    },
+    {
+     "asin": "B0971GRKGP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 735,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09B8VX138",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1234,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09B91NLYM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1232,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09BG43W14",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1272,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09GFDT5HB",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1072,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B09GFDW73W",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 907,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0B3DQK14Z",
+     "outcome": "priced",
+     "price": 4450.0,
+     "ms": 2490,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0B3DTH9YP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 922,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BBRRHSVK",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1079,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BD5WX5RL",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 906,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BKWFM4Y7",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1227,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0BWSMRSYT",
+     "outcome": "priced",
+     "price": 22300.3,
+     "ms": 1999,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0BYTHN8LY",
+     "outcome": "priced",
+     "price": 17649.0,
+     "ms": 2421,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CDWVW1W6",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 801,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CGM871S9",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1068,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CHMTJLMM",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 855,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CJGMSPHG",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1256,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CJYFLTHP",
+     "outcome": "priced",
+     "price": 5300.0,
+     "ms": 2396,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CJYG4SX7",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 600,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CQ316R5M",
+     "outcome": "priced",
+     "price": 9252.0,
+     "ms": 2266,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CQTM5NPN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 980,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CXMLZ1QK",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 873,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CXNFRS21",
+     "outcome": "priced",
+     "price": 17699.0,
+     "ms": 2081,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0CXNG6F14",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1066,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0CYF5YV3H",
+     "outcome": "priced",
+     "price": 12626.0,
+     "ms": 2295,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D1YBJ51T",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 979,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D1YCJX25",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 774,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D6T7TKRR",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 963,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D8ZXRS5H",
+     "outcome": "priced",
+     "price": 17999.0,
+     "ms": 2039,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0D9P3KWQT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 899,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D9P3XDKF",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 694,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0D9W9T3WW",
+     "outcome": "no-price",
+     "price": null,
+     "ms": 1963,
+     "detail": "selling price not found",
+     "bytes": 575257
+    },
+    {
+     "asin": "B0DBVCLM1H",
+     "outcome": "priced",
+     "price": 10765.44,
+     "ms": 2111,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0DNKBXPB1",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1063,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DPDLXT1W",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1099,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DPN5FNSY",
+     "outcome": "priced",
+     "price": 4849.0,
+     "ms": 2283,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0DSRC3W8Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1104,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DST71HJX",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1136,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DVC8B3KW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 987,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DVT35JNN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 983,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0DWV58N9Z",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1012,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FCXWLWNC",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1115,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FD8SGHNP",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 852,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FD8VGW4V",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1224,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FF3MG52Y",
+     "outcome": "priced",
+     "price": 11750.0,
+     "ms": 2047,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FFN8RKKG",
+     "outcome": "priced",
+     "price": 17237.0,
+     "ms": 1679,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0FG1LZLCV",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 942,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FJ5VNSSX",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1417,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0FQKJN6LC",
+     "outcome": "priced",
+     "price": 25804.0,
+     "ms": 1963,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FQKVKVV9",
+     "outcome": "priced",
+     "price": 32892.56,
+     "ms": 1467,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0FRK65VD9",
+     "outcome": "priced",
+     "price": 9016.92,
+     "ms": 1456,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0G4XJGW77",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 844,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0G5BHJFHN",
+     "outcome": "priced",
+     "price": 6199.0,
+     "ms": 1372,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0GBMYZQCP",
+     "outcome": "priced",
+     "price": 21407.04,
+     "ms": 2139,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GCGRX6WW",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1170,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GHL1MS87",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1134,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GNK2TNPJ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1332,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GRRJGDQ3",
+     "outcome": "priced",
+     "price": 14287.0,
+     "ms": 2160,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0GSXQ94PZ",
+     "outcome": "priced",
+     "price": 15999.0,
+     "ms": 1962,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GTW5N31X",
+     "outcome": "priced",
+     "price": 16099.0,
+     "ms": 2397,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GV1FGSBF",
+     "outcome": "priced",
+     "price": 12716.0,
+     "ms": 2088,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GYHZV8GX",
+     "outcome": "priced",
+     "price": 14451.0,
+     "ms": 4852,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0GYLJ1MWT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1165,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GYLS7TLT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1067,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0GYPWHJZ3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 973,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H2R8D7ZN",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1075,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H3R7GHRD",
+     "outcome": "priced",
+     "price": 4699.0,
+     "ms": 2081,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0H55L54QX",
+     "outcome": "priced",
+     "price": 30150.0,
+     "ms": 2290,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0H5RH5CSG",
+     "outcome": "priced",
+     "price": 16999.0,
+     "ms": 1887,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0H7X2D5PT",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1255,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0H9JGPSXK",
+     "outcome": "priced",
+     "price": 9999.0,
+     "ms": 2014,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HH432K77",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 543,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HHF73KX3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1033,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HHFH5LP5",
+     "outcome": "priced",
+     "price": 19499.0,
+     "ms": 2319,
+     "detail": "priceToPay.loose"
+    },
+    {
+     "asin": "B0HKND2M79",
+     "outcome": "priced",
+     "price": 7800.0,
+     "ms": 2309,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXTRMBD",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 833,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HLXVP7V6",
+     "outcome": "priced",
+     "price": 31950.0,
+     "ms": 1854,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLXWX56K",
+     "outcome": "priced",
+     "price": 10010.0,
+     "ms": 1940,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HLY14SFC",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1153,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HMM28D5L",
+     "outcome": "priced",
+     "price": 4899.0,
+     "ms": 2434,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HMWBS4Y5",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1027,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HQ5C1JL6",
+     "outcome": "priced",
+     "price": 10899.0,
+     "ms": 2176,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HQ73GLVQ",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 874,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HQVF51T2",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 961,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HR3N526Q",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 1325,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    },
+    {
+     "asin": "B0HR6D2H65",
+     "outcome": "priced",
+     "price": 17390.0,
+     "ms": 2118,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HR6M8124",
+     "outcome": "priced",
+     "price": 18590.0,
+     "ms": 2014,
+     "detail": "apex-pricetopay-label"
+    },
+    {
+     "asin": "B0HSLX1YM3",
+     "outcome": "blocked",
+     "price": null,
+     "ms": 834,
+     "detail": "الوصول الآلي",
+     "bytes": 4076
+    }
+   ],
+   "total_s": 30.3
+  },
+  "search": {
+   "pages": [
+    {
+     "query": "gas cooker",
+     "outcome": "ok",
+     "cards": 51,
+     "with_price": 0,
+     "ms": 1514,
+     "bytes": 1115348,
+     "prices": {
+      "B0HKMXVCZH": null,
+      "B09LTK7V6T": null,
+      "B0CGM871S9": null,
+      "B01KXFHYX2": null,
+      "B091NY1NHJ": null,
+      "B0DSQZZWB4": null,
+      "B0GCGRX6WW": null,
+      "B0HH432K77": null,
+      "B0B3DQK14Z": null,
+      "B0GHPMMZW1": null,
+      "B0B3DVZDMP": null,
+      "B0FFN8RKKG": null,
+      "B0GHL1MS87": null,
+      "B01J5KSPM0": null,
+      "B01J5KTUJW": null,
+      "B096R1QJZ7": null,
+      "B0H956WGCM": null,
+      "B099C1F7GN": null,
+      "B0GTW5N31X": null,
+      "B0GNHN4G29": null,
+      "B0DWV58N9Z": null,
+      "B0HKND2M79": null,
+      "B0HQ5C1JL6": null,
+      "B0H5CT6SY3": null,
+      "B0G4XJGW77": null,
+      "B0FD8L33BB": null,
+      "B0HMM28D5L": null,
+      "B0HHFH5LP5": null,
+      "B0DPN5FNSY": null,
+      "B0FD8VGW4V": null,
+      "B0HK5786VL": null,
+      "B0HK55YZM8": null,
+      "B0FCXWLWNC": null,
+      "B0HHF73KX3": null,
+      "B0GYJSH7J8": null,
+      "B0HGB4CVP3": null,
+      "B0FQKVKVV9": null,
+      "B0HLXV4TXW": null,
+      "B0F4ZC4ZWW": null,
+      "B09B8R93Y3": null,
+      "B0H2R8D7ZN": null,
+      "B0GNK2TNPJ": null,
+      "B0DPN55BS9": null,
+      "B0001P08WY": null,
+      "B0CNSCRPL7": null,
+      "B096L78VYF": null,
+      "B0FQKJN6LC": null,
+      "B01KXFEWSM": null,
+      "B0HPP4J76P": null,
+      "B0G5BHJFHN": null,
+      "B0D94LF77J": null
+     }
+    },
+    {
+     "query": "zanussi cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 1061
+    },
+    {
+     "query": "bosch cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 1066
+    },
+    {
+     "query": "fresh cooker",
+     "outcome": "ok",
+     "cards": 49,
+     "with_price": 0,
+     "ms": 2137,
+     "bytes": 1235322,
+     "prices": {
+      "B01KXFHYX2": null,
+      "B091NY1NHJ": null,
+      "B0DSQZZWB4": null,
+      "B0CGM871S9": null,
+      "B0G4XJGW77": null,
+      "B0B12KMLG6": null,
+      "B0B12KQ12D": null,
+      "B0B12KSD55": null,
+      "B01KVAZPOO": null,
+      "B01KXFEWSM": null,
+      "B0C3JYVPDJ": null,
+      "B0D2PG2NT6": null,
+      "B01KXFL4N8": null,
+      "B0BVBWS548": null,
+      "B01KZODP48": null,
+      "B0BYTKFV5J": null,
+      "B091NZ57J9": null,
+      "B09B8ZNCK4": null,
+      "B0HSSTYVCP": null,
+      "B08WJQ4QYL": null,
+      "B01KXFDK76": null,
+      "B01KXFGXU2": null,
+      "B0FHY7S35H": null,
+      "B0DSRC3W8Z": null,
+      "B0HJ6NYJWW": null,
+      "B01KZODNOK": null,
+      "B01KZODK34": null,
+      "B01KXFIECM": null,
+      "B0D9W9QVZY": null,
+      "B0CCT17BZS": null,
+      "B01KZODQRY": null,
+      "B0CJ7Z6R6D": null,
+      "B0CZY3MCVW": null,
+      "B0FF3MG52Y": null,
+      "B01KXFLJM4": null,
+      "B0F1WG6RW3": null,
+      "B0D8PR9QJH": null,
+      "B0HSTB86B2": null,
+      "B0C8DS2JLR": null,
+      "B0H7SWM61N": null,
+      "B0FD8VGW4V": null,
+      "B0FD8L33BB": null,
+      "B0HRHCCFXW": null,
+      "B0HJP279WZ": null,
+      "B0D9WC4WJ4": null,
+      "B0H7JCPS9M": null,
+      "B0DPN5FNSY": null,
+      "B09BG43W14": null,
+      "B0HHF73KX3": null
+     }
+    },
+    {
+     "query": "unionaire cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 849
+    },
+    {
+     "query": "tecnogas cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 1159
+    },
+    {
+     "query": "kiriazi cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 1146
+    },
+    {
+     "query": "cooker 5 burner",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 1016
+    },
+    {
+     "query": "lg cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 951
+    },
+    {
+     "query": "toshiba cooker",
+     "outcome": "error",
+     "detail": "HTTP 503",
+     "ms": 1109
+    }
+   ],
+   "total_s": 12.0,
+   "covered_asins": {}
+  }
+ },
+ "finished_at": "2026-11-27T15:44:46+0000"
+}
