@@ -1,0 +1,119 @@
+name: AB test 100 ASINs TEMP
+# TEMPORARY test workflow — delete after reading ab-test-gh-results.json
+# Tests the GitHub Actions runner ASN against amazon.eg: same 100 ASINs,
+# plain requests vs curl_cffi impersonate=chrome, concurrency 5.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ab-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install requests curl_cffi
+      - name: Run A/B test from runner
+        run: |
+          cat > /tmp/ab_gh.py <<'PYEOF'
+          import json, re, time
+          from concurrent.futures import ThreadPoolExecutor
+          ASINS = ["B01J5KSPM0","B01J5KTUJW","B01JGBMNGM","B01KXFGXU2","B01KXFL4N8","B01KZODP48","B07Y8VFFF2","B08Y8VMLYL","B08Y8XW56C","B091NY1NHJ","B096L78VYF","B096L7WZ9N","B0971GRKGP","B09B8VX138","B09B91NLYM","B09BG43W14","B09GFDT5HB","B09GFDW73W","B0B3DQK14Z","B0B3DTH9YP","B0BBRRHSVK","B0BD5WX5RL","B0BKWFM4Y7","B0BWSMRSYT","B0BYTHN8LY","B0CDWVW1W6","B0CGM871S9","B0CHMTJLMM","B0CJGMSPHG","B0CJYFLTHP","B0CJYG4SX7","B0CQ316R5M","B0CQTM5NPN","B0CXMLZ1QK","B0CXNFRS21","B0CXNG6F14","B0CYF5YV3H","B0D1YBJ51T","B0D1YCJX25","B0D6T7TKRR","B0D8ZXRS5H","B0D9P3KWQT","B0D9P3XDKF","B0D9W9T3WW","B0DBVCLM1H","B0DNKBXPB1","B0DPDLXT1W","B0DPN5FNSY","B0DSRC3W8Z","B0DST71HJX","B0DVC8B3KW","B0DVT35JNN","B0DWV58N9Z","B0FCXWLWNC","B0FD8SGHNP","B0FD8VGW4V","B0FF3MG52Y","B0FFN8RKKG","B0FG1LZLCV","B0FJ5VNSSX","B0FQKJN6LC","B0FQKVKVV9","B0FRK65VD9","B0G4XJGW77","B0G5BHJFHN","B0GBMYZQCP","B0GCGRX6WW","B0GHL1MS87","B0GNK2TNPJ","B0GRRJGDQ3","B0GSXQ94PZ","B0GTW5N31X","B0GV1FGSBF","B0GYHZV8GX","B0GYLJ1MWT","B0GYLS7TLT","B0GYPWHJZ3","B0H2R8D7ZN","B0H3R7GHRD","B0H55L54QX","B0H5RH5CSG","B0H7X2D5PT","B0H9JGPSXK","B0HH432K77","B0HHF73KX3","B0HHFH5LP5","B0HKND2M79","B0HLXTRMBD","B0HLXVP7V6","B0HLXWX56K","B0HLY14SFC","B0HMM28D5L","B0HMWBS4Y5","B0HQ5C1JL6","B0HQ73GLVQ","B0HQVF51T2","B0HR3N526Q","B0HR6D2H65","B0HR6M8124","B0HSLX1YM3"]
+          BLOCKED = ['عذرًا', 'عذرا', 'Sorry!', 'robot check', 'الوصول الآلي', 'api-services-support']
+          UNAVAIL = ['id="outOfStock"', 'Currently unavailable', 'غير متوفر حالياً', 'غير متوفر حاليا']
+          UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36'
+          HEADERS = {'User-Agent': UA, 'Accept-Language': 'en-EG,en;q=0.9,ar;q=0.8', 'Accept': 'text/html,application/xhtml+xml'}
+          def to_num(s):
+              try:
+                  n = float(str(s).replace(',', ''))
+                  return n if n == n else None
+              except Exception:
+                  return None
+          def extract_price(html):
+              m = re.search(r'id="apex-pricetopay-accessibility-label"[^>]*>\s*EGP\s*([\d,]+\.?\d*)', html)
+              if m and to_num(m.group(1)) is not None:
+                  return to_num(m.group(1)), 'apex-pricetopay-label'
+              m = re.search(r'"priceToPay"\s*:\s*\{[^}]{0,400}?"amount"\s*:\s*([\d.]+)', html)
+              if m and to_num(m.group(1)) is not None:
+                  return to_num(m.group(1)), 'priceToPay.amount'
+              m = re.search(r'"priceToPay"\s*:\s*\{[^}]{0,400}?"displayPrice"\s*:\s*"[^0-9]*([\d,]+\.?\d*)', html)
+              if m and to_num(m.group(1)) is not None:
+                  return to_num(m.group(1)), 'priceToPay.displayPrice'
+              m = re.search(r'priceToPay[^0-9]{0,200}([\d,]+\.?\d*)', html)
+              if m and to_num(m.group(1)) is not None:
+                  return to_num(m.group(1)), 'priceToPay.loose'
+              m = re.search(r'"corePriceDisplayString"\s*:\s*"[^0-9]*([\d,]+\.?\d*)', html)
+              if m and to_num(m.group(1)) is not None:
+                  return to_num(m.group(1)), 'corePriceDisplayString'
+              return None, None
+          def classify(html):
+              for mk in BLOCKED:
+                  if mk in html:
+                      return 'blocked', mk
+              for mk in UNAVAIL:
+                  if mk in html:
+                      return 'unavailable', mk
+              return None, None
+          def fetch_plain(asin):
+              import requests
+              t0 = time.time()
+              try:
+                  r = requests.get(f"https://www.amazon.eg/dp/{asin}", headers=HEADERS, timeout=30)
+                  ms = int((time.time() - t0) * 1000)
+                  if r.status_code != 200:
+                      return {'asin': asin, 'outcome': 'error', 'price': None, 'ms': ms, 'detail': f'HTTP {r.status_code}'}
+                  st, mk = classify(r.text)
+                  if st:
+                      return {'asin': asin, 'outcome': st, 'price': None, 'ms': ms, 'detail': mk, 'bytes': len(r.text)}
+                  price, matched = extract_price(r.text)
+                  if price is not None:
+                      return {'asin': asin, 'outcome': 'priced', 'price': price, 'ms': ms, 'detail': matched}
+                  return {'asin': asin, 'outcome': 'no-price', 'price': None, 'ms': ms, 'detail': 'selling price not found', 'bytes': len(r.text)}
+              except Exception as e:
+                  return {'asin': asin, 'outcome': 'error', 'price': None, 'ms': int((time.time() - t0) * 1000), 'detail': str(e)[:120]}
+          def fetch_cffi(asin):
+              from curl_cffi import requests as creq
+              t0 = time.time()
+              try:
+                  r = creq.get(f"https://www.amazon.eg/dp/{asin}", impersonate="chrome", headers=HEADERS, timeout=30)
+                  ms = int((time.time() - t0) * 1000)
+                  if r.status_code != 200:
+                      return {'asin': asin, 'outcome': 'error', 'price': None, 'ms': ms, 'detail': f'HTTP {r.status_code}'}
+                  st, mk = classify(r.text)
+                  if st:
+                      return {'asin': asin, 'outcome': st, 'price': None, 'ms': ms, 'detail': mk, 'bytes': len(r.text)}
+                  price, matched = extract_price(r.text)
+                  if price is not None:
+                      return {'asin': asin, 'outcome': 'priced', 'price': price, 'ms': ms, 'detail': matched}
+                  return {'asin': asin, 'outcome': 'no-price', 'price': None, 'ms': ms, 'detail': 'selling price not found', 'bytes': len(r.text)}
+              except Exception as e:
+                  return {'asin': asin, 'outcome': 'error', 'price': None, 'ms': int((time.time() - t0) * 1000), 'detail': str(e)[:120]}
+          def run_arm(name, fn):
+              t0 = time.time()
+              with ThreadPoolExecutor(max_workers=5) as ex:
+                  res = list(ex.map(fn, ASINS))
+              total = time.time() - t0
+              counts = {}
+              for r in res:
+                  counts[r['outcome']] = counts.get(r['outcome'], 0) + 1
+              print(f"[{name}] {counts} total {total:.1f}s", flush=True)
+              return res, round(total, 1)
+          out = {'started_at': time.strftime('%Y-%m-%dT%H:%M:%S%z'), 'asins': ASINS, 'arms': {}}
+          res, tot = run_arm('plain_requests', fetch_plain)
+          out['arms']['plain_requests'] = {'results': res, 'total_s': tot}
+          res, tot = run_arm('curl_cffi', fetch_cffi)
+          out['arms']['curl_cffi'] = {'results': res, 'total_s': tot}
+          out['finished_at'] = time.strftime('%Y-%m-%dT%H:%M:%S%z')
+          json.dump(out, open('ab-test-gh-results.json', 'w'), ensure_ascii=False, indent=1)
+          print('saved ab-test-gh-results.json', flush=True)
+          PYEOF
+          python3 /tmp/ab_gh.py
+      - name: Commit results back
+        run: |
+          git config user.name "ab-test"
+          git config user.email "ab-test@local"
+          git add ab-test-gh-results.json
+          git commit -m "AB test results from GitHub runner (temp)" || echo "nothing to commit"
+          git push
