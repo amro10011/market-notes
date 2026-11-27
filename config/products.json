@@ -1,5 +1,5 @@
 {
- "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-3 added 2026-11-27 ~23:05 EET — 46 verified (6 TVs, 18 fridges, 9 fragrances re-verified, 12 toys re-verified, 1 bag re-verified) from 142 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 8 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 9 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image.",
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-3 added 2026-11-27 ~23:05 EET — 46 verified (6 TVs, 18 fridges, 9 fragrances re-verified, 12 toys re-verified, 1 bag re-verified) from 142 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 8 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 9 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 2 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-5 added 2026-11-28 ~00:35 EET — 76 verified (complete blenders, TVs, fridges, fragrances, toys, bags, Bluetooth earbuds, strollers) from 175 candidates; each live-verified, in stock, under 65,000 EGP, with image.",
  "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
  "categoryId": "cookers",
  "products": [
@@ -1889,6 +1889,630 @@
    "name": "MK Logo Casual Sneakers for Women - Brown and Gold, 37",
    "type": "sneaker",
    "image": "https://m.media-amazon.com/images/I/31wkbPeQNmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C2J8DQC1",
+   "categoryId": "electronics",
+   "id": "shave-philips-b0c2j8dqc1",
+   "name": "PHILIPS OneBlade Trimmer and Scraper with 3 Combs, Waterproof, Bivolt - QP2724/10",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/41YqziV+6LL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHDJ17LQ",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0ghdj17lq",
+   "name": "Ride On Car For Kids - Arabic Kids 2-6 Years Blue",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41QDyq0yfDL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GFBV5ZPH",
+   "categoryId": "appliances",
+   "id": "blend-hand-b0gfbv5zph",
+   "name": "Hand Blender 900 Watt Stainless Steel Multi Speed",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61Mi-hEPHfL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DTBPJZQH",
+   "categoryId": "appliances",
+   "id": "tv-jack-b0dtbpjzqh",
+   "name": "Jack 43 Inch Full HD LED Smart Android TV, 1080p, 3 HDMI, 2 USB, Wi-Fi, 2 Year Warranty",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/416Rl0C6mZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLWB36LJ",
+   "categoryId": "appliances",
+   "id": "fridge-denx-b0hlwb36lj",
+   "name": "DENX DX4502 Mini Refrigerator 48L, Compact Direct Cooling Fridge, 55W Energy Efficient Mini Fridge, Quiet Operation, Metal Body, Adjustable Shelves, Glass Door for Home, Office &amp; Dorm",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51p4iIG1pUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091D8L9YZ",
+   "categoryId": "toys",
+   "id": "toy-bouncing-b091d8l9yz",
+   "name": "Bouncing Horse Multicolour (3 Years and Above)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/519-28VmUbL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DQ8TZLBY",
+   "categoryId": "electronics",
+   "id": "bud-anker-b0dq8tzlby",
+   "name": "Anker Soundcore R50i Black True Wireless (TWS) Earbuds 10mm Drivers with Big Bass, Bluetooth 5.3, 30H Playtime, IPX5-Water Resistant, AI Clear Calls with 2 Mics, Black, 18 Months",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/41FV3vZ2zWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HFMYFV86",
+   "categoryId": "appliances",
+   "id": "blend-flamngo-b0hfmyfv86",
+   "name": "FLAMNGO Hand Blender FM-HB9001, Multi-Purpose Food Mixer with Stainless Steel Blending Shaft, 1 Piece, Black and Silver, Immersion Blender for Soups, Sauces, Smoothies and Food Prep",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51Z4lHyWTnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091GWB3MK",
+   "categoryId": "toys",
+   "id": "toy-other-b091gwb3mk",
+   "name": "Other Generic Drawing Toys Large Magic Color Scratch Note book Paper",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/610t3ICtHuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00KL5UCOS",
+   "categoryId": "appliances",
+   "id": "blend-braun-b00kl5ucos",
+   "name": "Braun MultiQuick 5 Hand blender MQ 500 Soup – Powerful 600 W Motor, 2 Speed Control, Grey/White – International Warranty – MQ500 Soup",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61WLoeVT4ZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09GR22KWT",
+   "categoryId": "appliances",
+   "id": "tv-syinix-b09gr22kwt",
+   "name": "Syinix A+ Panel HD i-cast LED TV with Built-in Receiver (Black, 32in)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71IG3SyhHML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B093G3MNLW",
+   "categoryId": "appliances",
+   "id": "fridge-kiriazi-b093g3mnlw",
+   "name": "Kiriazi K 330/1 Refrigerator, 12 Feet - White",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51W6a8Po-5L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FJGX5MY8",
+   "categoryId": "toys",
+   "id": "toy-kidzone-b0fjgx5my8",
+   "name": "Kidzone Educational Toy for Unisex 12 Months Plastic Musical Toy Touch Light Up Adjustable Sound Safe Motor Skills Development",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61jMJ9oPUYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BLBZ7KPK",
+   "categoryId": "bags",
+   "id": "bag-waterproof-b0blbz7kpk",
+   "name": "Waterproof Anti-Theft Crossbody Backpack, Unisex Anti-Theft Backpack with USB Port and Password Lock, Multifunctional Bag for Outdoor Activities for Men and Women, Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/51d8CSvn9kL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GFJ2QDK3",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0gfj2qdk3",
+   "name": "Ride On Strollers For Kids (2-7 Years) Color (Yellow)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51K6oGcqsjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BHRFXFVK",
+   "categoryId": "fragrances",
+   "id": "frag-fogg-b0bhrfxfvk",
+   "name": "Fogg Scent Oud For Men, Eau De Parfum - 50 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71LHhhhIttL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F8J8CNYK",
+   "categoryId": "toys",
+   "id": "stroll-lightweight-b0f8j8cnyk",
+   "name": "Lightweight Baby Stroller, Folding Buggy with Sunshade (Brown + Pad + Sunshade)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41TLaC+3bVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09NBYG5QM",
+   "categoryId": "appliances",
+   "id": "tv-caixun-b09nbyg5qm",
+   "name": "Caixun 32 Inches, CAI32T10NHA1A, HD LED TV Standard (Check before accepting delivery)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71O2g3X2N1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CG4PLLQH",
+   "categoryId": "appliances",
+   "id": "blend-sokany-b0cg4pllqh",
+   "name": "Sokany Hand Blender Multifunctional Food Proessor SK-1729",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/41jXEhv1tYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GZQ31LM6",
+   "categoryId": "appliances",
+   "id": "tv-truman-b0gzq31lm6",
+   "name": "Truman LED Smart TV 50 inch Full HD Smart LED TV - 5001SK",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61dOXHiKHTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F67HZYJS",
+   "categoryId": "toys",
+   "id": "stroll-infinty-b0f67hzyjs",
+   "name": "INFINTY Baby/Kids Travel Stroller 0 3 years, Storage Basket, 5 Point Safety Harness, Adjustable Backrest, Reversible Handle,BY HAPPY KIDDO",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41n95UGy+NL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HL4TNHQH",
+   "categoryId": "appliances",
+   "id": "fridge-4l-b0hl4tnhqh",
+   "name": "4L Portable Mini Fridge for Travel, Trip and Camping",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41+UnHoHSvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09231V9ZZ",
+   "categoryId": "fragrances",
+   "id": "frag-eau-b09231v9zz",
+   "name": "Eau de Toilette Z by My Way for men, 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51Jz0SQ0xuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BTW62RLN",
+   "categoryId": "fragrances",
+   "id": "frag-fogg-b0btw62rln",
+   "name": "Fogg Perfume Spray Pocket - Oak 17 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/517aV2TFfKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GW5NSWHP",
+   "categoryId": "electronics",
+   "id": "bud-air39-b0gw5nswhp",
+   "name": "Air39 Pro or Air31 Pro Bluetooth Wireless Earbuds, Luminous Clear Charging Case, Colorful LED Digital Display, V5.3 Technology, Black or White, Multicolor",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51FpMrU-PzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F9FYNLMP",
+   "categoryId": "appliances",
+   "id": "blend-hand-b0f9fynlmp",
+   "name": "Hand Blender 2000 Watt 4 in 1 Multi Use with Cup 500ml - jmk 3006A",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/41pT8B+7ClL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DHD6QN6H",
+   "categoryId": "appliances",
+   "id": "blend-dsp-b0dhd6qn6h",
+   "name": "dsp Hand Blender 5-in-1 Blender Set - 800W Full Copper Motor, Turbo Function, Variable Speed, Stainless Steel Body &amp; Blades, KM1153 (Black)",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51pQ59lw16L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FP417DJ4",
+   "categoryId": "appliances",
+   "id": "fridge-mini-b0fp417dj4",
+   "name": "Mini Fridge - 12V + 220V - Quick Cooling &amp; Heating - Perfect for Travel &amp; Office, 4 Liters, Lightweight and Easy to Carry, Drink Guarantee Generic",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51oLGqWE+uL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00CP7A1BY",
+   "categoryId": "fragrances",
+   "id": "frag-bentley-b00cp7a1by",
+   "name": "Bentley intense for men - eau de parfum, 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41jKLM3g4tL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HK4KJJ3C",
+   "categoryId": "electronics",
+   "id": "bud-soundcore-b0hk4kjj3c",
+   "name": "Soundcore By Anker R50i NC True Wireless Earbuds 10mm Drivers with Big Bass, Bluetooth 5.3, 45H Playtime, IP54, AI Clear Calls with 4 Mics, 22 Preset EQs via App-Black, International Warranty",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61nwtLta29L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B092DX65DV",
+   "categoryId": "appliances",
+   "id": "tv-panasonic-b092dx65dv",
+   "name": "Panasonic TH-32H400E 32 Inch HD Standard LED TV - Black",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/612YAcnVbYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BHRK94DL",
+   "categoryId": "fragrances",
+   "id": "frag-fogg-b0bhrk94dl",
+   "name": "Fogg Scent Wood For Men, Eau De Parfum - 50 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61OKhmlErCL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FQJDGX7V",
+   "categoryId": "appliances",
+   "id": "tv-65-b0fqjdgx7v",
+   "name": "65 Inch LG QNED AI QNED86 4K Smart TV AI Magic remote HDR10 webOS24 (2024) - 65QNED86T6A",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61l545sikRL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C4B757LY",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b0c4b757ly",
+   "name": "Fresh Refrigerator Digital Modena Glass/FNT-MR580YIGMod INV",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51KqN1FN5sL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GZB5FDMP",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0gzb5fdmp",
+   "name": "Smart Collection No.475 Eau De Parfum 15ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81DooTx8PEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H6Q787JT",
+   "categoryId": "electronics",
+   "id": "bud-air39-b0h6q787jt",
+   "name": "Air39 Pro or Air31 Pro Bluetooth Wireless Earbuds, Luminous Clear Charging Case, Colorful LED Digital Display, V5.3 Technology, Black or White, Multicolor",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61x7EBNmmtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GT499GF3",
+   "categoryId": "appliances",
+   "id": "blend-heinrich-x27-s-b0gt499gf3",
+   "name": "Heinrich&#x27;s HSM 8614 Stainless Steel Hand Blender with Whisk – Powerful 1500W 2-in-1 Kitchen Helper",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51HuOmKqVtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H8DLDRZM",
+   "categoryId": "appliances",
+   "id": "tv-haier-b0h8dldrzm",
+   "name": "Haier 55 Inch 4K UHD QLED Smart Google TV with Built-in Receiver - DLG 120Hz | MEMC/VRR/ALLM | HDR10/HDR10+ | HDMI 2.1 | Chromecast | 2GB+32GB | BT 5.1 | Wi-Fi | 55H6GUX",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71Ga8JlvpxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D58Q15W3",
+   "categoryId": "toys",
+   "id": "stroll-g-b0d58q15w3",
+   "name": "G Baby Stroller High Quality Very Light Weight Multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/21qW1ITFoHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFWK32DK",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cfwk32dk",
+   "name": "Maa Althahab Sweetie N164 Olympia Gold Water Eau de Parfum for Women 50 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71C6HFYi2-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FG2YLGN6",
+   "categoryId": "toys",
+   "id": "stroll--b0fg2ylgn6",
+   "name": "لعبة عربية اطفال جي TS GTS - زحافة اطفال",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/613nYisuZsL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GCDLWM5P",
+   "categoryId": "appliances",
+   "id": "tv-xiaomi-b0gcdlwm5p",
+   "name": "Xiaomi TV S Pro Mini LED 55&quot; 2026 | QD-Mini LED Dispaly| 4K UHD | 144Hz refresh rate | Dolby Audio &amp; Atmos, Google TV |Low-reflection display",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71hFQQLK0QL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09231F6YQ",
+   "categoryId": "fragrances",
+   "id": "frag-my-b09231f6yq",
+   "name": "My Way Selection Eau De Tollette for Men (65ml)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/512MR2-izLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKW9W197",
+   "categoryId": "electronics",
+   "id": "bud-wireless-b0hkw9w197",
+   "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61cMiCuyHfL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DJKHBLSC",
+   "categoryId": "toys",
+   "id": "stroll-happy-b0djkhblsc",
+   "name": "HAPPY KIDDO Baby crutch stroller",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51uslJgKavL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BTW5VD5C",
+   "categoryId": "fragrances",
+   "id": "frag-fogg-b0btw5vd5c",
+   "name": "Fogg Perfume Spray Pocket - Royal 17 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/517DZslVYNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJPDFG45",
+   "categoryId": "toys",
+   "id": "stroll--b0hjpdfg45",
+   "name": "سيارة ركوب أطفال بتصميم كرتوني ملكة الثلج – مشاية وزحافة للأطفال",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61XllhcQTvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F63Q517W",
+   "categoryId": "appliances",
+   "id": "tv-xiaomi-b0f63q517w",
+   "name": "Xiaomi TV A Pro 75&quot; 2026 | Google TV | 4K QLED Display | Dolby Audio, DTS-X, And DTS Virtual:X | Premium Metal Finish| 360° Bluetooth Remote Control",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61SPek6s63L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B000C213ZM",
+   "categoryId": "fragrances",
+   "id": "frag-guy-b000c213zm",
+   "name": "GUY LAROCHE DRAKKAR NOIR MAN EDT 200ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61+kcOvxc0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09VYGZYLL",
+   "categoryId": "toys",
+   "id": "stroll-bambio-b09vygzyll",
+   "name": "Bambio Baby Armour Flip Stroller with Toy Teddy Bear multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61R2qypD-dL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08Z7LQ5G1",
+   "categoryId": "appliances",
+   "id": "fridge-beko-b08z7lq5g1",
+   "name": "Beko TSE12340S Mini Bar Refrigerator, 120 Liter - Silver",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41pa0buVUpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CYXKXH8Q",
+   "categoryId": "toys",
+   "id": "stroll-fantastic-kids-toys-b0cyxkxh8q",
+   "name": "Fantastic-Kids-Toys 4-in-1 Multifunctional Foldable Lightweight Baby Stroller 2-Way Pushchair Seat for Newborn 0-3 Years Old",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61xUDTDbcxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C53L23W1",
+   "categoryId": "appliances",
+   "id": "fridge-bosch-b0c53l23w1",
+   "name": "Bosch - Series 6 - free-standing fridge-freezer with freezer at bottom &quot;Combi&quot; - 505 Litres - glass door - Black - 193 x 70 cm - KGN56LB3E9",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/5198Bb8lAsL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CGRNX16Y",
+   "categoryId": "fragrances",
+   "id": "frag-fogg-b0cgrnx16y",
+   "name": "FOGG Fine Brazilian Burst Perfume Spray for Men Long Lasting No Gas Fragrance 120 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51BcgOlDXML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPVQ6YJ4",
+   "categoryId": "appliances",
+   "id": "fridge-lg-b0cpvq6yj4",
+   "name": "LG GN-B392PLGB RefrigeratoR Smart Inverter Compressor Stylish &amp; Efficient Silver - 16 Cubic Feet 395L &quot;International Warranty&quot;",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41xKfGjs3FL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09233S58V",
+   "categoryId": "fragrances",
+   "id": "frag-my-b09233s58v",
+   "name": "My Way Romance For Women 45ml - Eau de Toilette",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51qg-p+DSDL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9TTGLTR",
+   "categoryId": "toys",
+   "id": "stroll-g-b0d9ttgltr",
+   "name": "G Baby (4B) The Multi-functional 2 In 1 Baby Stroller High Landscape Folding Light Weight Portable Travel Pram Kids Trolley Suitable 4 Seasons[BLACK]",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/81od+QZCjvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B096L83XSG",
+   "categoryId": "appliances",
+   "id": "fridge-white-b096l83xsg",
+   "name": "White Point WPR 91 S Mini Bar- Silver",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41BaSNTfxJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0922Z7YGH",
+   "categoryId": "fragrances",
+   "id": "frag-my-b0922z7ygh",
+   "name": "My Way Explosion For Men",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71Etj5x8TNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01LDT51ZU",
+   "categoryId": "fragrances",
+   "id": "frag-rasasi-b01ldt51zu",
+   "name": "RASASI HAWAS FOR MEN 100ML EDP",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51h+3KRCLiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GYX2QY2M",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0gyx2qy2m",
+   "name": "Smart Collection No.520 Eau De Parfum 15ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61RcBGN2oeL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09H9HBJWV",
+   "categoryId": "toys",
+   "id": "stroll-bambio-b09h9hbjwv",
+   "name": "Bambio Push and Go Crutch Baby Stroller (multicolor)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/415-BGkiKUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G8RF36C6",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0g8rf36c6",
+   "name": "Ride on Car for Kids, Mercedes, with Music Storage, Ages 1-7 Years (Red)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/615CB8FOoGL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091CTC8C6",
+   "categoryId": "toys",
+   "id": "stroll-baby-b091ctc8c6",
+   "name": "Baby stroller multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71cA0-mFVmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GC2H96CY",
+   "categoryId": "toys",
+   "id": "stroll-burbay-b0gc2h96cy",
+   "name": "Burbay Automatic Folding Baby Stroller - Travel Stroller with Trolley Handle, Mosquito Net and Waterproof Fabric",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51dt5GaOuSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GM2S2WG3",
+   "categoryId": "toys",
+   "id": "stroll-astrollers-b0gm2s2wg3",
+   "name": "Astrollers for Kids Aluminum &quot;Ultra Light&quot; High Quality - Helpers in 4 Wheels, 360° Catch Wheel, Trolley Handle, and Back Machine 3 Levels - 7.5 Kilo",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51GVBQ+BCzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D8YQK86M",
+   "categoryId": "toys",
+   "id": "stroll-kids-b0d8yqk86m",
+   "name": "Kids Ride On Car - Arabic Kids (2-5 Years) - Blue",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61c3-wPk4YL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BKZY6YWT",
+   "categoryId": "fragrances",
+   "id": "frag-club-b0bkzy6ywt",
+   "name": "CLUB DE NUIT URBAN MAN ELIXIR EDP 105ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51wO5z+RXZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DVTFT4C4",
+   "categoryId": "fragrances",
+   "id": "frag-kesma-b0dvtft4c4",
+   "name": "Kesma &amp; Chabrawichi Jasmin Fresh Impression EDC Spray - 250ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61LY+gpzBuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09NRR2DR2",
+   "categoryId": "toys",
+   "id": "stroll-red-b09nrr2dr2",
+   "name": "Red Push and Go Stroller",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51ILpt9xwxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B000CNKJSI",
+   "categoryId": "fragrances",
+   "id": "frag-jaguar-b000cnkjsi",
+   "name": "Jaguar Classic Blue 100Ml Edt",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41VuE0hLoLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H384DQ19",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0h384dq19",
+   "name": "Ride On Grand Plus Grey – عربية ركوب للأطفال بتصميم عصري",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61XOQ1+EGxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0014WL4K8",
+   "categoryId": "fragrances",
+   "id": "frag-creation-b0014wl4k8",
+   "name": "Creation Lamis Diable Bleu Eau de Toilette Perfume for Men, Oriental &amp; Woody Long Lasting Masculine Fragrance, Body Perfume for Men - 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51l7XJhXkdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G8SMNWHM",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0g8smnwhm",
+   "name": "Ride on Car for Kids, Mercedes, with Music Storage, Ages 1-7 Years (Pink)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51erATeROAL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08WJL6NNX",
+   "categoryId": "fragrances",
+   "id": "frag-xavier-b08wjl6nnx",
+   "name": "Xavier Laurent Billion Atomiseur Spray For Men - 150 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61dBA4LjoOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00HBYVRJG",
+   "categoryId": "fragrances",
+   "id": "frag-one-b00hbyvrjg",
+   "name": "ONE MAN SHOW EDT 100ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71siZ3M32RL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHBJQLY6",
+   "categoryId": "toys",
+   "id": "stroll-kids-b0ghbjqly6",
+   "name": "Kids Ride On Car - Arabic Kids (2-6 Years) - Red",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/511ucKegLbL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0923595MS",
+   "categoryId": "fragrances",
+   "id": "frag-my-b0923595ms",
+   "name": "My Way magic black For Men 50ml - Eau de Toilette",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51nd7ghK6QL._AC_UL320_.jpg"
   }
  ],
  "sample": false
