@@ -1,0 +1,56 @@
+{
+ "alertChannel": "whatsapp-via-muse",
+ "alertChannelsDisabled": [
+  "telegram"
+ ],
+ "alertThresholdPct": 30,
+ "checkIntervalHours": 4,
+ "currency": "EGP",
+ "freeOnly": true,
+ "maxProducts": 4000,
+ "notes": [
+  "FREE ONLY — no paid API, hosting, or service. GitHub and Cloudflare basic free tiers are acceptable. No payment is required to run this project.",
+  "PERSONAL, NON-PROFIT USE ONLY — for Amr's own purchases, to get the best deals for himself.",
+  "Baseline = actual selling price recorded on the FIRST pull, never Amazon's list / was price.",
+  "Alert when current price is >= 30% below baseline; alerts go to data/alerts-outbox.json for Muse to forward on WhatsApp. There is no Telegram anywhere.",
+  "Layer 1 (multi-lane, union coverage): per product (a) VM direct plain fetch, then (b) Cloudflare Workers fetch proxy (worker.js, deployed as amz-fetch-test) — called ONLY when direct fails, so Worker quota (100,000 requests/day) is spent only where needed. A/B test 2026-11-27 (same 100 ASINs, evening peak): direct 36/100, Worker 25/100, union 84/100. curl_cffi deliberately NOT used (33/100 VM, 32/100 GitHub — no better than plain fetch on amazon.eg).",
+  "Layer 2 (daily verification): GitHub Actions split — 4 accounts x 1,000 products, ~1 full sweep/day each from fresh runner IPs. See config/slices.json.",
+  "Layer 3 (fallback only): ScrapingAnt free tier (10,000 credits/month, no card). Used ONLY when BOTH the direct fetch and the Worker return blocked or no-price. Needs SCRAPINGANT_API_KEY in the environment (or a GitHub secret); without it the fallback is skipped silently.",
+  "The product list is user-editable: edit config/products.json to change what is tracked — no code changes needed. Append new products at the END of the list so slice boundaries stay stable.",
+  "Priority buckets: hot products (flagged priority 'hot', or a live drop below baseline in the last 7 days) are checked first in every run; the rest run oldest-first.",
+  "Residential lanes (Bright Data 5,000 req/mo, ScrapingRobot 5,000/mo) are surgical only: products blocked on all datacenter lanes, and verifying a suspected 30%+ drop before an alert is emitted. Keys: BRIGHTDATA_API_KEY (+BRIGHTDATA_ZONE), SCRAPINGROBOT_API_KEY.",
+  "AIPriceHistory cross-check (100 products/week, key AIPH_API_KEY): independent second source for listed ASINs only, via --cross-check. Never a pricing lane."
+ ],
+ "paidServices": "none",
+ "personalUseOnly": "Personal, non-profit use only — Amr's own purchases, to get the best deals for himself.",
+ "productListFile": "config/products.json",
+ "scraper": {
+  "concurrency": 5,
+  "delayBetweenRequestsMs": 500,
+  "maxRetries": 1,
+  "provider": "multi-lane: direct + cloudflare-workers-proxy + scrapingant-fallback",
+  "timeoutMs": 30000,
+  "workerUrl": "https://amz-fetch-test.roqia78323.workers.dev"
+ },
+ "site": "amazon.eg",
+ "slices": {
+  "count": 4,
+  "size": 1000
+ },
+ "priorityBuckets": {
+  "hot": {
+   "description": "Checked first in every run: products flagged priority 'hot' in config/products.json (the 71 seed cookers) plus any product whose current price is below its baseline with a reading in the last 7 days.",
+   "rules": [
+    "product.priority == 'hot'",
+    "currentEgp < baselineEgp AND lastCheckedAt within 7 days"
+   ]
+  },
+  "normal": {
+   "description": "Everything else, oldest-first by lastCheckedAt (never-checked first)."
+  }
+ },
+ "crossCheck": {
+  "aiPriceHistoryAsins": [],
+  "notes": "AIPriceHistory cross-check list (max 100 ASINs — the free weekly budget). Only used with --cross-check; never a pricing lane. Fill with the ~100 highest-value / most-volatile ASINs once the list grows. Initially empty."
+ }
+}
