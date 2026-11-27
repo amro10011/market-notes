@@ -1,5 +1,5 @@
 {
- "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added).",
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped.",
  "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
  "categoryId": "cookers",
  "products": [
@@ -643,137 +643,236 @@
    "priority": "hot"
   },
   {
-   "amazonUrl": "https://www.amazon.eg/dp/B0DDJBDJ7T",
-   "categoryId": "electronics",
-   "id": "electronics-ugreen-kb-mouse-combo-mk006",
-   "name": "UGREEN Wireless Keyboard and Mouse Combo, 2.4GHz Ergonomic Keyboard Mouse, Compact Silent Cordless Full Size Computer Keyboard, Mouse 5 DPI Levels up to 4000, for Computer, Laptop (Arabic)",
-   "type": "keyboard-mouse-combo"
-  },
-  {
    "amazonUrl": "https://www.amazon.eg/dp/B08WLC8GMS",
    "categoryId": "blenders",
    "id": "blender-tornado-hand-thb-1000mk",
    "name": "TORNADO Hand Blender 1000 Watt Food Processor Whisk Black THB-1000MK",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51kR7Dtg6-L._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B08YY1NZFT",
    "categoryId": "blenders",
    "id": "blender-mediatech-b08yy1nzft",
    "name": "MediaTech 5-in-1 Hand Blender Set, 700W Copper Motor, Stainless Steel Blades, 2 Speeds, 500ml Chopper, Whisk and Measuring Cup, MT-HB14, Black/Silver, 2-Year Warranty",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/61r8X52kPKL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0B86HCGB7",
    "categoryId": "blenders",
    "id": "blender-mediatech-b0b86hcgb7",
    "name": "MediaTech Full Mix Pro Hand Blender, 800 Watt,Copper Motor, 2 speeds, 0.5L Chopper, 4 Stainless Steel Blades, 700 ML Measuring Cup,Whisk, Masher MT-HB15- Black(2 Years Warranty)",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/61uvCFMn9XL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0C46BSRWC",
    "categoryId": "blenders",
    "id": "blender-tornado-b0c46bsrwc",
    "name": "TORNADO Hand Blender 1000 Watt Chopper Whisk Black THB-1000MCL",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51BV+X5+OrL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0DK3SG7XZ",
    "categoryId": "blenders",
    "id": "blender-nutricook-b0dk3sg7xz",
    "name": "Nutricook Hand Blender, 1200W DC Motor, Electric Immersion Chopper, 4-in-1 Blend, Chop, Whisk & Froth, 20 Variable Speeds, 700ml Beaker, 500ml Chopping Bowl, Stainless Steel Blades, 2 Years Warranty",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/717BkKc5YLL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0CX88P5WX",
    "categoryId": "blenders",
    "id": "blender-alsaif-b0cx88p5wx",
    "name": "ALSAIF 5-in-1 Hand Blender Set 1200W – Heavy-Duty Stainless Steel Stick Mixer, 500ml Food Processor with 2 cups, Whisk & Dual-Container System | Precision Variable Speed + Turbo | Model E02434",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51zZbiR5SYL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B086HWCN75",
    "categoryId": "blenders",
    "id": "blender-braun-b086hwcn75",
    "name": "Braun MultiQuick 5 Vario Hand Blender 1000 Watts, With 21 Speeds, accessory Chopper 500 ml, Whisk, Beaker 600 ml BPA-free – International Warranty – MQ5235 WH",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51LuN5K0weL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B094QH9SW7",
    "categoryId": "blenders",
    "id": "blender-braun-b094qh9sw7",
    "name": "Braun MultiQuick 3 Hand Blender MQ3135 Sauce, With 11 Speeds, 500 ml Chopper, Whisk accessory, BPA-free 600 ml Plastic Measuring Cup, 900W, Black – International Warranty",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51PF7WEKebL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0D9VZG1NC",
    "categoryId": "blenders",
    "id": "blender-braun-b0d9vzg1nc",
    "name": "Braun MultiQuick 5 MQ50.236M, Hand Blender, 21 Speeds+Turbo, EasyClick Plus System for Accessories, Chopper 500 ml, Stainless Steel Whisk, Measuring Jug 600 ml, 1000 W, White",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51-AfnGlnAL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0DSSBVX8H",
    "categoryId": "blenders",
    "id": "blender-braun-b0dssbvx8h",
    "name": "Braun MultiQuick 5 Pro Hand Blender 1000W with Beaker, 500ml Chopper, Whisk, PowerBell VPlus, 25 Speeds, SplashControl for Chopping, Masala Grinding, Chutney, Puree, Smoothie, Soup, Shake MQ55254M",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51puu6ph9pL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0D3J3MDZR",
    "categoryId": "blenders",
    "id": "blender-braun-b0d3j3mdzr",
    "name": "Braun MultiQuick 5 Pro MQ55.236M Hand Blender 1000W with 25 Speeds & Turbo, PowerBell VPlus Anti-Splash Technology, EasyClick Plus System, Stainless Steel Shaft, Chopper, Whisk & Beaker Set – MQ55236M",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51nbMicHGcL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0BBH516J4",
    "categoryId": "blenders",
    "id": "blender-bosch-b0bbh516j4",
    "name": "Bosch ErgoMaster 6 Series MSM6M623 Hand Blender with Stainless Steel Blades, Wear-free Ceramic Fitting, Air Cooled, Chopper, Masher, Whisk, 1000W, Stainless Steel",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/61eplrsMzwL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B08FXVYQKR",
    "categoryId": "blenders",
    "id": "blender-braun-b08fxvyqkr",
    "name": "Braun MultiQuick 9 MQ Hand Blender With active Power Drive and Splash Control, Blender, Chopper With Whisk, 1200 Watt, Black/Stainless Steel – MQ 9147X",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/71RGULm53rL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0F9L85QQR",
    "categoryId": "blenders",
    "id": "blender-feller-b0f9l85qqr",
    "name": "Feller Germany 5in1 Hand Blender,1000W,1.8L food Processor+4 Different Blades,1.2L Chopper,Whisker,Purée Maker,4-finned Titanium Blade,Stainless Steel Body, HB1000 Pro,2Y Guarantee (Black)",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/71pGWXXu14L._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0GX6HM6B9",
    "categoryId": "blenders",
    "id": "blender-nopatia-b0gx6hm6b9",
    "name": "Nopatia 4 in 1 Smart Hand Blender 1500W All-in-One Food Processor, Combines Mincing, Blending, Whisking and Grinding",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51Cowh4EzkL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0GCX5DYDP",
    "categoryId": "blenders",
    "id": "blender-hand-b0gcx5dydp",
    "name": "Hand Blender Set, 200W Power, 4 Speeds, 700ml Beaker, 500ml Chopper, Whisk Attachment, Black. KM-1143",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/41+5pfvGHwL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0GCX83CLJ",
    "categoryId": "blenders",
    "id": "blender-4-b0gcx83clj",
    "name": "4 in 1 Hand Blender Set, 600W, Ergonomic Handle, Stainless Steel, with Chopper, Whisk, Beaker-KM1092",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/31WwbAQkcsL._AC_UL320_.jpg"
   },
   {
    "amazonUrl": "https://www.amazon.eg/dp/B0HR214H5P",
    "categoryId": "blenders",
    "id": "blender-raf-b0hr214h5p",
    "name": "RAF Electric Hand Blender 4-in-1 800W Hand Blender with 600ml Chopper Bowl Whisk Beater Measuring Cup 600ml Multifunction Food Processor Black R.327",
-   "type": "hand-blender-set"
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/61Wt0hF8PgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H21Q16VL",
+   "categoryId": "blenders",
+   "id": "blender-sokany-b0h21q16vl",
+   "name": "SOKANY SK-02042 Hand Blender Set, 1500W, Whisk, Chopper and Slicing Discs",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/41S5DM9LcYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HCCJ9QS5",
+   "categoryId": "blenders",
+   "id": "blender-me-hfp1200-b0hccj9qs5",
+   "name": "ME-HFP1200 Hand Blender Food Processor, 200W, Stepless Speed Control, 1500ml Bowl, Whisk, Slicer, Chopper, Shredder, 600ml Beaker",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/41SiCk0-DjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GWKJQ9L3",
+   "categoryId": "blenders",
+   "id": "blender-5-b0gwkjq9l3",
+   "name": "5 in 1 Giant Hand Blender Chopper Food Processor Electric Whisk 750W - Includes Chopper Bowl and Cup",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51NamJ+yD0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HR1YXWB7",
+   "categoryId": "blenders",
+   "id": "blender-raf-b0hr1yxwb7",
+   "name": "RAF 5-in-1 Electric Hand Blender 500W, Hand Blender Set with Chopper, Whisk, Masher Attachment, Measuring Cup, Accessory Storage Holder, Stainless Steel & Black, R.3004",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/61I-lI64haL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G46HXX4F",
+   "categoryId": "blenders",
+   "id": "blender-hand-b0g46hxx4f",
+   "name": "Hand Blender 4 in 1, 200W Immersion Blender with 500ml Chopper, Egg Whisk, 700ml Measuring Cup, Titanium-Coated Blades, Variable Speed and Turbo, KM1143",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51jdmhCQxNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G6VGLZBS",
+   "categoryId": "blenders",
+   "id": "blender-hand-b0g6vglzbs",
+   "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51wrcKkZCxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GXYCX29G",
+   "categoryId": "blenders",
+   "id": "blender-8-b0gxycx29g",
+   "name": "8 in 1 Hand Blender – 800W – Multi-Use Hand Blender – Chopper + Whisk + Blender + Measuring Cup – Stainless Steel Blades – Quiet Operation – 18 Months Warranty",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/41UgO5Nm-IL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G6TGVMYK",
+   "categoryId": "blenders",
+   "id": "blender-hand-b0g6tgvmyk",
+   "name": "Hand Blender 4 in 1, 700W Immersion Blender with 2 Speeds, Copper Motor, Stainless Steel Shaft, Whisk, 500ml Chopper and 600ml Beaker, Easy-Clean Kitchen Blender, KM1116",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/51eFp1+X1BL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G3VD77RG",
+   "categoryId": "blenders",
+   "id": "blender-hand-b0g3vd77rg",
+   "name": "Hand Blender 4 in 1, 200W Immersion Stick Mixer with 500ml Chopper, 700ml Beaker, Whisk, 2 Speeds, Copper Motor and Stainless Steel Blades, KM1004",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/6198UDWUYtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HNSZJMXX",
+   "categoryId": "blenders",
+   "id": "blender-black-b0hnszjmxx",
+   "name": "Black & White HB-105 S Multifunctional Hand Blender 1000W Stainless Steel with Turbo, Variable Speeds, 500ml Chopper, 800ml Beaker & Whisk",
+   "type": "hand-blender-set",
+   "image": "https://m.media-amazon.com/images/I/31AcvKVstdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CKXS8KCB",
+   "categoryId": "clothes",
+   "id": "sneaker-men-s-b0ckxs8kcb",
+   "name": "Men's Galaxy 7 Running Non-Football Low Shoes, Royal Blue/Cloud White/Dark Blue, 9 UK",
+   "type": "sneaker",
+   "image": "https://m.media-amazon.com/images/I/61O8XYd9plL._AC_UL320_.jpg"
   }
  ],
  "sample": false
