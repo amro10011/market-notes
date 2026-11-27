@@ -1,0 +1,647 @@
+{
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71.",
+ "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
+ "categoryId": "cookers",
+ "products": [
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BD5WX5RL",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-max11-80",
+   "name": "Unionaire MAX11 80 — freestanding gas cooker, 5 burners, 60x80 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DWV58N9Z",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-5burner-60x85",
+   "name": "Unionaire 5-burner freestanding gas cooker, 60x85 cm, stainless steel (note: buyer reviews on this listing are poor)",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08Y8XW56C",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-lagermania-9c10grb1x4aww",
+   "name": "La Germania 9C10GRB1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, silver",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0971GRKGP",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-coolmax-zcg94396xa",
+   "name": "Zanussi CoolMax ZCG94396XA — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B096L7WZ9N",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-kiriazi-6400s",
+   "name": "Kiriazi 6400S — freestanding gas cooker, 4 burners, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CGM871S9",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-rock-500016094",
+   "name": "Fresh Rock 500016094 — freestanding gas cooker, 4 burners, 60x60 cm, stainless steel, auto ignition",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B3DQK14Z",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-alahram-50x50",
+   "name": "Al Ahram Gas 50x50 — freestanding gas cooker, 4 burners, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09B8VX138",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-technogaz-55x55",
+   "name": "Techno-Gaz 55x55 — freestanding gas cooker, 4 burners, black/silver",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01J5KSPM0",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-bosch-series8-hjy5g7v61s",
+   "name": "Bosch Series 8 HJY5G7V61S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01J5KTUJW",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-bosch-series6-hgp3i8w50s",
+   "name": "Bosch Serie 6 HGP3I8W50S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FFN8RKKG",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-bosch-hgv1f8y50s",
+   "name": "Bosch HGV1F8Y50S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FQKJN6LC",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-lagermania-9h10gla1x4aww",
+   "name": "La Germania Supremo 9H10GLA1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FQKVKVV9",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-lagermania-9l10g4a1x4aww",
+   "name": "La Germania Moderna+ 9L10G4A1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H55L54QX",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-lagermania-9g10g1a1x4aww",
+   "name": "La Germania Eleganza 9G10G1A1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091NY1NHJ",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-modena",
+   "name": "Fresh Modena — freestanding gas cooker, 5 burners, 60x90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B096L78VYF",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-kiriazi-8900",
+   "name": "Kiriazi 8900 — freestanding gas cooker, 5 burners, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09B91NLYM",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-universal-8805-turbo",
+   "name": "Universal 8805 Turbo — freestanding gas cooker, 5 burners, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CJGMSPHG",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-forno-55-80",
+   "name": "Fresh Forno — freestanding gas cooker, 5 burners, 55x80 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FD8VGW4V",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-coolmax-zcg94396xb",
+   "name": "Zanussi CoolMax ZCG94396XB (new edition) — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GNK2TNPJ",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-beko-bggr12113gxf",
+   "name": "Beko Flame+ BGGR 12113 GXF — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FCXWLWNC",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-coolcast-60",
+   "name": "Zanussi CoolCast (new edition) — freestanding gas cooker, 4 burners, 60 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CJYFLTHP",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-global-55x55",
+   "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, black/stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HH432K77",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-technogalaxy-4burner",
+   "name": "Techno Galaxy — freestanding gas cooker, 4 burners, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BBRRHSVK",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-coolmax-zcg64396xa",
+   "name": "Zanussi CoolMax 60 ZCG64396XA — freestanding gas cooker, 4 burners, 60 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BKWFM4Y7",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-world-55x55",
+   "name": "World — freestanding gas cooker, 4 burners, 55x55 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HMM28D5L",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-technochef-55x55",
+   "name": "Techno Chef — freestanding gas cooker, 4 burners, 55x55 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DST71HJX",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-beko-bggr11225gb",
+   "name": "Beko BGGR11225GB — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H2R8D7ZN",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-super-steel-60x90",
+   "name": "Unionaire Super Steel 60x90 — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H9JGPSXK",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-gusto-c69ss",
+   "name": "Unionaire Gusto C69SS — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQ73GLVQ",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-eco-90x60",
+   "name": "Unionaire Eco 90x60 — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GCGRX6WW",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-universal-classic",
+   "name": "Universal Classic — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GTW5N31X",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-midea-mfo-mg36le",
+   "name": "Midea MFO-MG36LE(SS)-VT — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKND2M79",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-chefcook-90x60",
+   "name": "Chef Cook 90x60 — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLXTRMBD",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-mg-professional-90x60",
+   "name": "MG Professional 90x60 — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLXVP7V6",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-mg-panorama-family-chef",
+   "name": "MG Panorama Family Chef — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLXWX56K",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-mg-professional-80x60",
+   "name": "MG Professional 80x60 — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLY14SFC",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-mg-black-knight-family-chef",
+   "name": "MG Black Knight Family Chef — freestanding gas cooker, 5 burners",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FF3MG52Y",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-jumbo-star",
+   "name": "Fresh Jumbo Star — freestanding gas cooker, 5 burners, 60x90 cm, silver",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CDWVW1W6",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-global-55x55-silver",
+   "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, silver, stainless steel top",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CJYG4SX7",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-global-55x55-black-enamel",
+   "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, black, enamel top",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09GFDW73W",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-mastercook-101",
+   "name": "Master Cook 101 — freestanding gas cooker, 4 burners, silver, full stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09GFDT5HB",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-mastercook-102",
+   "name": "Master Cook 102 — freestanding gas cooker, 4 burners, silver, full stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B3DTH9YP",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-alahram-60x60",
+   "name": "Al Ahram Gas 60x60 — freestanding gas cooker, 4 burners, silver/black",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G4XJGW77",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-jumbo-90cm",
+   "name": "Fresh Cooker Jumbo 90 cm — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel, fan, oven & grill safety",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GV1FGSBF",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-hero-master-cook",
+   "name": "Unionaire Hero Master Cook — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DVT35JNN",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-tastemax-zcg92686xa",
+   "name": "Zanussi TasteMax ZCG92686XA — freestanding gas cooker, 5 burners, 90 cm, silver, gas oven hob, full safety",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DPN5FNSY",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-union-gas-4burner-55x55",
+   "name": "Union Gas Cooker — freestanding gas cooker, 4 burners, 55x55 cm, full stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H3R7GHRD",
+   "burners": 4,
+   "categoryId": "cookers",
+   "id": "cooker-technogalaxy-white-4burner-55x55",
+   "name": "TechnoGalaxy White — freestanding gas cooker, 4 burners, 55x55 cm, white",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09BG43W14",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-moderno-80x55",
+   "name": "Fresh Moderno 80x55 — freestanding gas cooker, 5 burners, full safety, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9P3KWQT",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-first-cook-5burner-steel",
+   "name": "First Cook Cooker — freestanding gas cooker, 5 burners, full stainless steel, 7 years warranty",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9P3XDKF",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-first-cook-5burner-black-gold-80x60",
+   "name": "First Cook Cooker — freestanding gas cooker, 5 burners, auto ignition, 80x60 cm, black gold",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CQ316R5M",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-flat-hafr90cm",
+   "name": "Fresh Flat Gas 90cm — freestanding gas cooker, 5 burners, stainless steel, HAFR90CMSC1-8869",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQ5C1JL6",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-gusto-90x60-black",
+   "name": "Unionaire Gusto Gas Cooker 90x60 — freestanding gas cooker, 5 burners, black",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GYHZV8GX",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-longlife-golden-plus",
+   "name": "LONGLIFE Golden Plus — freestanding gas cooker, 5 burners, 60x90 cm",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHL1MS87",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-bosch-hgv1f8y52s",
+   "name": "Bosch HGV1F8Y52S — freestanding gas cooker, 5 burners, 90 cm, 147 L, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H5RH5CSG",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-bosch-hgv1f8y52s-2",
+   "name": "Bosch HGV1F8Y52S — freestanding gas cooker, 5 burners, 90 cm, 147 L, stainless steel (2nd listing)",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHFH5LP5",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-toshiba-rla2-90mg5ge-em",
+   "name": "Toshiba RLA2-90MG5GE-EM — freestanding gas cooker, 5 burners, 90 cm, full safety, Morandi Grey",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HR3N526Q",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-icook-pro-c69",
+   "name": "Unionaire iCook Pro C69SS — freestanding gas cooker, 5 burners, 60x90 cm, silver/black",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CYF5YV3H",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-tecnogas-techno-jazz",
+   "name": "Tecnogas Techno Jazz — freestanding gas cooker, 5 burners, 60x90, full stainless, oven fan",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HR6D2H65",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-coolcast-90x60",
+   "name": "Zanussi Cool Cast ZCG91236XB — freestanding gas cooker, 5 burners, 90x60 cm, cooling fan",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQVF51T2",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-tecnogas-5burner-60x80",
+   "name": "Tecnogas — freestanding gas cooker, 5 burners, 60x80 cm, stainless steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FJ5VNSSX",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-beko-gas-cooker",
+   "name": "Beko Gas Cooker - 90 cm - 5 Burners - Cast Iron Holders - Cooling and Cooking Fans - Full Safety - Stainless Steel - BGGR 11125 GB",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HR6M8124",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-zanussi-cool-max-gas",
+   "name": "Zanussi Cool Max Gas Cooker 90x60 cm, 5 Burners, Digital Screen, Cooling Fan, Cast Iron Pan Support, Full Safety, Free Standing Cooker with Oven, ZCG94396XB, Stainless Steel",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FG1LZLCV",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-real-tech-plus-5",
+   "name": "REAL TECH PLUS 5 BURNERS 60 * 90 CM FULL STAINLESS FAN AUTO-IGNITION ROOM BURNERS 902202",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08Y8VMLYL",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-unionaire-uni-gas-stainless",
+   "name": "Unionaire Uni Gas Stainless Steel 5 Gas Burners Cooker, 60 x 90 cm, Silver and Black - C6090SS-AC-187-F",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HSLX1YM3",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-chef-cook-5-burner",
+   "name": "Chef Cook 5 Burner Gas Cooker Full Stainless Steel 60 x 80 cm with Fan",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G5BHJFHN",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-al-ahram-cooker-5",
+   "name": "Al Ahram Cooker, 5 Burners, 80x60 cm, Full Stainless with Fan",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H7X2D5PT",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-gas-cooker-90-x",
+   "name": "Gas Cooker 90 x 60 cm, 5 Italian Gas Burners, Fan Oven with Thermostat, Motorized Rotisserie, Cast Iron Pan Supports, Digital Timer, Grey, 900201",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FD8SGHNP",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-gas-cooker-90cm-cool",
+   "name": "Gas cooker 90cm Cool Cast (New Edition), 5-burner, with gas oven hob, full safety, silver ZCG91236XB",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DSRC3W8Z",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-rock-mirror-gas",
+   "name": "Fresh Rock Mirror Gas Cooker, 90x60, 5 Burners, Mechanical,5 Burners, 60×90 cm, Full Safety, Oven Fan, Hydraulic Door, Black",
+   "type": "freestanding",
+   "priority": "hot"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01KXFL4N8",
+   "burners": 5,
+   "categoryId": "cookers",
+   "id": "cooker-fresh-hummer-90x60-gas",
+   "name": "Fresh Hummer 90x60 Gas Cooker -Silver-Full Safty-Digital Stainless",
+   "type": "freestanding",
+   "priority": "hot"
+  }
+ ],
+ "sample": false
+}
