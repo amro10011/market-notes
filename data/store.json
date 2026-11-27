@@ -1,0 +1,2177 @@
+{
+  "createdAt": "2026-11-27T15:24:42.594Z",
+  "products": {
+    "cooker-zanussi-coolmax-zcg94396xa": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:44.150Z",
+          "priceEgp": 19500,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:33.639Z",
+          "priceEgp": 19500,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:11.302Z",
+          "priceEgp": 19500,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:53.553Z",
+          "priceEgp": 19500,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 19500,
+      "baselineSetAt": "2026-11-27T15:24:44.150Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 19500,
+      "lastCheckedAt": "2026-11-27T18:36:53.553Z",
+      "id": "cooker-zanussi-coolmax-zcg94396xa",
+      "name": "Zanussi CoolMax ZCG94396XA — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0971GRKGP"
+    },
+    "cooker-lagermania-9h10gla1x4aww": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:44.926Z",
+          "priceEgp": 25804,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:33.944Z",
+          "priceEgp": 25804,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:49.338Z",
+          "priceEgp": 25804,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:36.457Z",
+          "priceEgp": 25804,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 25804,
+      "baselineSetAt": "2026-11-27T15:24:44.926Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 25804,
+      "lastCheckedAt": "2026-11-27T18:36:36.457Z",
+      "id": "cooker-lagermania-9h10gla1x4aww",
+      "name": "La Germania Supremo 9H10GLA1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FQKJN6LC"
+    },
+    "cooker-lagermania-9l10g4a1x4aww": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:45.050Z",
+          "priceEgp": 32892.56,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:26:12.264Z",
+          "priceEgp": 32892.56,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:06.410Z",
+          "priceEgp": 32892.56,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:49.423Z",
+          "priceEgp": 32892.56,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 32892.56,
+      "baselineSetAt": "2026-11-27T15:24:45.050Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 32892.56,
+      "lastCheckedAt": "2026-11-27T18:36:49.423Z",
+      "id": "cooker-lagermania-9l10g4a1x4aww",
+      "name": "La Germania Moderna+ 9L10G4A1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FQKVKVV9"
+    },
+    "cooker-bosch-series8-hjy5g7v61s": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:45.140Z",
+          "priceEgp": 31000,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:34.017Z",
+          "priceEgp": 31000,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:11.826Z",
+          "priceEgp": 31000,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:55.492Z",
+          "priceEgp": 31000,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 31000,
+      "baselineSetAt": "2026-11-27T15:24:45.140Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 31000,
+      "lastCheckedAt": "2026-11-27T18:36:55.492Z",
+      "id": "cooker-bosch-series8-hjy5g7v61s",
+      "name": "Bosch Series 8 HJY5G7V61S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B01J5KSPM0"
+    },
+    "cooker-lagermania-9g10g1a1x4aww": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:45.559Z",
+          "priceEgp": 30150,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:02.542Z",
+          "priceEgp": 32999,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:47.816Z",
+          "priceEgp": 32950,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 30150,
+      "baselineSetAt": "2026-11-27T15:24:45.559Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 32950,
+      "lastCheckedAt": "2026-11-27T18:36:47.816Z",
+      "id": "cooker-lagermania-9g10g1a1x4aww",
+      "name": "La Germania Eleganza 9G10G1A1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H55L54QX"
+    },
+    "cooker-fresh-modena": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:45.562Z",
+          "priceEgp": 23699,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:01.206Z",
+          "priceEgp": 23699,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:45.449Z",
+          "priceEgp": 23699,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 23699,
+      "baselineSetAt": "2026-11-27T15:24:45.562Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 23699,
+      "lastCheckedAt": "2026-11-27T18:36:45.449Z",
+      "id": "cooker-fresh-modena",
+      "name": "Fresh Modena — freestanding gas cooker, 5 burners, 60x90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B091NY1NHJ"
+    },
+    "cooker-kiriazi-8900": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:46.058Z",
+          "priceEgp": 14900,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:34.867Z",
+          "priceEgp": 14900,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:11.642Z",
+          "priceEgp": 14900,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:54.597Z",
+          "priceEgp": 14900,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 14900,
+      "baselineSetAt": "2026-11-27T15:24:46.058Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 14900,
+      "lastCheckedAt": "2026-11-27T18:36:54.597Z",
+      "id": "cooker-kiriazi-8900",
+      "name": "Kiriazi 8900 — freestanding gas cooker, 5 burners, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B096L78VYF"
+    },
+    "cooker-zanussi-coolcast-60": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:46.298Z",
+          "priceEgp": 12087,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:35.105Z",
+          "priceEgp": 12087,
+          "source": "worker"
+        }
+      ],
+      "baselineEgp": 12087,
+      "baselineSetAt": "2026-11-27T15:24:46.298Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 12087,
+      "lastCheckedAt": "2026-11-27T15:27:35.105Z",
+      "id": "cooker-zanussi-coolcast-60",
+      "name": "Zanussi CoolCast (new edition) — freestanding gas cooker, 4 burners, 60 cm, stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FCXWLWNC"
+    },
+    "cooker-technogalaxy-4burner": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:46.333Z",
+          "priceEgp": 3999,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:00.989Z",
+          "priceEgp": 3999,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:46.258Z",
+          "priceEgp": 3999,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 3999,
+      "baselineSetAt": "2026-11-27T15:24:46.333Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 3999,
+      "lastCheckedAt": "2026-11-27T18:36:46.258Z",
+      "id": "cooker-technogalaxy-4burner",
+      "name": "Techno Galaxy — freestanding gas cooker, 4 burners, stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HH432K77"
+    },
+    "cooker-beko-bggr12113gxf": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:46.554Z",
+          "priceEgp": 16189,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:35.265Z",
+          "priceEgp": 16189,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:13.600Z",
+          "priceEgp": 16189,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 16189,
+      "baselineSetAt": "2026-11-27T15:24:46.554Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 16189,
+      "lastCheckedAt": "2026-11-27T18:36:56.899Z",
+      "id": "cooker-beko-bggr12113gxf",
+      "name": "Beko Flame+ BGGR 12113 GXF — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GNK2TNPJ",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-27T18:36:56.899Z"
+    },
+    "cooker-universal-classic": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:47.563Z",
+          "priceEgp": 10499,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:01.273Z",
+          "priceEgp": 10499,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:46.872Z",
+          "priceEgp": 10499,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 10499,
+      "baselineSetAt": "2026-11-27T15:24:47.563Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 10499,
+      "lastCheckedAt": "2026-11-27T18:36:46.872Z",
+      "id": "cooker-universal-classic",
+      "name": "Universal Classic — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GCGRX6WW"
+    },
+    "cooker-midea-mfo-mg36le": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:47.564Z",
+          "priceEgp": 16099,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:35.952Z",
+          "priceEgp": 16099,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:51.178Z",
+          "priceEgp": 16099,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:38.734Z",
+          "priceEgp": 16099,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 16099,
+      "baselineSetAt": "2026-11-27T15:24:47.564Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 16099,
+      "lastCheckedAt": "2026-11-27T18:36:38.734Z",
+      "id": "cooker-midea-mfo-mg36le",
+      "name": "Midea MFO-MG36LE(SS)-VT — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GTW5N31X"
+    },
+    "cooker-chefcook-90x60": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:47.615Z",
+          "priceEgp": 7800,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:26:12.940Z",
+          "priceEgp": 7800,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:45.143Z",
+          "priceEgp": 7800,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:31.848Z",
+          "priceEgp": 7800,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:55:29.775Z",
+          "priceEgp": 7800,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 7800,
+      "baselineSetAt": "2026-11-27T15:24:47.615Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 7800,
+      "lastCheckedAt": "2026-11-27T18:55:29.775Z",
+      "id": "cooker-chefcook-90x60",
+      "name": "Chef Cook 90x60 — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HKND2M79"
+    },
+    "cooker-fresh-jumbo-90cm": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:48.677Z",
+          "priceEgp": 12350,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:36.267Z",
+          "priceEgp": 12350,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:51.065Z",
+          "priceEgp": 12350,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:35.748Z",
+          "priceEgp": 12350,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 12350,
+      "baselineSetAt": "2026-11-27T15:24:48.677Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 12350,
+      "lastCheckedAt": "2026-11-27T18:36:35.748Z",
+      "id": "cooker-fresh-jumbo-90cm",
+      "name": "Fresh Cooker Jumbo 90 cm — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel, fan, oven & grill safety",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0G4XJGW77"
+    },
+    "cooker-unionaire-hero-master-cook": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:48.693Z",
+          "priceEgp": 12716,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:04.384Z",
+          "priceEgp": 12716,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:48.305Z",
+          "priceEgp": 12716,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 12716,
+      "baselineSetAt": "2026-11-27T15:24:48.693Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 12716,
+      "lastCheckedAt": "2026-11-27T18:36:48.305Z",
+      "id": "cooker-unionaire-hero-master-cook",
+      "name": "Unionaire Hero Master Cook — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GV1FGSBF"
+    },
+    "cooker-zanussi-tastemax-zcg92686xa": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:48.865Z",
+          "priceEgp": 28849,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:41.205Z",
+          "priceEgp": 28849,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T17:13:19.422Z",
+          "priceEgp": 28849,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:37:01.603Z",
+          "priceEgp": 28849,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 28849,
+      "baselineSetAt": "2026-11-27T15:24:48.865Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 28849,
+      "lastCheckedAt": "2026-11-27T18:37:01.603Z",
+      "id": "cooker-zanussi-tastemax-zcg92686xa",
+      "name": "Zanussi TasteMax ZCG92686XA — freestanding gas cooker, 5 burners, 90 cm, silver, gas oven hob, full safety",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DVT35JNN"
+    },
+    "cooker-technogalaxy-white-4burner-55x55": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:48.949Z",
+          "priceEgp": 4699,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:40.811Z",
+          "priceEgp": 4699,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:18.766Z",
+          "priceEgp": 4699,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:37:00.484Z",
+          "priceEgp": 4699,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 4699,
+      "baselineSetAt": "2026-11-27T15:24:48.949Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4699,
+      "lastCheckedAt": "2026-11-27T18:37:00.484Z",
+      "id": "cooker-technogalaxy-white-4burner-55x55",
+      "name": "TechnoGalaxy White — freestanding gas cooker, 4 burners, 55x55 cm, white",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H3R7GHRD"
+    },
+    "cooker-unionaire-icook-pro-c69": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:49.773Z",
+          "priceEgp": 14950,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:36.807Z",
+          "priceEgp": 14950,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:50.976Z",
+          "priceEgp": 14950,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:36.770Z",
+          "priceEgp": 14950,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 14950,
+      "baselineSetAt": "2026-11-27T15:24:49.772Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 14950,
+      "lastCheckedAt": "2026-11-27T18:36:36.770Z",
+      "id": "cooker-unionaire-icook-pro-c69",
+      "name": "Unionaire iCook Pro C69SS — freestanding gas cooker, 5 burners, 60x90 cm, silver/black",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HR3N526Q"
+    },
+    "cooker-bosch-hgv1f8y52s-2": {
+      "history": [
+        {
+          "at": "2026-11-27T15:24:50.154Z",
+          "priceEgp": 16999,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:04.626Z",
+          "priceEgp": 16999,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:48.590Z",
+          "priceEgp": 16999,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 16999,
+      "baselineSetAt": "2026-11-27T15:24:50.154Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 16999,
+      "lastCheckedAt": "2026-11-27T18:36:48.590Z",
+      "id": "cooker-bosch-hgv1f8y52s-2",
+      "name": "Bosch HGV1F8Y52S — freestanding gas cooker, 5 burners, 90 cm, 147 L, stainless steel (2nd listing)",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H5RH5CSG"
+    },
+    "cooker-technogaz-55x55": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:08.723Z",
+          "priceEgp": 7250,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:41.976Z",
+          "priceEgp": 7250,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:19.867Z",
+          "priceEgp": 7250,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:37:01.226Z",
+          "priceEgp": 7250,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 7250,
+      "baselineSetAt": "2026-11-27T15:26:08.723Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 7250,
+      "lastCheckedAt": "2026-11-27T18:37:01.226Z",
+      "id": "cooker-technogaz-55x55",
+      "name": "Techno-Gaz 55x55 — freestanding gas cooker, 4 burners, black/silver",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B09B8VX138"
+    },
+    "cooker-alahram-50x50": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:08.971Z",
+          "priceEgp": 4450,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:42.000Z",
+          "priceEgp": 4450,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:13:49.625Z",
+          "priceEgp": 4490,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:37:02.834Z",
+          "priceEgp": 4490,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 4450,
+      "baselineSetAt": "2026-11-27T15:26:08.971Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4490,
+      "lastCheckedAt": "2026-11-27T18:37:02.834Z",
+      "id": "cooker-alahram-50x50",
+      "name": "Al Ahram Gas 50x50 — freestanding gas cooker, 4 burners, stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0B3DQK14Z"
+    },
+    "cooker-fresh-forno-55-80": {
+      "history": [],
+      "id": "cooker-fresh-forno-55-80",
+      "name": "Fresh Forno — freestanding gas cooker, 5 burners, 55x80 cm, stainless steel",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CJGMSPHG",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-27T18:36:48.299Z",
+      "lastCheckedAt": "2026-11-27T18:36:48.299Z"
+    },
+    "cooker-fresh-moderno-80x55": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:10.625Z",
+          "priceEgp": 16299,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:05.175Z",
+          "priceEgp": 16799,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:48.095Z",
+          "priceEgp": 16799,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 16299,
+      "baselineSetAt": "2026-11-27T15:26:10.625Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 16799,
+      "lastCheckedAt": "2026-11-27T18:36:48.095Z",
+      "id": "cooker-fresh-moderno-80x55",
+      "name": "Fresh Moderno 80x55 — freestanding gas cooker, 5 burners, full safety, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B09BG43W14"
+    },
+    "cooker-first-cook-5burner-black-gold-80x60": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:10.680Z",
+          "priceEgp": 7849,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:05.315Z",
+          "priceEgp": 7849,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:49.977Z",
+          "priceEgp": 7849,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 7849,
+      "baselineSetAt": "2026-11-27T15:26:10.680Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 7849,
+      "lastCheckedAt": "2026-11-27T18:36:49.977Z",
+      "id": "cooker-first-cook-5burner-black-gold-80x60",
+      "name": "First Cook Cooker — freestanding gas cooker, 5 burners, auto ignition, 80x60 cm, black gold",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D9P3XDKF"
+    },
+    "cooker-unionaire-gusto-90x60-black": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:10.690Z",
+          "priceEgp": 10899,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T15:27:37.836Z",
+          "priceEgp": 10899,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:14.086Z",
+          "priceEgp": 10899,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:56.843Z",
+          "priceEgp": 10899,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 10899,
+      "baselineSetAt": "2026-11-27T15:26:10.690Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 10899,
+      "lastCheckedAt": "2026-11-27T18:36:56.843Z",
+      "id": "cooker-unionaire-gusto-90x60-black",
+      "name": "Unionaire Gusto Gas Cooker 90x60 — freestanding gas cooker, 5 burners, black",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HQ5C1JL6"
+    },
+    "cooker-bosch-hgv1f8y52s": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:11.011Z",
+          "priceEgp": 15979,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:06.974Z",
+          "priceEgp": 15979,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:51.768Z",
+          "priceEgp": 15979,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 15979,
+      "baselineSetAt": "2026-11-27T15:26:11.011Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 15979,
+      "lastCheckedAt": "2026-11-27T18:36:51.768Z",
+      "id": "cooker-bosch-hgv1f8y52s",
+      "name": "Bosch HGV1F8Y52S — freestanding gas cooker, 5 burners, 90 cm, 147 L, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GHL1MS87"
+    },
+    "cooker-beko-gas-cooker": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:11.521Z",
+          "priceEgp": 17790,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:43.889Z",
+          "priceEgp": 17790,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:13:50.107Z",
+          "priceEgp": 17790,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:37:02.472Z",
+          "priceEgp": 17790,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 17790,
+      "baselineSetAt": "2026-11-27T15:26:11.521Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 17790,
+      "lastCheckedAt": "2026-11-27T18:37:02.472Z",
+      "id": "cooker-beko-gas-cooker",
+      "name": "Beko Gas Cooker - 90 cm - 5 Burners - Cast Iron Holders - Cooling and Cooking Fans - Full Safety - Stainless Steel - BGGR 11125 GB",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FJ5VNSSX"
+    },
+    "cooker-gas-cooker-90-x": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:11.953Z",
+          "priceEgp": 13400,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:06.912Z",
+          "priceEgp": 13400,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:51.122Z",
+          "priceEgp": 13400,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 13400,
+      "baselineSetAt": "2026-11-27T15:26:11.953Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 13400,
+      "lastCheckedAt": "2026-11-27T18:36:51.122Z",
+      "id": "cooker-gas-cooker-90-x",
+      "name": "Gas Cooker 90 x 60 cm, 5 Italian Gas Burners, Fan Oven with Thermostat, Motorized Rotisserie, Cast Iron Pan Supports, Digital Timer, Grey, 900201",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H7X2D5PT"
+    },
+    "cooker-fresh-hummer-90x60-gas": {
+      "history": [
+        {
+          "at": "2026-11-27T15:26:12.078Z",
+          "priceEgp": 19999,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:44.296Z",
+          "priceEgp": 19999,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:13:48.513Z",
+          "priceEgp": 19999,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:37:02.529Z",
+          "priceEgp": 19999,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 19999,
+      "baselineSetAt": "2026-11-27T15:26:12.078Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 19999,
+      "lastCheckedAt": "2026-11-27T18:37:02.529Z",
+      "id": "cooker-fresh-hummer-90x60-gas",
+      "name": "Fresh Hummer 90x60 Gas Cooker -Silver-Full Safty-Digital Stainless",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B01KXFL4N8"
+    },
+    "cooker-unionaire-max11-80": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:25.970Z",
+          "priceEgp": 10800,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:06.795Z",
+          "priceEgp": 10800,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:50.858Z",
+          "priceEgp": 10800,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 10800,
+      "baselineSetAt": "2026-11-27T15:27:25.969Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 10800,
+      "lastCheckedAt": "2026-11-27T18:36:50.858Z",
+      "id": "cooker-unionaire-max11-80",
+      "name": "Unionaire MAX11 80 — freestanding gas cooker, 5 burners, 60x80 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0BD5WX5RL"
+    },
+    "cooker-bosch-series6-hgp3i8w50s": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:26.623Z",
+          "priceEgp": 21689,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:06.678Z",
+          "priceEgp": 21689,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:49.619Z",
+          "priceEgp": 21689,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 21689,
+      "baselineSetAt": "2026-11-27T15:27:26.623Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 21689,
+      "lastCheckedAt": "2026-11-27T18:36:49.619Z",
+      "id": "cooker-bosch-series6-hgp3i8w50s",
+      "name": "Bosch Serie 6 HGP3I8W50S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B01J5KTUJW"
+    },
+    "cooker-universal-8805-turbo": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:26.942Z",
+          "priceEgp": 10990,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:45.987Z",
+          "priceEgp": 10990,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:32.086Z",
+          "priceEgp": 10990,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 10990,
+      "baselineSetAt": "2026-11-27T15:27:26.942Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 10990,
+      "lastCheckedAt": "2026-11-27T18:36:32.086Z",
+      "id": "cooker-universal-8805-turbo",
+      "name": "Universal 8805 Turbo — freestanding gas cooker, 5 burners, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B09B91NLYM"
+    },
+    "cooker-beko-bggr11225gb": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:28.277Z",
+          "priceEgp": 18495,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:09.116Z",
+          "priceEgp": 18495,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:53.275Z",
+          "priceEgp": 18495,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 18495,
+      "baselineSetAt": "2026-11-27T15:27:28.277Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 18495,
+      "lastCheckedAt": "2026-11-27T18:36:53.275Z",
+      "id": "cooker-beko-bggr11225gb",
+      "name": "Beko BGGR11225GB — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DST71HJX"
+    },
+    "cooker-mg-panorama-family-chef": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:28.928Z",
+          "priceEgp": 31950,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:09.036Z",
+          "priceEgp": 31950,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:51.292Z",
+          "priceEgp": 31950,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 31950,
+      "baselineSetAt": "2026-11-27T15:27:28.928Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 31950,
+      "lastCheckedAt": "2026-11-27T18:36:51.292Z",
+      "id": "cooker-mg-panorama-family-chef",
+      "name": "MG Panorama Family Chef — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HLXVP7V6"
+    },
+    "cooker-unionaire-gusto-c69ss": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:29.001Z",
+          "priceEgp": 9999,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:47.098Z",
+          "priceEgp": 9999,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:34.381Z",
+          "priceEgp": 9999,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 9999,
+      "baselineSetAt": "2026-11-27T15:27:29.001Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 9999,
+      "lastCheckedAt": "2026-11-27T18:36:34.381Z",
+      "id": "cooker-unionaire-gusto-c69ss",
+      "name": "Unionaire Gusto C69SS — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H9JGPSXK"
+    },
+    "cooker-fresh-jumbo-star": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:29.858Z",
+          "priceEgp": 11750,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:46.858Z",
+          "priceEgp": 11750,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:31.898Z",
+          "priceEgp": 11750,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 11750,
+      "baselineSetAt": "2026-11-27T15:27:29.858Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 11750,
+      "lastCheckedAt": "2026-11-27T18:36:31.898Z",
+      "id": "cooker-fresh-jumbo-star",
+      "name": "Fresh Jumbo Star — freestanding gas cooker, 5 burners, 60x90 cm, silver",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FF3MG52Y"
+    },
+    "cooker-union-gas-4burner-55x55": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:30.992Z",
+          "priceEgp": 4849,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:46.935Z",
+          "priceEgp": 4849,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:34.257Z",
+          "priceEgp": 4849,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 4849,
+      "baselineSetAt": "2026-11-27T15:27:30.992Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4849,
+      "lastCheckedAt": "2026-11-27T18:36:34.257Z",
+      "id": "cooker-union-gas-4burner-55x55",
+      "name": "Union Gas Cooker — freestanding gas cooker, 4 burners, 55x55 cm, full stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DPN5FNSY"
+    },
+    "cooker-fresh-flat-hafr90cm": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:31.212Z",
+          "priceEgp": 9252,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:08.264Z",
+          "priceEgp": 9252,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:50.920Z",
+          "priceEgp": 9252,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 9252,
+      "baselineSetAt": "2026-11-27T15:27:31.212Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 9252,
+      "lastCheckedAt": "2026-11-27T18:36:50.920Z",
+      "id": "cooker-fresh-flat-hafr90cm",
+      "name": "Fresh Flat Gas 90cm — freestanding gas cooker, 5 burners, stainless steel, HAFR90CMSC1-8869",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CQ316R5M"
+    },
+    "cooker-tecnogas-techno-jazz": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:32.038Z",
+          "priceEgp": 12626,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T16:00:47.849Z",
+          "priceEgp": 12626,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:34.015Z",
+          "priceEgp": 12626,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 12626,
+      "baselineSetAt": "2026-11-27T15:27:32.038Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 12626,
+      "lastCheckedAt": "2026-11-27T18:36:34.015Z",
+      "id": "cooker-tecnogas-techno-jazz",
+      "name": "Tecnogas Techno Jazz — freestanding gas cooker, 5 burners, 60x90, full stainless, oven fan",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CYF5YV3H"
+    },
+    "cooker-zanussi-cool-max-gas": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:32.350Z",
+          "priceEgp": 18590,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:09.139Z",
+          "priceEgp": 18590,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:53.153Z",
+          "priceEgp": 18590,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 18590,
+      "baselineSetAt": "2026-11-27T15:27:32.350Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 18590,
+      "lastCheckedAt": "2026-11-27T18:36:53.153Z",
+      "id": "cooker-zanussi-cool-max-gas",
+      "name": "Zanussi Cool Max Gas Cooker 90x60 cm, 5 Burners, Digital Screen, Cooling Fan, Cast Iron Pan Support, Full Safety, Free Standing Cooker with Oven, ZCG94396XB, Stainless Steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HR6M8124"
+    },
+    "cooker-real-tech-plus-5": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:32.589Z",
+          "priceEgp": 11499,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:09.310Z",
+          "priceEgp": 11499,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:53.274Z",
+          "priceEgp": 11499,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 11499,
+      "baselineSetAt": "2026-11-27T15:27:32.589Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 11499,
+      "lastCheckedAt": "2026-11-27T18:36:53.274Z",
+      "id": "cooker-real-tech-plus-5",
+      "name": "REAL TECH PLUS 5 BURNERS 60 * 90 CM FULL STAINLESS FAN AUTO-IGNITION ROOM BURNERS 902202",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FG1LZLCV"
+    },
+    "cooker-gas-cooker-90cm-cool": {
+      "history": [
+        {
+          "at": "2026-11-27T15:27:33.496Z",
+          "priceEgp": 16666,
+          "source": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:11.697Z",
+          "priceEgp": 16666,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:55.389Z",
+          "priceEgp": 16666,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 16666,
+      "baselineSetAt": "2026-11-27T15:27:33.496Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 16666,
+      "lastCheckedAt": "2026-11-27T18:36:55.389Z",
+      "id": "cooker-gas-cooker-90cm-cool",
+      "name": "Gas cooker 90cm Cool Cast (New Edition), 5-burner, with gas oven hob, full safety, silver ZCG91236XB",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FD8SGHNP"
+    },
+    "cooker-kiriazi-6400s": {
+      "history": [],
+      "id": "cooker-kiriazi-6400s",
+      "name": "Kiriazi 6400S — freestanding gas cooker, 4 burners, stainless steel",
+      "amazonUrl": "https://www.amazon.eg/dp/B096L7WZ9N",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-27T18:36:55.805Z",
+      "lastCheckedAt": "2026-11-27T18:36:55.805Z"
+    },
+    "cooker-global-55x55": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:31.981Z",
+          "priceEgp": 5300,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T17:13:13.119Z",
+          "priceEgp": 5300,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:56.156Z",
+          "priceEgp": 5300,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 5300,
+      "baselineSetAt": "2026-11-27T16:00:31.981Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 5300,
+      "lastCheckedAt": "2026-11-27T18:36:56.156Z",
+      "id": "cooker-global-55x55",
+      "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, black/stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CJYFLTHP"
+    },
+    "cooker-technochef-55x55": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:33.193Z",
+          "priceEgp": 4899,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:15.563Z",
+          "priceEgp": 4899,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:58.012Z",
+          "priceEgp": 4899,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 4899,
+      "baselineSetAt": "2026-11-27T16:00:33.193Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4899,
+      "lastCheckedAt": "2026-11-27T18:36:58.012Z",
+      "id": "cooker-technochef-55x55",
+      "name": "Techno Chef — freestanding gas cooker, 4 burners, 55x55 cm, stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HMM28D5L"
+    },
+    "cooker-mg-professional-90x60": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:33.735Z",
+          "priceEgp": 23155,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:15.036Z",
+          "priceEgp": 23155,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:57.671Z",
+          "priceEgp": 23155,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 23155,
+      "baselineSetAt": "2026-11-27T16:00:33.735Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 23155,
+      "lastCheckedAt": "2026-11-27T18:36:57.671Z",
+      "id": "cooker-mg-professional-90x60",
+      "name": "MG Professional 90x60 — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HLXTRMBD"
+    },
+    "cooker-unionaire-eco-90x60": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:34.311Z",
+          "priceEgp": 11665,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:15.982Z",
+          "priceEgp": 11665,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:58.442Z",
+          "priceEgp": 11665,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 11665,
+      "baselineSetAt": "2026-11-27T16:00:34.311Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 11665,
+      "lastCheckedAt": "2026-11-27T18:36:58.442Z",
+      "id": "cooker-unionaire-eco-90x60",
+      "name": "Unionaire Eco 90x60 — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HQ73GLVQ"
+    },
+    "cooker-global-55x55-silver": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:34.977Z",
+          "priceEgp": 5300,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:16.425Z",
+          "priceEgp": 5300,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:59.309Z",
+          "priceEgp": 5300,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 5300,
+      "baselineSetAt": "2026-11-27T16:00:34.977Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 5300,
+      "lastCheckedAt": "2026-11-27T18:36:59.309Z",
+      "id": "cooker-global-55x55-silver",
+      "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, silver, stainless steel top",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CDWVW1W6"
+    },
+    "cooker-mastercook-102": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:36.248Z",
+          "priceEgp": 4990,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T17:13:16.574Z",
+          "priceEgp": 4990,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:59.316Z",
+          "priceEgp": 4990,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 4990,
+      "baselineSetAt": "2026-11-27T16:00:36.247Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4990,
+      "lastCheckedAt": "2026-11-27T18:36:59.316Z",
+      "id": "cooker-mastercook-102",
+      "name": "Master Cook 102 — freestanding gas cooker, 4 burners, silver, full stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B09GFDT5HB"
+    },
+    "cooker-alahram-60x60": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:36.343Z",
+          "priceEgp": 5073,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T17:13:17.502Z",
+          "priceEgp": 5073,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:59.956Z",
+          "priceEgp": 5073,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 5073,
+      "baselineSetAt": "2026-11-27T16:00:36.343Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 5073,
+      "lastCheckedAt": "2026-11-27T18:36:59.956Z",
+      "id": "cooker-alahram-60x60",
+      "name": "Al Ahram Gas 60x60 — freestanding gas cooker, 4 burners, silver/black",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0B3DTH9YP"
+    },
+    "cooker-first-cook-5burner-steel": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:36.691Z",
+          "priceEgp": 6749,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 6749,
+      "baselineSetAt": "2026-11-27T16:00:36.691Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 6749,
+      "lastCheckedAt": "2026-11-27T18:37:00.265Z",
+      "id": "cooker-first-cook-5burner-steel",
+      "name": "First Cook Cooker — freestanding gas cooker, 5 burners, full stainless steel, 7 years warranty",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D9P3KWQT",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-27T18:37:00.265Z"
+    },
+    "cooker-zanussi-coolcast-90x60": {
+      "history": [
+        {
+          "at": "2026-11-27T16:00:37.999Z",
+          "priceEgp": 17390,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T17:13:18.389Z",
+          "priceEgp": 17390,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:37:00.635Z",
+          "priceEgp": 17390,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 17390,
+      "baselineSetAt": "2026-11-27T16:00:37.999Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 17390,
+      "lastCheckedAt": "2026-11-27T18:37:00.635Z",
+      "id": "cooker-zanussi-coolcast-90x60",
+      "name": "Zanussi Cool Cast ZCG91236XB — freestanding gas cooker, 5 burners, 90x60 cm, cooling fan",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HR6D2H65"
+    },
+    "cooker-zanussi-coolmax-zcg94396xb": {
+      "history": [
+        {
+          "at": "2026-11-27T16:06:11.744Z",
+          "priceEgp": 18399,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:38.644Z",
+          "priceEgp": 18380,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 18399,
+      "baselineSetAt": "2026-11-27T16:06:11.743Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 18380,
+      "lastCheckedAt": "2026-11-27T18:36:38.644Z",
+      "id": "cooker-zanussi-coolmax-zcg94396xb",
+      "name": "Zanussi CoolMax ZCG94396XB (new edition) — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FD8VGW4V"
+    },
+    "cooker-unionaire-5burner-60x85": {
+      "history": [
+        {
+          "at": "2026-11-27T16:06:11.788Z",
+          "priceEgp": 6449,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:37.992Z",
+          "priceEgp": 6449,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 6449,
+      "baselineSetAt": "2026-11-27T16:06:11.788Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 6449,
+      "lastCheckedAt": "2026-11-27T18:36:37.992Z",
+      "id": "cooker-unionaire-5burner-60x85",
+      "name": "Unionaire 5-burner freestanding gas cooker, 60x85 cm, stainless steel (note: buyer reviews on this listing are poor)",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DWV58N9Z"
+    },
+    "cooker-bosch-hgv1f8y50s": {
+      "history": [
+        {
+          "at": "2026-11-27T16:06:12.504Z",
+          "priceEgp": 17237,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:39.358Z",
+          "priceEgp": 17237,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 17237,
+      "baselineSetAt": "2026-11-27T16:06:12.504Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 17237,
+      "lastCheckedAt": "2026-11-27T18:36:39.358Z",
+      "id": "cooker-bosch-hgv1f8y50s",
+      "name": "Bosch HGV1F8Y50S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FFN8RKKG"
+    },
+    "cooker-fresh-rock-500016094": {
+      "history": [
+        {
+          "at": "2026-11-27T16:06:12.658Z",
+          "priceEgp": 7799,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:40.220Z",
+          "priceEgp": 7799,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 7799,
+      "baselineSetAt": "2026-11-27T16:06:12.658Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 7799,
+      "lastCheckedAt": "2026-11-27T18:36:40.220Z",
+      "id": "cooker-fresh-rock-500016094",
+      "name": "Fresh Rock 500016094 — freestanding gas cooker, 4 burners, 60x60 cm, stainless steel, auto ignition",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CGM871S9"
+    },
+    "cooker-lagermania-9c10grb1x4aww": {
+      "history": [],
+      "id": "cooker-lagermania-9c10grb1x4aww",
+      "name": "La Germania 9C10GRB1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, silver",
+      "amazonUrl": "https://www.amazon.eg/dp/B08Y8XW56C",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-27T18:36:40.493Z",
+      "lastCheckedAt": "2026-11-27T18:36:40.493Z"
+    },
+    "cooker-unionaire-super-steel-60x90": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:22.301Z",
+          "priceEgp": 11900,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:41.285Z",
+          "priceEgp": 11900,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 11900,
+      "baselineSetAt": "2026-11-27T17:12:22.301Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 11900,
+      "lastCheckedAt": "2026-11-27T18:36:41.285Z",
+      "id": "cooker-unionaire-super-steel-60x90",
+      "name": "Unionaire Super Steel 60x90 — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H2R8D7ZN"
+    },
+    "cooker-mg-professional-80x60": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:23.209Z",
+          "priceEgp": 10010,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:40.041Z",
+          "priceEgp": 10010,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 10010,
+      "baselineSetAt": "2026-11-27T17:12:23.209Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 10010,
+      "lastCheckedAt": "2026-11-27T18:36:40.041Z",
+      "id": "cooker-mg-professional-80x60",
+      "name": "MG Professional 80x60 — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HLXWX56K"
+    },
+    "cooker-world-55x55": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:24.102Z",
+          "priceEgp": 5400,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:40.677Z",
+          "priceEgp": 5400,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 5400,
+      "baselineSetAt": "2026-11-27T17:12:24.102Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 5400,
+      "lastCheckedAt": "2026-11-27T18:36:40.677Z",
+      "id": "cooker-world-55x55",
+      "name": "World — freestanding gas cooker, 4 burners, 55x55 cm, stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0BKWFM4Y7"
+    },
+    "cooker-global-55x55-black-enamel": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:25.311Z",
+          "priceEgp": 4500,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:42.244Z",
+          "priceEgp": 4500,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 4500,
+      "baselineSetAt": "2026-11-27T17:12:25.311Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4500,
+      "lastCheckedAt": "2026-11-27T18:36:42.244Z",
+      "id": "cooker-global-55x55-black-enamel",
+      "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, black, enamel top",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CJYG4SX7"
+    },
+    "cooker-mg-black-knight-family-chef": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:25.533Z",
+          "priceEgp": 20350,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:42.426Z",
+          "priceEgp": 20350,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 20350,
+      "baselineSetAt": "2026-11-27T17:12:25.533Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 20350,
+      "lastCheckedAt": "2026-11-27T18:36:42.426Z",
+      "id": "cooker-mg-black-knight-family-chef",
+      "name": "MG Black Knight Family Chef — freestanding gas cooker, 5 burners",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HLY14SFC"
+    },
+    "cooker-mastercook-101": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:25.609Z",
+          "priceEgp": 4999,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:42.936Z",
+          "priceEgp": 4999,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 4999,
+      "baselineSetAt": "2026-11-27T17:12:25.609Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4999,
+      "lastCheckedAt": "2026-11-27T18:36:42.936Z",
+      "id": "cooker-mastercook-101",
+      "name": "Master Cook 101 — freestanding gas cooker, 4 burners, silver, full stainless steel",
+      "burners": 4,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B09GFDW73W"
+    },
+    "cooker-longlife-golden-plus": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:26.855Z",
+          "priceEgp": 14451,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:43.195Z",
+          "priceEgp": 14451,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 14451,
+      "baselineSetAt": "2026-11-27T17:12:26.855Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 14451,
+      "lastCheckedAt": "2026-11-27T18:36:43.195Z",
+      "id": "cooker-longlife-golden-plus",
+      "name": "LONGLIFE Golden Plus — freestanding gas cooker, 5 burners, 60x90 cm",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GYHZV8GX"
+    },
+    "cooker-tecnogas-5burner-60x80": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:27.152Z",
+          "priceEgp": 13400,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:44.011Z",
+          "priceEgp": 13400,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 13400,
+      "baselineSetAt": "2026-11-27T17:12:27.152Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 13400,
+      "lastCheckedAt": "2026-11-27T18:36:44.011Z",
+      "id": "cooker-tecnogas-5burner-60x80",
+      "name": "Tecnogas — freestanding gas cooker, 5 burners, 60x80 cm, stainless steel",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HQVF51T2"
+    },
+    "cooker-toshiba-rla2-90mg5ge-em": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:27.632Z",
+          "priceEgp": 19499,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:44.545Z",
+          "priceEgp": 19499,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 19499,
+      "baselineSetAt": "2026-11-27T17:12:27.632Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 19499,
+      "lastCheckedAt": "2026-11-27T18:36:44.545Z",
+      "id": "cooker-toshiba-rla2-90mg5ge-em",
+      "name": "Toshiba RLA2-90MG5GE-EM — freestanding gas cooker, 5 burners, 90 cm, full safety, Morandi Grey",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HHFH5LP5"
+    },
+    "cooker-unionaire-uni-gas-stainless": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:28.260Z",
+          "priceEgp": 11000,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:43.888Z",
+          "priceEgp": 11000,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 11000,
+      "baselineSetAt": "2026-11-27T17:12:28.260Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 11000,
+      "lastCheckedAt": "2026-11-27T18:36:43.888Z",
+      "id": "cooker-unionaire-uni-gas-stainless",
+      "name": "Unionaire Uni Gas Stainless Steel 5 Gas Burners Cooker, 60 x 90 cm, Silver and Black - C6090SS-AC-187-F",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B08Y8VMLYL"
+    },
+    "cooker-chef-cook-5-burner": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:29.125Z",
+          "priceEgp": 6700,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:44.180Z",
+          "priceEgp": 6700,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 6700,
+      "baselineSetAt": "2026-11-27T17:12:29.125Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 6700,
+      "lastCheckedAt": "2026-11-27T18:36:44.180Z",
+      "id": "cooker-chef-cook-5-burner",
+      "name": "Chef Cook 5 Burner Gas Cooker Full Stainless Steel 60 x 80 cm with Fan",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HSLX1YM3"
+    },
+    "cooker-fresh-rock-mirror-gas": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:29.155Z",
+          "priceEgp": 17771,
+          "source": "direct",
+          "lane": "direct"
+        },
+        {
+          "at": "2026-11-27T18:36:46.015Z",
+          "priceEgp": 17771,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 17771,
+      "baselineSetAt": "2026-11-27T17:12:29.155Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 17771,
+      "lastCheckedAt": "2026-11-27T18:36:46.015Z",
+      "id": "cooker-fresh-rock-mirror-gas",
+      "name": "Fresh Rock Mirror Gas Cooker, 90x60, 5 Burners, Mechanical,5 Burners, 60×90 cm, Full Safety, Oven Fan, Hydraulic Door, Black",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DSRC3W8Z"
+    },
+    "cooker-al-ahram-cooker-5": {
+      "history": [
+        {
+          "at": "2026-11-27T17:12:29.437Z",
+          "priceEgp": 6199,
+          "source": "worker",
+          "lane": "worker"
+        },
+        {
+          "at": "2026-11-27T18:36:46.113Z",
+          "priceEgp": 6199,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 6199,
+      "baselineSetAt": "2026-11-27T17:12:29.437Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 6199,
+      "lastCheckedAt": "2026-11-27T18:36:46.113Z",
+      "id": "cooker-al-ahram-cooker-5",
+      "name": "Al Ahram Cooker, 5 Burners, 80x60 cm, Full Stainless with Fan",
+      "burners": 5,
+      "type": "freestanding",
+      "categoryId": "cookers",
+      "amazonUrl": "https://www.amazon.eg/dp/B0G5BHJFHN"
+    }
+  },
+  "alerts": []
+}
