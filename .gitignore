@@ -1,0 +1,4 @@
+.env
+data/store.json
+data/alerts-outbox.json
+node_modules/
