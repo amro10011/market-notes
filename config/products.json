@@ -1,5 +1,5 @@
 {
- "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image.",
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-3 added 2026-11-27 ~23:05 EET — 46 verified (6 TVs, 18 fridges, 9 fragrances re-verified, 12 toys re-verified, 1 bag re-verified) from 142 candidates; each live-verified, in stock, under 65,000 EGP, with image.",
  "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
  "categoryId": "cookers",
  "products": [
@@ -1385,6 +1385,374 @@
    "name": "Spkexa A9 Pro Wireless Earbuds with ANC & ENC, Smart Touch Display Charging Case, Bluetooth 5.4, HiFi Stereo Sound, Touch Control, USB-C, Black",
    "type": "earbuds",
    "image": "https://m.media-amazon.com/images/I/51eBJHLST7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08X65T4CR",
+   "categoryId": "appliances",
+   "id": "tv-skyline-b08x65t4cr",
+   "name": "Skyline 32 Inch HD Standard LED TV, Black - 32-22A",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71fVJHF88TL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FXSXWFPP",
+   "categoryId": "appliances",
+   "id": "tv-arion-b0fxsxwfpp",
+   "name": "ARION 32-Inch HD LED TV, Frameless Design, 1366×768 Resolution, 60Hz – Model AR-32RA 310F",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/81C5gxnQg0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H68JT4HK",
+   "categoryId": "appliances",
+   "id": "tv-haier-b0h68jt4hk",
+   "name": "Haier 32 Inch HD LED TV with Built-in Receiver - H32K70G Black",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71VN306S04L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FDKQHDPQ",
+   "categoryId": "appliances",
+   "id": "tv-toshiba-b0fdkqhdpq",
+   "name": "Toshiba 32 inch V35RP Series HD Ready Smart LED TV | Dolby Audio and DTS Virtual:X | Game Mode | REGZA Engine | VIDAA OS | 32V35RP (Black)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71ZmISrSVwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FH2RNHLL",
+   "categoryId": "appliances",
+   "id": "tv-grouhy-b0fh2rnhll",
+   "name": "Grouhy 43 Inch Frameless FHD Smart LED TV With Built-in Receiver - GLD43SDV2",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/618sreWYdSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GDK9LH18",
+   "categoryId": "appliances",
+   "id": "tv-arion-b0gdk9lh18",
+   "name": "Arion 43-Inch Full HD Smart Android TV, A+ Grade Panel, Frameless Design, Wi-Fi, HDMI &amp; USB Connectivity – AR-43 T4S",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71i4ZWAZ5nL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GZHBKZX4",
+   "categoryId": "appliances",
+   "id": "fridge-toshiba-b0gzhbkzx4",
+   "name": "TOSHIBA Refrigerator GR-RT468WE-PMN(49)-PRO, Inverter, Cooling Zone, Pure BIO Filter, Tropical Compressor, Electronic temperature control, 338L Lixiue Grey",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51neZv6AtPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FPG76BYN",
+   "categoryId": "appliances",
+   "id": "fridge-toshiba-b0fpg76byn",
+   "name": "Toshiba refrigerator GR-RT468WE-PMN(57), Origin inverter, Tropical, Cooling zone, Temperature control, Pure bio filter, Humidity control, 338 Liter, Stray Silver (stainless)",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/71WDQaIrAgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FHYJLLJ4",
+   "categoryId": "appliances",
+   "id": "fridge-union-b0fhyjllj4",
+   "name": "Union RD-350VV Smart Digital Refrigerator 350 Liter Silver Inner Handle Defrost",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51v0-xe0DxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HCM6GR3Q",
+   "categoryId": "appliances",
+   "id": "fridge-midea-b0hcm6gr3q",
+   "name": "Midea Fridge 2D 505L Inverter Steel Gray MDRT689MMN46DO No Frost, Inverter Compressora Super Freeze, Active Fresh, Steel Gray",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51TmZ2ygUkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FGWF6QQ9",
+   "categoryId": "appliances",
+   "id": "fridge-midea-b0fgwf6qq9",
+   "name": "Midea Fridge MDRB489FGN46 BMF 2D, Multi Air Flow,Large Capacity, Interior LED Light, Exterior Display, Adjustable Door racks, Total No Frost 330L Fixed Bru steel",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61BWMgp7K+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F5Y991H6",
+   "categoryId": "appliances",
+   "id": "fridge-unionaire-b0f5y991h6",
+   "name": "Unionaire RD350VVDHGHUSTO Digital Refrigerator, 350L, Silver, D-Frost, 167.8 cm Height",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41Zt5vNiNlL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GKY65L6Q",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b0gky65l6q",
+   "name": "Fresh Mini Bar Refrigerator FMB-140-B, 95Liters Compact Fridge with Mechanical Control, Black",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/318--MdDPNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H2QWZK6Y",
+   "categoryId": "appliances",
+   "id": "fridge-unionaire-b0h2qwzk6y",
+   "name": "Unionaire No Frost Refrigerator, Two Doors, Digital Touch Screen, Energy Saving Low Noise R600a Cooling, 330 Liters, Black, Frost Free Home Kitchen Refrigerator with Glass Shelves",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/412rg3oUZHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D5HPK58D",
+   "categoryId": "appliances",
+   "id": "fridge-midea-b0d5hpk58d",
+   "name": "Midea Refrigerator, MDRT723MTN46D, Quattro Inverter, Active C Fresh, Voltage Stability,535 L, Bru Steel",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61w04Wt7nwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09M4R5B3M",
+   "categoryId": "appliances",
+   "id": "fridge-w-b09m4r5b3m",
+   "name": "W Alaska 233 Liter Two Door Refrigerator KSD25-8 Feet, White",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51QaFv1UzeL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CQXR5SYZ",
+   "categoryId": "appliances",
+   "id": "fridge-union-b0cqxr5syz",
+   "name": "Union RD-350B-D 2 Door Refrigerator D-Frost 350L Digital Control Display",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61Vr7f+CuUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GD7JMZHX",
+   "categoryId": "appliances",
+   "id": "fridge-toshiba-b0gd7jmzhx",
+   "name": "Toshiba Refrigerator GR-RT702WE-PMN(57) Origin Inverter, Multi-Air Flow, Mega Ice, Pure Bio, Cooling Zone, Electronic temperature control, LED light, 535 Liters, Silver",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/71C0MyE7mvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H6XGZW69",
+   "categoryId": "appliances",
+   "id": "fridge-bosch-b0h6xgzw69",
+   "name": "Bosch Refrigerator Series 6 Combi - 526 L - Black - No Frost - Adjustable door direction - KGN76CXEE8",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31AV4TyWzwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GMC9R64L",
+   "categoryId": "appliances",
+   "id": "fridge-bosch-b0gmc9r64l",
+   "name": "Bosch Serie 4 Freestanding Refrigerator 413 Liters, Top Freezer, No‑Frost, LED Interior Light - KDN47NLEE8",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/21SHnazl-oL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CWLX4NL2",
+   "categoryId": "appliances",
+   "id": "fridge-refrigerator-b0cwlx4nl2",
+   "name": "Refrigerator 12 Feet Fresh Silver FDD-B315BS",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41QS-MY8HKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098TXGQR8",
+   "categoryId": "appliances",
+   "id": "fridge-ideal-b098txgqr8",
+   "name": "Ideal One Door Refrigerator 10 Feet Super Jumbo DeFrost - White",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41N9Pxevn0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GLKPTJ9X",
+   "categoryId": "appliances",
+   "id": "fridge-unionaire-b0glkptj9x",
+   "name": "unionaire Defrost Top Freezer Refrigerator, 380 Liters, 2 Doors, Silver, LED Lighting, Glass Shelves, RD-380VVA-DSH",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51WJt8KYq0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C5MZZ9XP",
+   "categoryId": "appliances",
+   "id": "fridge-siltal-b0c5mzz9xp",
+   "name": "Siltal Refrigirator Defrost - Two Door - Silver, 12 Feet, FB32S",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/616KQP+sYVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09C8VNWBP",
+   "categoryId": "fragrances",
+   "id": "frag-yara-b09c8vnwbp",
+   "name": "Yara for Women Eau de Parfum Spray",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61QFvUF8ylL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00I7PK3GQ",
+   "categoryId": "fragrances",
+   "id": "frag-lancome-b00i7pk3gq",
+   "name": "Lancome la vie est belle - perfumes for women - eau de parfum, 100 ml (Pack of 1)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/710fa-Et8LL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B076KZW4N7",
+   "categoryId": "fragrances",
+   "id": "frag-giorgio-b076kzw4n7",
+   "name": "Giorgio perfume - black special edition by giorgio - perfume for men - eau de parfum, 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41M9xPb4nSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFWFNNXT",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cfwfnnxt",
+   "name": "Maa Althahab Orient N227 Madawi Gold Water Eau de Parfum for Unisex and Adults 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61c6vBufpUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CBGLTCJ3",
+   "categoryId": "fragrances",
+   "id": "frag-hayaati-b0cbgltcj3",
+   "name": "Hayaati Al Maleky | Eau De Parfum 100ml | Maison Alhambra",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51MZmuOpIOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFWM314T",
+   "categoryId": "fragrances",
+   "id": "frag-milestone-b0cfwm314t",
+   "name": "Milestone perfumes Enjoy For Women Eau De Parfum 85ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51Z+-1wkaxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GY9HH1Z7",
+   "categoryId": "fragrances",
+   "id": "frag-zahia-b0gy9hh1z7",
+   "name": "Zahia Creamy Vanilla Latte Eau de Parfum, Warm Gourmand Scent, Honey, Caramel and Soft White Musk, 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41KByMkMrnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMMZVFW",
+   "categoryId": "fragrances",
+   "id": "frag-tobacco-b0hhmmzvfw",
+   "name": "Tobacco For Men Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81oiBDu3QaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G35BCG4K",
+   "categoryId": "fragrances",
+   "id": "frag-asad-b0g35bcg4k",
+   "name": "Asad Elixir Eau de Parfum 100ml – Long-Lasting Amber Woody Spicy Men’s Fragrance with Tobacco, Cedar & Vanilla Notes | Powerful Masculine Arabic Perfume",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51kbCniHnRL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F9LMW9DT",
+   "categoryId": "toys",
+   "id": "toy-toddler-b0f9lmw9dt",
+   "name": "Toddler Scooter - Deluxe Aluminum 3 Wheel Glider w/Kick n Go, Lean 2 Turn Wheels, Step 4 Brake, Toddlers Training Three Wheeled Kid Ride on Toys Best for Little Boys & Girls (multi color)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51rzruZqL9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C4JVSDMS",
+   "categoryId": "toys",
+   "id": "toy-toddler-b0c4jvsdms",
+   "name": "Toddler Scooter for Kids Ages 3-12 Years Old Boy Girl with 3 Wheel LED Lights, Extra-Wide Childrens Foldable Kick Scooter Kids Ages 3-12 with 4 Adjustable Height and Lean-to-Steer (Pink)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/514Ox+oF+qL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DXQ9C9TT",
+   "categoryId": "toys",
+   "id": "toy-scooters-b0dxq9c9tt",
+   "name": "Scooters for Kids Toddler Scooter - 3 Wheel Lean 2 Turn Wheels, Step 4 Brake, Toddlers Training Three Wheeled Kid Ride on Toys Best for Boys & Girls - Red",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/614eczhtfML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BDSFR4J3",
+   "categoryId": "toys",
+   "id": "toy-coolbaby-b0bdsfr4j3",
+   "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61dDoV5C-bL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKM785W8",
+   "categoryId": "toys",
+   "id": "toy-3-b0hkm785w8",
+   "name": "3 in 1 Kids Scooter and Kids Bike with Seat and Pedals, Convertible Balance Bike, Height Adjustable with Cup Holder - Red",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51L7qxVXEOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09MT9RGZ1",
+   "categoryId": "toys",
+   "id": "toy-baby-b09mt9rgz1",
+   "name": "Baby Balance Bike for 1-2 Year Olds, Toddler Riding Toys for Boys and Girls to Exercise Standing and Running, First Birthday Gift, 4 Silent Wheels No Pedal Bicycle with Steel Frame Blue",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61gAbA0nNeL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DR5WKFNW",
+   "categoryId": "toys",
+   "id": "toy-little-b0dr5wkfnw",
+   "name": "Little Story Kids Scooter/Balance Bike/Tri Cycle - Green",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51G+Ljy8EPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FMFJFP2T",
+   "categoryId": "toys",
+   "id": "toy-kids-b0fmfjfp2t",
+   "name": "Kids Scooter with 3 LED Light Up Wheels – Adjustable Handlebar, Non-Slip Base – Suitable for Indoor and Outdoor Play, Ideal Gift for Boys and Girls Ages 3-12",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51AzIdHiN7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07YF99V5J",
+   "categoryId": "toys",
+   "id": "toy-scooter-b07yf99v5j",
+   "name": "Scooter 2-4 Years Old Boys & Girls Three-Wheeled Five-in-one Children Scooter Kids Slide Car Buggy Toy Liftable Bike Thicken Widen Toddler Tool with Backrest 57x16.5cm for Children",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51+01KhrNqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQBF2NDS",
+   "categoryId": "toys",
+   "id": "toy-3-in-1-b0hqbf2nds",
+   "name": "3-in-1 Convertible Kids Scooter and Balance Bike with Adjustable Seat – pink",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/418yFVnc2cL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CDC95NVT",
+   "categoryId": "toys",
+   "id": "toy-foldable-b0cdc95nvt",
+   "name": "Foldable Aluminum 3B Wheels Blue Scooter – 232A boy toys, girl toys, birthday gift, Christmas gift, growth, fun, for kids.",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51O7ZN4R9-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DLGH1QHT",
+   "categoryId": "toys",
+   "id": "toy-happy-b0dlgh1qht",
+   "name": "HAPPY KIDDO Scooters for Kids Toddler Scooter - Aluminum 3 Wheel Glider w/Kick n Go, Lean 2 Turn Wheels, Step 4 Brake, Toddlers Training Three Wheeled Kid Ride on Toys Best for Boys & Girls - BLUE",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61i+LghJDoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B084LBMKMT",
+   "categoryId": "bags",
+   "id": "bag-ah-b084lbmkmt",
+   "name": "ah arctic hunter Backpack 15.6 Inch Laptop Bag Water-Resistant Slim Business Backpack for Office Travel School Smart Bag with USB Port for Men and Women, Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81Rl7VexRBL._AC_UL320_.jpg"
   }
  ],
  "sample": false
