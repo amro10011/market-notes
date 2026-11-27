@@ -1,0 +1,159 @@
+# Amazon Egypt price tracker — 4,000 products (multi-lane)
+#
+# PUBLIC repo (amro10011/market-notes) — GitHub Actions minutes are
+# unlimited for public repos, so the sweep runs every 3 hours.
+# No payment method on file anywhere; everything is free tier.
+# The product list and price history in this repo are PUBLIC by
+# design (an innocuous repo name keeps it out of casual browsing).
+# SECRETS ARE NEVER IN THIS REPO: API keys live in repo Secrets and
+# in the local .env (gitignored). The Cloudflare price Worker also
+# requires header X-Amz-Auth (repo secret WORKER_AUTH_SECRET), so
+# the public Worker URL cannot be abused by anyone else.
+# A 1,000-product slice via the multi-lane checker takes ~2-4 min of
+# runner time; 4 shards x 8 runs/day = 32 shard-runs/day, unlimited
+# on a public repo. (When the list grows past 1,000 products, slices
+# 1-3 move to their own repos — see config/slices.json.)
+#
+# What this workflow does:
+#   1. Runs npm test (pricing + slice + lane rules, no network).
+#   2. MATRIX: 4 shards run in parallel on fresh runners — shard N
+#      checks slice N (1,000 products) with DRY_RUN=0. Each shard runs
+#      on its own runner with its own egress IP, so per-IP request
+#      density (the trigger behind Amazon's evening-peak blocks) is
+#      cut 4x vs one runner, and a block hits one shard, not the
+#      whole sweep. Each shard uploads its data/store.json (and
+#      data/alerts-outbox.json when alerts fired) as an artifact.
+#      NOTE: src/check.js defaults to dry-run unless DRY_RUN=0 is set
+#      in the environment, so the env var below is required for a live
+#      run. Live mode is MULTI-LANE with union coverage (direct fetch
+#      from the runner, then the Cloudflare Workers proxy, then
+#      Bright Data / Rayobyte when keys are set; ScrapingAnt is out
+#      of the sweep — its free plan blocks amazon.eg — and SerpApi
+#      Extract is verify-only). Baselines are set ONLY from a
+#      successful first live pull, never from Amazon's list/was price.
+#      A 30%+ drop below baseline writes an alert to
+#      data/alerts-outbox.json for Muse to forward on WhatsApp.
+#   3. MERGE job: downloads the 4 shard stores, merges them with
+#      scripts/merge-stores.js (newest reading wins per product,
+#      earliest baseline always kept, histories unioned), and commits
+#      data/store.json and data/alerts-outbox.json back to the repo.
+#      Those two files are gitignored locally, so they are force-added
+#      here (git add -f) — that is intentional: the repo is the store
+#      of record for baselines and price history. No secrets are ever
+#      committed. API keys are read from repo secrets when Amr adds
+#      them; each lane is skipped silently when its key is absent.
+
+name: Amazon Egypt price check (4000)
+
+on:
+  schedule:
+    # Every 3 hours, on the hour (00:00, 03:00, 06:00, 09:00, 12:00,
+    # 15:00, 18:00, 21:00 UTC)
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: price-check-4000
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    # One slice (1,000 products) per shard; 30 min cap leaves headroom
+    # without burning free minutes on a hang.
+    timeout-minutes: 30
+    strategy:
+      # A block hits one shard, not the whole sweep. Each shard is a
+      # fresh runner with its own egress IP.
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run tests (no network, no install needed — zero dependencies)
+        run: npm test
+
+      - name: Price check slice ${{ matrix.shard }} (live, multi-lane)
+        env:
+          DRY_RUN: '0'
+          WORKER_AUTH_SECRET: ${{ secrets.WORKER_AUTH_SECRET }}
+          SCRAPINGANT_API_KEY: ${{ secrets.SCRAPINGANT_API_KEY }}
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          BRIGHTDATA_ZONE: ${{ secrets.BRIGHTDATA_ZONE }}
+          SCRAPINGROBOT_API_KEY: ${{ secrets.SCRAPINGROBOT_API_KEY }}
+          RAYOBYTE_PROXY_USER: ${{ secrets.RAYOBYTE_PROXY_USER }}
+          RAYOBYTE_PROXY_PASS: ${{ secrets.RAYOBYTE_PROXY_PASS }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: node src/check.js --slice ${{ matrix.shard }}
+
+      - name: Upload shard store
+        uses: actions/upload-artifact@v4
+        with:
+          name: store-shard-${{ matrix.shard }}
+          path: data/store.json
+          if-no-files-found: warn
+          retention-days: 1
+
+      - name: Upload shard alerts outbox (when alerts fired)
+        uses: actions/upload-artifact@v4
+        with:
+          name: outbox-shard-${{ matrix.shard }}
+          path: data/alerts-outbox.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  merge:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Download shard stores and outboxes
+        uses: actions/download-artifact@v4
+        with:
+          pattern: '{store,outbox}-shard-*'
+          path: shards
+          merge-multiple: false
+
+      - name: Merge shard stores into one store
+        run: |
+          node scripts/merge-stores.js --out data/store.json data/store.json shards/store-shard-*/store.json
+          if ls shards/outbox-shard-*/alerts-outbox.json >/dev/null 2>&1; then
+            node scripts/merge-stores.js --outbox --out data/alerts-outbox.json data/alerts-outbox.json shards/outbox-shard-*/alerts-outbox.json
+          else
+            echo "No shard outbox files — no alerts this sweep"
+          fi
+
+      - name: Commit merged store and alerts back to the repo
+        # data/alerts-outbox.json only exists when an alert fired; adding
+        # both files in one git add fails the whole step (exit 128) when
+        # it is missing, which also loses data/store.json. Add each file
+        # separately and tolerate the missing one.
+        run: |
+          git config user.name "amro10011"
+          git config user.email "mohamed.mohmamed78@gmail.com"
+          git add -f data/store.json || true
+          git add -f data/alerts-outbox.json || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update price store [skip ci]"
+            git push
+          fi
