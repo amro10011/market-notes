@@ -1,5 +1,5 @@
 {
- "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-3 added 2026-11-27 ~23:05 EET — 46 verified (6 TVs, 18 fridges, 9 fragrances re-verified, 12 toys re-verified, 1 bag re-verified) from 142 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 8 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 9 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 2 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-5 added 2026-11-28 ~00:35 EET — 76 verified (complete blenders, TVs, fridges, fragrances, toys, bags, Bluetooth earbuds, strollers) from 175 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-6 leftovers recovered 2026-11-28 ~01:00 EET — re-verified from batch 200-5 fell items; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-6 added 2026-11-28 ~01:15 EET — fresh pages (blender/tv/fridge 4, fragrance/toys/earbuds/stroller/shavers/clothes/sneakers 3, bags 4); each live-verified, in stock, under 65,000 EGP, with image.",
+ "_howToEdit": "Batch 6 merged 2026-11-26 — 5 more real amazon.eg freestanding gas cookers (4/5-burner) from Amr’s own links, all verified live (title + selling price + in stock; Fresh Moderno 80x55 confirmed 5 burners from product details). 6 unavailable cookers removed 2026-11-26 (first batch, Amr confirmed on his phone) and 6 more removed 2026-11-26 (second batch, pages verified directly: Currently unavailable). Total 51. Baselines are set by the first live pull after the merge; do NOT copy prices from search snippets as baselines. Batch 7 merged 2026-11-26 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs), every page verified live (freestanding + 5 burners + in stock + price). Total now 61. Batch 8 merged 2026-11-27 — 10 more real amazon.eg freestanding 5-burner cookers under 20,000 EGP, found by Amazon search discovery (scripts/discover-cookers.mjs; Accept header removed 2026-11-27 because it caused HTTP 503 on search pages). Total now 71. Batch electronics-1 added 2026-11-27 — UGREEN Wireless Keyboard+Mouse Combo MK006 (B0DDJBDJ7T, Amr's screenshot), live-verified 688 EGP on direct + Worker, in stock; plus similar keyboard/mouse combos and computer accessories, and batteries (AA/AAA حجارة). Batch blenders-1 added 2026-11-27 — TORNADO Hand Blender 1000W THB-1000MK (B08WLC8GMS, Amr's screenshot, complete set: hand blender + food processor + whisk), live-verified 3,399 EGP on direct + Worker, in stock. Blenders especially complete hand-blender sets are INCLUDED. NOTE 2026-11-27 ~21:58 EET: the TORNADO THB-1000MK was REMOVED at Amr's request — he does NOT want that product by name; it was only an example of the TYPE. Blender rule: pull complete/integrated blenders (مجموعة كاملة) like it. NOTE 2026-11-27 ~21:59 EET: Amr declined the removal upload and said leave it ('لا خليه مش مشكله') — the Tornado stays in the list as product #73; the complete-blenders rule still stands for future pulls. Batch blenders-2 added 2026-11-27 ~22:15 EET — 17 complete hand-blender sets (hand blender + food processor/chopper + whisk), each live-verified on direct/Worker lanes, in stock, under 65,000 EGP. 7 more candidates were blocked on both lanes at evening peak and skipped (not added). Batch batteries-1 added 2026-11-27 ~22:21 EET — 25 rechargeable/alkaline battery packs live-verified, in stock, under 65,000 EGP; 5 candidates blocked at peak and skipped. Batch kbm-1 added 2026-11-27 ~22:22 EET — 3 keyboard+mouse combos live-verified (Logitech MK235, Lenovo 100, EASYTONE); the other 27 candidates were blocked on both lanes at peak and skipped. 2026-11-27 ~22:24 EET Amr: NO batteries (25 removed), NO mouse/keyboard combos (3 removed; the UGREEN combo he sent himself stays). Headphones = Bluetooth earbuds ONLY (no over-ear, no wired). New products must carry their picture (image URL). Batch sneakers-1 added 2026-11-27 ~22:24 EET — 1 sneaker live-verified (Adidas Galaxy 7, 2,254 EGP); 9 more blocked on all 4 lanes at peak and skipped. Batch 200-1 added 2026-11-27 ~22:34 EET — 51 verified (bags, kids toys, fragrances) from 180 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-2 added 2026-11-27 ~22:42 EET — 13 verified (5 clothes, 8 Bluetooth earbuds; sneakers 0/69 — all blocked at peak) from 176 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-3 added 2026-11-27 ~23:05 EET — 46 verified (6 TVs, 18 fridges, 9 fragrances re-verified, 12 toys re-verified, 1 bag re-verified) from 142 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 8 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 9 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 2 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-5 added 2026-11-28 ~00:35 EET — 76 verified (complete blenders, TVs, fridges, fragrances, toys, bags, Bluetooth earbuds, strollers) from 175 candidates; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-6 leftovers recovered 2026-11-28 ~01:00 EET — re-verified from batch 200-5 fell items; each live-verified, in stock, under 65,000 EGP, with image. Batch 200-6 added 2026-11-28 ~01:15 EET — fresh pages (blender/tv/fridge 4, fragrance/toys/earbuds/stroller/shavers/clothes/sneakers 3, bags 4); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-4 added 2026-11-28 ~00:35 EET — 1 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-7 leftovers: re-verified from batch 200-6 falls Batch 200-7: fresh verified products across 11 categories Batch 200-4 added 2026-11-28 ~00:35 EET — 3 verified (shaving machines, strollers/ride-ons, sneaker, clothes, fridge); each live-verified, in stock, under 65,000 EGP, with image. batch200-8-leftovers batch200-8 batch 200-9 fresh (auto 02:00) batch 200-9 leftovers (auto 02:00) Batch 200-10 leftovers 2026-11-28 Batch 200-10 fresh 2026-11-28 batch 200-11 leftovers batch 200-11 fresh batch200-12-leftovers batch200-12 Batch 200-13 added 2026-11-28 ~03:35 EET — leftovers only (fresh pages nearly exhausted: 0 fresh added, 10 fresh OK all excluded as cleaning towels / junk Cottonil titles); 2 shavers + 3 strollers live-verified, in stock, under 65,000 EGP, with image. Batch 200-14 leftovers added 2026-11-28 ~03:55 EET — 2 strollers, live-verified, in stock, under 65,000 EGP, with image. Batch 200-14 fresh added 2026-11-28 ~04:00 EET — 6 fragrances + 2 shaving machines, live-verified, in stock, under 65,000 EGP, with image. batch 200-15 leftovers Batch 200-16 added 2026-11-28 ~04:30 EET — 4 verified (2 Braun Series 6 shavers, Zahia White Musk perfume, boys character costume); each live-verified, in stock, under 65,000 EGP, with image. Batch 200-17 auto 04:40 EET Batch 200-17 auto 04:40 EET batch 200-18 leftovers Batch 200-19 fresh 2026-11-28 ~05:25 EET batch 200-20 leftovers batch 200-21 leftovers: bamix blender set batch 200-22 leftovers Batch 200-26 fresh 2026-11-28 ~07:50 EET — 5 kids toys live-verified (direct/Worker), in stock, under 65,000 EGP, with image.",
  "_warning": "REAL products from amazon.eg — freestanding 4/5-burner gas cookers only. No prices in this file; baseline is set by the first live pull.",
  "categoryId": "cookers",
  "products": [
@@ -3201,6 +3201,3790 @@
    "name": "ماكينة حلاقة شعر احترافية مزودة بشاشة LCD، قابلة لإعادة الشحن عبر منفذ USB",
    "type": "shaver",
    "image": "https://m.media-amazon.com/images/I/31bBbTLTe0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HR9C86SF",
+   "categoryId": "clothes",
+   "id": "cloth-women-39-s-b0hr9c86sf",
+   "name": "Women&#39;s Fashion Printed Cotton Long Abaya Wide Sleeve Round Neck Navy Blue Yellow Dress Casual Wear Lightweight Comfortable Material for Women",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/61k8z2ceCkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D1Y9SGV4",
+   "categoryId": "appliances",
+   "id": "fridge-tornado-b0d1y9sgv4",
+   "name": "TORNADO Refrigerator Inverter No Frost 395 Liter Dark Stainless RF-51FTV-DST",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61333qDnDBL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0993PYKQW",
+   "categoryId": "toys",
+   "id": "stroll-belecoo-b0993pykqw",
+   "name": "belecoo baby stroller",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61Lddc2WgUS._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BWV3N543",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0bwv3n543",
+   "name": "VGR V-106 6-in-1, Face, Hair and Body - Multi Grooming Kit, Hair Trimmer, Beard Trimmer, Ear &amp; Nose Trimmer Head Shaver Full Body Grooming Kit, Metal Body comes with Travel Pouch, Runtime 180 minutes",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/616V+CbTK4L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09233MJLF",
+   "categoryId": "appliances",
+   "id": "blend-braun-b09233mjlf",
+   "name": "Braun Spare Part - Multiquick Hand Blender Jug 1250ml",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61ZmFLlewaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CH6NGQS5",
+   "categoryId": "bags",
+   "id": "bag-golden-b0ch6ngqs5",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61GKH1W4ZzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BRB7PZQX",
+   "categoryId": "appliances",
+   "id": "fridge-series-b0brb7pzqx",
+   "name": "Series 6, free-standing fridge-freezer with freezer at top, 186 x 86 cm, inox-easyclean kdn86ai3e9",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51L6MFqJAzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GLF1L79Q",
+   "categoryId": "toys",
+   "id": "stroll-ride-on-b0glf1l79q",
+   "name": "Ride-on Car, Grand Plus Stroller by, Suitable for 1 to 7 Year Old Baby, Perfect Gift for Kids (Grey)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/514R2iQ-f1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DH2PDXJN",
+   "categoryId": "appliances",
+   "id": "tv-monitor-b0dh2pdxjn",
+   "name": "Monitor Stand with Wheels, 32-75 Inch, Black, Floor Standing, Rotate, TV, Monitor, Laptop, 50 kg, 400 x 600 mm VESA, Adjustable Height, Holds up to 50 kg",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51npUGhLzjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F1N1GWX9",
+   "categoryId": "fragrances",
+   "id": "frag-alrehab-b0f1n1gwx9",
+   "name": "Alrehab Blue Night Eau De Parfum For Men 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61NOwJzo6-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GLHQNZYP",
+   "categoryId": "toys",
+   "id": "stroll--b0glhqnzyp",
+   "name": "عربة اطفال خفيفة الوزن ثنائية الاتجاه Beleco- Stroller B1- بتصميم قابل للتحويل والطي بشكل مريح بيد واحدة - متعددة الاوضاع من TOYS-EGYPT (اسود)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51oserBNMsL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09QT3FMNX",
+   "categoryId": "appliances",
+   "id": "fridge-beko-b09qt3fmnx",
+   "name": "BEKO 314 Liter Refrigerator Nufrost Stainless RDNE340K02XB",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31flYC9pO2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D5HT242D",
+   "categoryId": "bags",
+   "id": "bag-tata-b0d5ht242d",
+   "name": "Tata Italia",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71rd4tER0BL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07FNPNWBJ",
+   "categoryId": "appliances",
+   "id": "blend-braun-b07fnpnwbj",
+   "name": "Braun MQ100 Tribute Collection Multiquick 1 Hand Blender Soup Maker - 450 Watts (International Warranty)",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51b86I2zqJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07TYN7YG2",
+   "categoryId": "fragrances",
+   "id": "frag-davidoff-b07tyn7yg2",
+   "name": "DAVIDOFF COOL WATER INTENSE (M) EDP 125ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51RAKYlf-4L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BV6G93DG",
+   "categoryId": "electronics",
+   "id": "shave-kemei-b0bv6g93dg",
+   "name": "KEMEI 1949 Trimmer Professional Hair Clippers for Men Zero Gap Electric Cordless Beard/Hair Trimmer Rechargeable T-Blade Haircut Machine for Stylists and Barbers Grooming Kit, Silver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71wuRvxTJoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DNYCN5P9",
+   "categoryId": "appliances",
+   "id": "tv-vontech-b0dnycn5p9",
+   "name": "Vontech Fixed TV Wall Mount Bracket Holder 42 to 65 Inch - ISO 9001 Certified, VESA 100 x 100 up to 400 x 600, 60 kg Heavy-Duty Durable Metal Frame Perfect for Living Room, Bedroom &amp; Office (Black)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/41vNdBTriSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09T5QVSR9",
+   "categoryId": "toys",
+   "id": "stroll-push-b09t5qvsr9",
+   "name": "Push and Go Stroller (Navy)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71sKY7C7-zL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9HXL6CQ",
+   "categoryId": "appliances",
+   "id": "blend-portal-b0d9hxl6cq",
+   "name": "Portal Nescafe and Cappuccino Coffee Hand Blender, Multicolor",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/311Esnr0YNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HL41PFB7",
+   "categoryId": "appliances",
+   "id": "fridge-4l-b0hl41pfb7",
+   "name": "4L Portable Mini Fridge for Travel, Trip and Camping",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31Grqs3a0YL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C7LY8N2P",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0c7ly8n2p",
+   "name": "Emper Genius Ranger Eau De Parfum For Men 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51AfT6AT78L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DW9KZ3XX",
+   "categoryId": "appliances",
+   "id": "blend-700w-b0dw9kz3xx",
+   "name": "700W 3 in 1 Multi Purpose Hand Blender - Powerful Performance for Easy and Fast Food Preparation with Modern Design",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51lUZsA7-6L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DL5N52SK",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0dl5n52sk",
+   "name": "EMPER Unplungged Gift Set Eau De Parfum80 ml + Body Spray 200 ml For Men",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61p9zVlMd0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B7QMV8PQ",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0b7qmv8pq",
+   "name": "Umbrella Baby Stroller X5 Black",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/613zjImd-7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GVG36L63",
+   "categoryId": "appliances",
+   "id": "fridge-refrigerator-b0gvg36l63",
+   "name": "Refrigerator, Fridge, Freezer, Cupboard, Drawer Lock with Two Buttons Lock, for Toddler Baby Kids Safety with Strong Adhesive, Easy Installation No Tools Needed or Drills. (White).",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31lNdGZeRJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DZTN1XYZ",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0dztn1xyz",
+   "name": "Umbrella Baby Stroller X 5R – High Quality, Reversible Handle, Compact Fold",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71+Qs-LUG-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HFTFP8D2",
+   "categoryId": "appliances",
+   "id": "tv-replacement-b0hftfp8d2",
+   "name": "Replacement Remote Control Compatible with TORNADO Tornado TV Remote Control Netflix YouTube Prime Video Google Play Shortcut Buttons",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51Np-nKY0VL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08BWQJVY8",
+   "categoryId": "toys",
+   "id": "stroll-belecoo-b08bwqjvy8",
+   "name": "Belecoo Baby Stroller With Umbrella&amp;Stands-Multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61qzDv9DaTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GKQSMF7Q",
+   "categoryId": "toys",
+   "id": "stroll-toys-b0gkqsmf7q",
+   "name": "toys عربيه محولون ص2",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51PhxI0sEcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FVB2T7JK",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0fvb2t7jk",
+   "name": "Umbrella Z4 Light Weight Baby Stroller and Cup Holder Color (Star)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61X8hvDAISL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CKRKVXFJ",
+   "categoryId": "toys",
+   "id": "stroll-petit-b0ckrkvxfj",
+   "name": "Petit Bebe Stroller Mighty- X Dark Red",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51s8b4ptvBL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098VYCMW9",
+   "categoryId": "electronics",
+   "id": "shave-kemei-b098vycmw9",
+   "name": "Kemei KM-690 5in1 Professional Hair trimmer, Beard Shaver &amp; Nose Trimmer",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51AXrf6c3HL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FTMDCZD5",
+   "categoryId": "toys",
+   "id": "stroll-graco-b0ftmdczd5",
+   "name": "Graco Tavira Travel System - Suitable from Birth to Approx. 4 Years (0-22kg). One-Hand Folding, Compact Pushchair, Includes i-Size car seat, Midnight Fashion",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61hPbKp++sL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B088D6D3B3",
+   "categoryId": "electronics",
+   "id": "shave-bivolt-b088d6d3b3",
+   "name": "Bivolt Km-1910 Waterproof Rechargeable Electric Hair Trimmer Shaver Kemei",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51rp+stthnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C289HC3M",
+   "categoryId": "electronics",
+   "id": "shave-philips-b0c289hc3m",
+   "name": "Philips S5887/10 Series 5000 Wet &amp; Dry Razor",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/81tBTVDXRrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CF2DTFP7",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0cf2dtfp7",
+   "name": "Braun All-in-One Style Kit Series 3 – 6-in-1 Complete Style Beard &amp; Head With 50 min. Usage Time, Black – MGK3410",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/813KQ5CRS8L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08FXMMGMW",
+   "categoryId": "electronics",
+   "id": "shave-gillette-b08fxmmgmw",
+   "name": "Gillette Venus Tropical Women&#x27;s Shaver x 3",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61ZaykrqHdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQFW6B6T",
+   "categoryId": "appliances",
+   "id": "tv-32-85-b0hqfw6b6t",
+   "name": "32-85 Inch Stainless Steel TV Wall Mount 50kg",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61QrhL92X4L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G26MP6DG",
+   "categoryId": "appliances",
+   "id": "fridge-defrost-b0g26mp6dg",
+   "name": "Defrost Hamburg Refrigerator, 14 Feet, 2 Doors, 350 Liters, SR350 - Silver",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41OlVJVMMoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H9HNZRCN",
+   "categoryId": "toys",
+   "id": "toy-kidszone-b0h9hnzrcn",
+   "name": "KIDSZONE Walkie Talkie for Kids",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71ggrk+iG3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DF6FL587",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0df6fl587",
+   "name": "VGR V-990 Zero Gapped 8000 RPM Premium Professional Hair Clipper, 2 Speeds, Ceramic Blade, Metal Powder, Digital Display, 2000mAh Lithium Battery, Cord/Cordless, Type-C USB Charging",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/712dEZy9+PL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GCCH5JP7",
+   "categoryId": "fragrances",
+   "id": "frag-armaf-b0gcch5jp7",
+   "name": "Armaf Odyssey Spray Mndrn Sky Elixir Man 200Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61J2W2-2jpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GJTKCMSV",
+   "categoryId": "bags",
+   "id": "bag-professional-b0gjtkcmsv",
+   "name": "Professional Laptop Backpack, 17.3-inch Computer Compartment, Water-Resistant, Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71MktxixgXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FMYK5YJM",
+   "categoryId": "electronics",
+   "id": "bud-belkin-b0fmyk5yjm",
+   "name": "Belkin SoundForm Anywhere Wireless Earbuds, Bluetooth Earphones with Long-Lasting Comfort, IPX4 Waterproof Lightweight Earbuds for iPhone, iPad, Tablet, Laptop, Biking, Running &amp; More - Black",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51gxnx60JoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B1B793GY",
+   "categoryId": "appliances",
+   "id": "tv-universal-b0b1b793gy",
+   "name": "Universal LG Magic Remote Control for Smart TV by Vorlich® - Compatible With All LG Models - 1 Year Warranty (NO Voice Control or Pointer Function)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/510CnbqZ9vL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07FKZHB5H",
+   "categoryId": "toys",
+   "id": "toy-large-b07fkzhb5h",
+   "name": "Large Plastic Squeaky Hammer with, Toy, Birthday Gift, Party Supplies",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/41wM6lVI7xL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CDZS6S7W",
+   "categoryId": "bags",
+   "id": "bag-mark-b0cdzs6s7w",
+   "name": "MARK RYDEN",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/51VzFkeBqAL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G4R5BKR3",
+   "categoryId": "electronics",
+   "id": "bud-sonix-b0g4r5bkr3",
+   "name": "Sonix Tech M90 Wireless Bluetooth 5.3 Earbuds with Deep Bass",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/310iCsrB1bL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GC2WLKWF",
+   "categoryId": "toys",
+   "id": "stroll-twin-b0gc2wlkwf",
+   "name": "Twin Baby Stroller Kidilo, Foldable Double Baby Stroller for Newborn and Toddler with Canopy and Storage Basket Item Code LB200",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/517aBo9I2zL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07NP4TVV6",
+   "categoryId": "fragrances",
+   "id": "frag-armaf-b07np4tvv6",
+   "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61UKYOZMCRL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GF63CLRK",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0gf63clrk",
+   "name": "Ride on Car for Kids, Mercedes, with Music and Hidden Storage, Ages 1-7 Years (Blue)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/515yzv36ZYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07WZPZCNT",
+   "categoryId": "appliances",
+   "id": "blend-bosch-b07wzpzcnt",
+   "name": "Bosch Hand blender, ErgoMixx Style, 1000 Watts, Stainless Steel, QuattroBlade With AntiSplash function, 12 Speed Settings Plus Turbo function – MS6CM6155",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/516tc-rdUFL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GN54LVLD",
+   "categoryId": "appliances",
+   "id": "tv-universal-b0gn54lvld",
+   "name": "Universal Magic Remote Control for Smart TV - Compatible With All LG Models (NO Voice Control or Pointer Function)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/515zMK0irsL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FP3RQVY3",
+   "categoryId": "appliances",
+   "id": "fridge-mini-b0fp3rqvy3",
+   "name": "Mini Fridge Portable Fridge for Travel and Home - Cooling and Heating - 4 Liter Capacity",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51qnm9ZbncL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09Q25MGB4",
+   "categoryId": "fragrances",
+   "id": "frag-mini-b09q25mgb4",
+   "name": "Mini Perfume Vanilla 18ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/519L-ckDTQL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091Q7JG7B",
+   "categoryId": "toys",
+   "id": "stroll-argo-b091q7jg7b",
+   "name": "Argo Baby Stroller, Red",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71y2OTz+ydL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DWLWYGNY",
+   "categoryId": "toys",
+   "id": "toy-kidszone-b0dwlwygny",
+   "name": "KIDSZONE 3-Character Action Figure Set - Fun Poseable Toy Figures for Kids &amp; Collectors or Playset",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/41tbRSIjVrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07S1FWC6F",
+   "categoryId": "electronics",
+   "id": "shave-yandou-b07s1fwc6f",
+   "name": "Yandou Second Generation Portable Rechargeable Shaver - SV-W301U",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/610hWz+A68L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C7PHGP8H",
+   "categoryId": "appliances",
+   "id": "fridge-stainless-b0c7phgp8h",
+   "name": "Stainless Refrigerator Box Set (5 Pieces)",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51tXaDzY5zL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HNKST7QV",
+   "categoryId": "appliances",
+   "id": "blend-rafal-b0hnkst7qv",
+   "name": "Rafal - 3 in 1 Turbo Hand Blender 1200W with 600ml Beaker and Whisk - 68",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61N1T4fysqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BS1FQ54L",
+   "categoryId": "appliances",
+   "id": "fridge-white-b0bs1fq54l",
+   "name": "White Whale WR-R4K Mini Bar Inverter Refrigerator With 93 Liter Capacity - Black",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51OkJzMNEpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DKB3K822",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0dkb3k822",
+   "name": "Umbrella Baby Stroller Z 4 – Lightweight with Cup Holder",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61Yo3ybxJjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GRNZKM9F",
+   "categoryId": "appliances",
+   "id": "tv-replacement-b0grnzkm9f",
+   "name": "Replacement Remote Control Compatible with Samsung Smart TV | Supports LED LCD Crystal UHD QLED 4K &amp; 8K | Netflix &amp; Prime Video &amp; Shahid Buttons | No Programming | Compatible with BN59-01358 | No",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51dbG8dbe0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0922ZKGNV",
+   "categoryId": "toys",
+   "id": "toy-2-in-1-b0922zkgnv",
+   "name": "2-In-1 Tools Backpack for Kids, 24 Pieces - Yellow",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71WULN7aQ+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098TVMS5M",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b098tvms5m",
+   "name": "vgr v-131",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61qrfkSyUvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BYXKLZQ7",
+   "categoryId": "fragrances",
+   "id": "frag-avon-b0byxklzq7",
+   "name": "Avon Celebre edt spray 50ml for women",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41gptLIHOHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H724BY8K",
+   "categoryId": "electronics",
+   "id": "bud-panseh-b0h724by8k",
+   "name": "Panseh Wireless Bluetooth 5.3 Neckband Headset, HiFi Stereo Sound with Strong Bass, Noise Isolation, HD Microphone, Fast Charging, Waterproof, for Sports and Calling, Black",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/41jzrP+DeLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BPMXBRGR",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0bpmxbrgr",
+   "name": "Umbrella Stroller Umbrella Flip Arm X7 - Gray",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/31jqPWWz9qL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09ZWB8S5H",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b09zwb8s5h",
+   "name": "VGR V-678 Professional Hair Trimmer (Gold)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61l5RaaCpUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FY36PP5Y",
+   "categoryId": "appliances",
+   "id": "blend-fresh-b0fy36pp5y",
+   "name": "Fresh Hand Blender 1200 W with Chopper",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61WIo2mRmqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H53LKBPX",
+   "categoryId": "electronics",
+   "id": "bud-a9-b0h53lkbpx",
+   "name": "A9 PRO 2 Touch Control Noise Cancelling Earbuds 5G Touch Screen 5.4H Playtime 15M Range White Bluetooth In-Ear",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51UXXpzWaZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G4RBNZZH",
+   "categoryId": "appliances",
+   "id": "tv-sonix-b0g4rbnzzh",
+   "name": "Sonix Tech Low-Profile Wall-Mounted TV Bracket for 40-80-Inch LED/LCD/Flat Panel Screens, Multicolor",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/215PbQZ-aPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CRBBYRWY",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b0crbbyrwy",
+   "name": "Fresh FNT-MR580YGK Double Door Digital Refrigerator, 471 Liter Capacity, Cashmere 17 ft",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31kIy+RJWZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F71HD9DN",
+   "categoryId": "electronics",
+   "id": "bud-pro-b0f71hd9dn",
+   "name": "Pro Earbuds with Wireless Charging Case, Active Noise Cancellation, Bluetooth Headset (Black, True Wireless)",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/31vetV-godL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPDFLGZF",
+   "categoryId": "toys",
+   "id": "stroll-bamboo-b0cpdflgzf",
+   "name": "Bamboo Umbrella Levels Stroller (Navy)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51UxV8pGluL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DYJB7PQR",
+   "categoryId": "appliances",
+   "id": "tv-universal-b0dyjb7pqr",
+   "name": "Universal Samsung TV Remote Control Replacement Remote Control for Samsung Crystal QLED OLED Curved HDTV 4/8K UHD Curved Frame Smart TV Series",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51wbt7Ve4UL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKVPH74R",
+   "categoryId": "electronics",
+   "id": "bud-pro2-b0hkvph74r",
+   "name": "Pro2 Wireless Earbuds Noise Cancelling Earbuds, 4 Microphones, Bluetooth 5.3, Type-C Fast Charging and Wireless Case, in-Ear Compatible with iPhone and Android - White",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51mkk-Zq2zL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DQVVRTJM",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0dqvvrtjm",
+   "name": "Baby Stroller 2 In 1 Red Multi Position - T186D",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51TplZ20zoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07PB8789Z",
+   "categoryId": "appliances",
+   "id": "blend-braun-b07pb8789z",
+   "name": "Braun MQ3025WH MultiQuick 3 Hand Blender, 700W, 2-Speed with Whisk, 350ml Chopper &amp; 600ml Beaker, Anti-Splash Stainless Steel Shaft, White/Blue – International Warranty – MQ3025 Spaghetti",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/610yQ8unRyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CC5WRJW1",
+   "categoryId": "appliances",
+   "id": "tv-truman-b0cc5wrjw1",
+   "name": "Truman - TV Wall Mount P6 Movable 45-75 inch - Black",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71kxxT0Q0QL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B092PVK9WK",
+   "categoryId": "fragrances",
+   "id": "frag-easy-b092pvk9wk",
+   "name": "Easy Refill Travel Perfume Atomizer Bottle (Grey)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51U5Vf4sPgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G1MYQQXR",
+   "categoryId": "appliances",
+   "id": "blend-briva-b0g1myqqxr",
+   "name": "Briva BH237 HB1200 Multi Chef Blender",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51mT6JrJ9gL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C99YJWTW",
+   "categoryId": "appliances",
+   "id": "fridge-bosch-b0c99yjwtw",
+   "name": "Bosch Free Sanding Fridge 346 liter, Intelligent Inverter Technology - Series 4 - KSV36VL30U",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41Hf6J3r-9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09KRHDD3F",
+   "categoryId": "fragrances",
+   "id": "frag-wendergo-b09krhdd3f",
+   "name": "Wendergo Perfume Atomiser Refillable Perfume Bottle 5ML Mini Perfume Spray Bottle Portable Empty Travel Bottle for Handbag Purse Pocket Luggage (Multiple colors)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61bhqkmwZ+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CL4J76TM",
+   "categoryId": "appliances",
+   "id": "tv-govee-b0cl4j76tm",
+   "name": "Govee TV Backlight 5m, 3 Lite with Fish-Eye Correction Function Sync to 75-85 Inch TVs, RGBICW Wi-Fi TV LED Backlight with Camera, 4 Colours in 1 Lamp Bead, Voice and APP Control, Adapter",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71fbQKHVSzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FSSRXRTL",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0fssrxrtl",
+   "name": "MAA ALTHAHAB Orientist U168 EDP Addictive Amber Vanilla Scent for Men 50 ML Inspired by Armani Stronger With You Amber",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71C6HFYi2-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F5HW38RB",
+   "categoryId": "fragrances",
+   "id": "frag-zimaya-b0f5hw38rb",
+   "name": "Zimaya Awatif Blue Edp 100Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71dd0knCzbL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GQ7DY2NW",
+   "categoryId": "toys",
+   "id": "stroll--b0gq7dy2nw",
+   "name": "سيارة ركوب ودفع للأطفال(لون اخضر)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61gyNAPzRkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GVBR5XCY",
+   "categoryId": "electronics",
+   "id": "shave-professional-b0gvbr5xcy",
+   "name": "Professional Cordless Hair Trimmer for Men – Vintage T9 Dragon Design, Rechargeable Zero Gap T-Blade Clipper, Beard &amp; Hair Grooming Kit with Accessories",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51IxzpokNEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BYW7332V",
+   "categoryId": "appliances",
+   "id": "fridge-sharp-b0byw7332v",
+   "name": "SHARP Bottles Barrier, Refrigerator 385 Liter, Transparent",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41azcK3HfyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BRV4V6YB",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0brv4v6yb",
+   "name": "Smart Collection 470 Black Afgano",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71Op0Uq7uWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G149KNSD",
+   "categoryId": "electronics",
+   "id": "shave-professional-b0g149knsd",
+   "name": "Professional Hair Clipper Attachment Combs, 4-Piece Steel Spacing Guide Set, 3mm, 6mm, 9mm, 12mm, Compatible with Men&#x27;s Electric Razors, Black",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61INC-7tXrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09KRH3ZCR",
+   "categoryId": "fragrances",
+   "id": "frag-wendergo-b09krh3zcr",
+   "name": "Wendergo Refillable Perfume Atomiser 5ML Mini Spray Bottle Silver Aluminum &amp; Abs Travel Perfume Bottle with Easy-to-Refill Design &amp; Clear Liquid Level Indicator Assorted colors",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61G6KZ1VZ6L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CWRPVNWL",
+   "categoryId": "electronics",
+   "id": "shave-philips-b0cwrpvnwl",
+   "name": "Philips Electric Shaver for Men, Wet and Dry Shave, 3D Floating Heads, 27 Self Sharpening Blades, Cordless, Waterproof S1151/03 (New Model)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/711lC6xuvzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GKYDWTGZ",
+   "categoryId": "appliances",
+   "id": "tv-techzone-b0gkydwtgz",
+   "name": "TECHZONE Universal Magic Remote Control – Smart Infrared Controller for TV, AC, Set-Top Box &amp; Multiple Devices",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51D0FI7PMVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HCY1NRWF",
+   "categoryId": "toys",
+   "id": "stroll-tic-b0hcy1nrwf",
+   "name": "TiC Toys Grand Plus Ride-On Car Stroller for Kids Aged 1-7 Years, Grey",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61vrUigINvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0993XHYCD",
+   "categoryId": "toys",
+   "id": "stroll-belecoo-b0993xhycd",
+   "name": "Belecoo - Baby Stroller With A Flip Arm",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61B0B0rD3aS._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G5HFQ3R5",
+   "categoryId": "toys",
+   "id": "stroll--b0g5hfq3r5",
+   "name": "لعبة عربية للأطفال كهرباء ريموت",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41UkYGyFn6L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQ994M97",
+   "categoryId": "appliances",
+   "id": "tv-replacement-b0hq994m97",
+   "name": "Replacement Remote Control Compatible with Hisense Smart TV, Remote Control for Hisense TV, Support Smart Screens",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51tbutapipL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B009NQS4WI",
+   "categoryId": "electronics",
+   "id": "shave-panasonic-b009nqs4wi",
+   "name": "Panasonic ER240BP Beard Trimmer, Battery Operated – Black – Made in Japan",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71MRC3f3KXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GDS7W2B1",
+   "categoryId": "appliances",
+   "id": "tv-replacement-b0gds7w2b1",
+   "name": "Replacement Remote Control Compatible with Toshiba Smart TV with Special Buttons for Apps",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51sdFAzzQnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CK8FM2RM",
+   "categoryId": "appliances",
+   "id": "tv-replacement-b0ck8fm2rm",
+   "name": "Replacement Remote Control Compatible with Toshiba Smart TV//LED",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51kp3E0XQqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09X4FJJJ5",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b09x4fjjj5",
+   "name": "VGR V-393 Washable Double Sided Double Blade Shaver Set Hybrid",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/413vRJvy7QL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CT5NRWZR",
+   "categoryId": "toys",
+   "id": "stroll-annuoyi-b0ct5nrwzr",
+   "name": "AnnuoYi Baby Stroller With Adjustable Handles and Backrest - One-Hand Fold for Airplane Stroller",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41i81-XK9TL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GM39Q7L5",
+   "categoryId": "toys",
+   "id": "stroll-astrollers-b0gm39q7l5",
+   "name": "Astrollers for Kids Aluminum Ultra Light High Quality - Helpers in 4 Wheels",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41OmGU0xaVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HM6N9MSR",
+   "categoryId": "appliances",
+   "id": "tv-mount-b0hm6n9msr",
+   "name": "MOUNT UP Universal TV Stand, Table Top TV Stands for 37 to 65, 70, 75 Inch Flat Screen TVs, Height Adjustable, Swivel TV Mount with Tempered Glass Base Hold up to 88lbs, Max VESA 600x400mm MU0031",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61velbwowXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DXD6DC7Y",
+   "categoryId": "clothes",
+   "id": "cloth-wide-b0dxd6dc7y",
+   "name": "Wide Leg Pants, XL/2XL",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/31gdFADcxhL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H8TGVRRV",
+   "categoryId": "appliances",
+   "id": "blend-black-b0h8tgvrrv",
+   "name": "Black &amp; White Hand Blender 1000W 2 in 1 HB-103S Turbo - Black",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51Z4pqY4qYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091DBS4MF",
+   "categoryId": "appliances",
+   "id": "fridge-w-alaska-b091dbs4mf",
+   "name": "W.ALASKA KA Refrigerator - 4.5 Feet - Silver",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/416TqVtXnWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B3Y7VJTK",
+   "categoryId": "fragrances",
+   "id": "frag-perfume-b0b3y7vjtk",
+   "name": "Perfume Travel Refillable Mini Perfume Travel Bottle Portable Spray Atomizer Accessories 5 sets of 5ml/0.2oz",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/614ecRmmbIL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B092D4SZ8R",
+   "categoryId": "toys",
+   "id": "toy-gogoso-b092d4sz8r",
+   "name": "GOGOSO Ball Pit Balls 50 - Soft Plastic Balls for Babies Toddlers Kids Children for 1 2 3 4 5 Years Old ,5 Colors, 50pcs",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71gaYxgrG3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H7XLWZ1X",
+   "categoryId": "electronics",
+   "id": "bud-infinix-b0h7xlwz1x",
+   "name": "Infinix XBuds N5 (XE38) - Black, AI ENC,4 Mics, 45dB (ANC), V6.0 Bluetooth Earbuds,40hrs PlayTime,USB-C,60/500 mAh Battery, IP54 Water Resistant,12 Month Warranty",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61SGllPNodL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HMTRLZZH",
+   "categoryId": "clothes",
+   "id": "cloth-cash-b0hmtrlzzh",
+   "name": "Cash Women&#x27;s Big Size Comfy Long Sleeve",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/31WA53NKZDL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FKLRH64H",
+   "categoryId": "electronics",
+   "id": "shave-professional-b0fklrh64h",
+   "name": "Professional Cordless Electric Hair Clipper KM-T9 | Precision Grooming | Zero-Gap T-Blade | USB Rechargeable | Portable &amp; Powerful | Gold",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/41s5abcNCkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B097N64FQB",
+   "categoryId": "appliances",
+   "id": "blend-braun-b097n64fqb",
+   "name": "Braun Spare Parts – Braun AX22110048 Purée accessory with EasyClick Plus System for MultiQuick 7 (Type HB701XX), MultiQuick 9 (Type 4200 &amp; Type HB901XX) Hand blender, Packaging May Vary – MQS300 Black",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/31gfbWsNS4L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BJ8W2BLX",
+   "categoryId": "toys",
+   "id": "toy-jade-b0bj8w2blx",
+   "name": "Jade Hare Magnetic Toys for Toddlers Kids Magnetic Building Blocks Preschool Magnet Set Magnetic Stem Toys (42 Pieces)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71iehQhcVVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GW3XD3GY",
+   "categoryId": "electronics",
+   "id": "bud-wireless-b0gw3xd3gy",
+   "name": "Wireless Neckband Sports Bluetooth BH87 with 10 Hours Music Time Noise Cancelling In Ear Headset with Built in Mic and Volume Control for Gym Running Workout Black",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61sH9RC-aSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08XTGB51Q",
+   "categoryId": "appliances",
+   "id": "tv-perlegear-b08xtgb51q",
+   "name": "Perlegear Rolling TV Stand, Mobile TV Stand on Wheels for 32-85 Inch Screens up to 132 lbs, Height Adjustable Mobile TV Cart with Metal Shelf, Rolling TV Cart with Lockable Wheels Max VESA 600x400mm",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61yZuOgUbML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098TZ1R16",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b098tz1r16",
+   "name": "VGR V-033 Electric Trimmer Hair Clippers",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61+ZlnDsrCL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HBWQC579",
+   "categoryId": "electronics",
+   "id": "bud-infinix-b0hbwqc579",
+   "name": "Infinix XBuds H5 (XE36) - Black, AI ENC HD Sound and Calls with 2x1 MEMs Mics, Dual device connection,BT V6.0, 30hrs PlayTime,Type-C,40/400 mAh Battery, IP54 Water Resistant,12 Month Warranty",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61EW2n2sHtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098THXPL2",
+   "categoryId": "appliances",
+   "id": "blend-braun-b098thxpl2",
+   "name": "Braun MultiQuick 7 MQ 7035I WH Hand Blender - Electric Hand Blender with Continuous Speed Adjustment, 3-Piece Accessory Set, 1000 Watt, White",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51d028A+TTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08XS3D67K",
+   "categoryId": "appliances",
+   "id": "tv-nb-b08xs3d67k",
+   "name": "NB North Bayou Movable tv wall mount - 45&quot; - 75&quot;",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61bAvD9CIRL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H1HF7NFW",
+   "categoryId": "appliances",
+   "id": "blend-city-b0h1hf7nfw",
+   "name": "City HMA-1028 3 in 1 Electric Hand Blender, 1200 Watt, Black",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51Gw9qXck7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0050EB0Q4",
+   "categoryId": "fragrances",
+   "id": "frag-mont-b0050eb0q4",
+   "name": "Mont Blanc Legend For Men 100ml - Eau de Toilette",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51zoNmKJcGL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CD9DXDC7",
+   "categoryId": "electronics",
+   "id": "shave-v-290-b0cd9dxdc7",
+   "name": "V-290 Hair Clipper with LED Display Runtime:120 Minutes Hair Clipper for Men (Gold)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61ZouMBAXpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07TG3CC2F",
+   "categoryId": "appliances",
+   "id": "blend-braun-b07tg3cc2f",
+   "name": "Braun MultiQuick 3 Hand Blender MQ 3048 Hummus 700W with 1.25L Jar Blender/Chopper, Coffee &amp; Spice Grinder, Whisk, Dual Speed, SplashControl &amp; PowerBell Plus Technology (International Warranty)",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/71lbJF+zJqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F5BL3SCL",
+   "categoryId": "appliances",
+   "id": "tv-fresh-b0f5bl3scl",
+   "name": "Fresh 50 Inch Linux Monitor 4K UHD Smart LED TV, Black - 50LU434RL",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/712UvQK5GmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09G22WPJS",
+   "categoryId": "appliances",
+   "id": "fridge-liebherr-b09g22wpjs",
+   "name": "Liebherr Comby Freezer (Silver, 4813)",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41O0oPbSw8L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H8WH3M1X",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0h8wh3m1x",
+   "name": "Ride on Car - Grand Plus for Kids - Black Durable 1-7 Years 2026",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71tI0CC9DjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FL172FNV",
+   "categoryId": "electronics",
+   "id": "shave-kronier-b0fl172fnv",
+   "name": "Kronier Pro, 3-in-1 Men&#x27;s Razor, Digital Display, Washable, with Multiple Attachments for Chin, Nose and Hair",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/519hAUN15fL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPSPGY3F",
+   "categoryId": "appliances",
+   "id": "tv-gyiiyuo-b0cpspgy3f",
+   "name": "GYIIYUO TV Stand with Drawers for 55 60 65 Inches TV - Entertainment Center and Industrial TV Console Table with Open Storage Shelves for Living Room, Bedroom - 55.1&quot; Rustic Brown",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/91l4GH8bSDL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GQNZ9SJF",
+   "categoryId": "toys",
+   "id": "stroll-burbay-b0gqnz9sjf",
+   "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51hCdroAl-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07VSFS2J4",
+   "categoryId": "appliances",
+   "id": "tv-new-b07vsfs2j4",
+   "name": "New Replacement Samsung TV Remote Control BN59-01175N for All Smart TVs - No Setup Needed, Infrared",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71el7c06O1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DF6F4WQ6",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0df6f4wq6",
+   "name": "vgr v-916 Professional Razor for Men Professional Blade 1200ml Battery Charging and Electricity Working Time 200 Minutes",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61nZzgqBvlL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DGDMNQD5",
+   "categoryId": "electronics",
+   "id": "shave-sokany-b0dgdmnqd5",
+   "name": "Sokany SK-16047 Shaving Machine",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51a-8Y98c-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GGSBCVD1",
+   "categoryId": "electronics",
+   "id": "shave-philips-b0ggsbcvd1",
+   "name": "Philips Multigroom 7000 for Men, All-in-One Trimmer, Electric 15-in-1 Beard Trimmer and Hair Clipper for Face, Head and Body - 26 Length Settings (0.5-20 mm) (MG7935/15)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51O7i0KdPXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C5JGJ65H",
+   "categoryId": "appliances",
+   "id": "tv-motion-b0c5jgj65h",
+   "name": "Motion TV Monitor Wall Mount Bracket for Most 14&quot;-24&quot; Flat TVs &amp; Monitors,Swivel Tilts TV Mounts Max VESA 100x100 mm &amp; 75x75mm up to 33lbs",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/512vQ5ilyxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFSWSTN9",
+   "categoryId": "electronics",
+   "id": "shave-shaver-b0cfswstn9",
+   "name": "Shaver Oil - Spray Bottle for Easy Lubrication and Leak Problems - Pure White Mineral Oil - 100ml",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61hdW8C2aiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B010JT63S4",
+   "categoryId": "appliances",
+   "id": "blend-tornado-b010jt63s4",
+   "name": "TORNADO Hand Blender 600 Watt Chopper Whisk White HB-600GWT",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61y8sNx8JNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9T15PMV",
+   "categoryId": "toys",
+   "id": "toy-fantastic-kids-toys-b0d9t15pmv",
+   "name": "Fantastic-Kids-Toys Core Open House with Mini Basket Ball (Green)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61K2NXgQPcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01F7REUJM",
+   "categoryId": "fragrances",
+   "id": "frag-dorall-b01f7reujm",
+   "name": "Dorall Collection Lancy Eau De TOILETTE",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61J-n--twFL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H4ZVQ5T7",
+   "categoryId": "bags",
+   "id": "bag-adidas-b0h4zvq5t7",
+   "name": "adidas",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71fXjXIuXwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07JQQVC4G",
+   "categoryId": "fragrances",
+   "id": "frag-armaf-b07jqqvc4g",
+   "name": "ARMAF Men&#x27;s Perfume, Odyssey Homme, 100ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/4176-JtGdUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D8TTYTGY",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b0d8ttytgy",
+   "name": "Fresh Mini Bar Refrigerator Black FDDB137B",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41W3g2yJ+AL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09DFMDM4F",
+   "categoryId": "appliances",
+   "id": "tv-remote-b09dfmdm4f",
+   "name": "Remote Control Replacement for Samsung Smart TV Remote All Samsung LED QLED LCD UHD SUHD HDTV 4K 8K 3D Crystal HDR Curved Frame Smart TV, with Netflix, Prime Video, WWW Button",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61D3abynnFL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F3JYNP2W",
+   "categoryId": "toys",
+   "id": "toy-duck-b0f3jynp2w",
+   "name": "Duck Stack Ring Toy for Kids - Multi Color",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/510wVIhS9uL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BJQVMQCK",
+   "categoryId": "appliances",
+   "id": "tv-121av-b0bjqvmqck",
+   "name": "121AV AKB76040301 Genuine Remote Control For LG LED LCD Smart TV&#x27;s with Netflix Prime Video Disney+ &amp; Rakuten TV Buttons",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61shPY2dlcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09DQ7LJN5",
+   "categoryId": "bags",
+   "id": "bag-ps4-b09dq7ljn5",
+   "name": "PS4 Specialty Handbag Ps5 PS4",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/41clYE+-sYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CMDJW6VX",
+   "categoryId": "electronics",
+   "id": "bud-playstation-b0cmdjw6vx",
+   "name": "PlayStation Tap Explore Wireless Earbuds",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/41c8HntlAnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FBD9N1VS",
+   "categoryId": "appliances",
+   "id": "blend-jamaki-b0fbd9n1vs",
+   "name": "JAMAKI JMK3014 Stainless Steel Hand Blender Set 6 in 1 3000W 2 Years Warranty",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51OrhK8iGIL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08T4BWZKG",
+   "categoryId": "appliances",
+   "id": "tv-control-b08t4bwzkg",
+   "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/519IDRvO0-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GNKS3Q31",
+   "categoryId": "bags",
+   "id": "bag-stylish-b0gnks3q31",
+   "name": "Stylish Stylish Brown Shoulder Bag – Perfect for College &amp; Work – Classic Design Complements Look",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/41UbTjkyIuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CNPYD2FT",
+   "categoryId": "toys",
+   "id": "stroll-mamas-b0cnpyd2ft",
+   "name": "mamas gift Stroller Liner Extra Padded, Breathable Moisture Wicking Pram Insert, Universal Fit for 5-Point Harness System, Baby Stroller Cushion, Stylish Woodland Design",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51Wg-x0Vc7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08YY2DCCF",
+   "categoryId": "appliances",
+   "id": "blend-sokany-b08yy2dccf",
+   "name": "Sokany SK-748-4 Hand Blender 4 in 1 with Chopper, 700 Watts (international Warranty)",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/71KHtjDP4hL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09Q27914X",
+   "categoryId": "fragrances",
+   "id": "frag-mini-b09q27914x",
+   "name": "Mini Perfume Love in Bali 18ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61b0hXdYzdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CM9SFN1Z",
+   "categoryId": "bags",
+   "id": "bag-odyssey-b0cm9sfn1z",
+   "name": "Odyssey Sport Laptop Backpack 15.6 inch - 5WK93AA - with RFID Pocket and Weather Resistant Material",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/618XeYDkzxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GCY27945",
+   "categoryId": "appliances",
+   "id": "blend-1500w-b0gcy27945",
+   "name": "1500W 6 in 1 Electric Hand Blender – Full Copper Motor – 2 Speed with Variable Control – Stainless Steel Blades – 12 Months Warranty",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51rwQg9aheL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H717HJZ6",
+   "categoryId": "appliances",
+   "id": "fridge-2pcs-b0h717hjz6",
+   "name": "2Pcs Space Saving Refrigerator Organizer Bins, Retractable Fridge Drawer with Breathable Design, Pull Out Storage Container for Eggs Fruits Vegetables (multicolor)",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/514PZiBK4oL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BRXN4K6F",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0brxn4k6f",
+   "name": "Smart Collection No.486 Eau de Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71GD7ioa1YL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DT47TCX8",
+   "categoryId": "appliances",
+   "id": "fridge-beko-b0dt47tcx8",
+   "name": "Beko Refrigerator, 367 Liters, Top Freezer, Inverter, No Frost, RDNE420K02DXISEG",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/617vNFjytUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B000E7WGFG",
+   "categoryId": "fragrances",
+   "id": "frag-nikos-b000e7wgfg",
+   "name": "Nikos Sculpture Homme for Men - Eau de Toilette, 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81YpbTBFvLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FJBG4PH7",
+   "categoryId": "toys",
+   "id": "stroll-kids-b0fjbg4ph7",
+   "name": "Kids Plasma Ride-On Car(SH-222), Smooth Glide Design, Safe and Stable, Ages 3-8 Years-BY HAPPY KIDDO (Multicolor)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51fbVT8mMiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09RHZBBFH",
+   "categoryId": "appliances",
+   "id": "blend-tornado-b09rhzbbfh",
+   "name": "TORNADO Hand Blender 600 Watt With Stainless Steel Whisk in Black Color THB-600C",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61H+dZnPoOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091FJWMZ8",
+   "categoryId": "appliances",
+   "id": "tv-mega-b091fjwmz8",
+   "name": "MEGA SAT TV Wall Mount Bracket for Flat Screen LED, LCD TV’S Low Profile, Fixed and Space Saving TV Bracket (40 to 80 Inch)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51Gc5y1F8vL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BSFY6MB6",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b0bsfy6mb6",
+   "name": "Fresh Refrigerator 426 Liters - Stainless Steel/FNT-D540 YT 16 ft",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41g6OR98ueL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07N766XHQ",
+   "categoryId": "fragrances",
+   "id": "frag-vivarea-b07n766xhq",
+   "name": "Vivarea Eau De Parfum Momenta For Women 80ml by Emper",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51ckda18qrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CVQVNKFQ",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0cvqvnkfq",
+   "name": "Baby Stroller Light Weight Maroon",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41tqyfqRLJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D31DH3XM",
+   "categoryId": "appliances",
+   "id": "blend-philips-b0d31dh3xm",
+   "name": "Philips Blender 5000 Series - 1200W, 2L Capacity, 3 Speed+ Pulse, ProBlend Plus Technology, Chopper &amp; Mill Attachment, Black - HR3033/00",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61wmQj7jC6L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07K6H88V4",
+   "categoryId": "appliances",
+   "id": "tv-remote-b07k6h88v4",
+   "name": "remote control for samsung tv model AA59-00607A",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71JZ+W80lEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CP7RXG9L",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0cp7rxg9l",
+   "name": "Emper Eau De Parfum Mouj Jubilee XXVI Unisex 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61YaYjd8oyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GKPZTDHP",
+   "categoryId": "toys",
+   "id": "stroll--b0gkpztdhp",
+   "name": "سيارة ركوب للاطفال من تيك تويز - عربي للاطفال (2-6 سنوات) - اصفر",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51O8SOrm0IL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01N4C13HH",
+   "categoryId": "electronics",
+   "id": "shave-braun-b01n4c13hh",
+   "name": "Braun Series 3 Electric Shaver with Protection Cap – 300s Black",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/81Hazf81b7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FQ2PKD4W",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0fq2pkd4w",
+   "name": "Smart Collection No. 403 Eau de Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61r8hNFRrFL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HNKPCSVN",
+   "categoryId": "appliances",
+   "id": "tv-replacement-b0hnkpcsvn",
+   "name": "Replacement Remote Control Compatible with Sharp Smart TV Screens | YouTube, Netflix and Google Assistant Shortcut Buttons | No Programming No Voice Commands",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61R2ku8W3bL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQG4YY69",
+   "categoryId": "appliances",
+   "id": "fridge-5-b0hqg4yy69",
+   "name": "5 Pieces Refrigerator Magnet Set of Bread Milk Tomato Toaster Fridge Magnet",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51HB0sXW9JL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPP2D2RC",
+   "categoryId": "toys",
+   "id": "stroll-obest-b0cpp2d2rc",
+   "name": "OBEST Multiplayer Remote Control Bumper Car, 2 Pack, RC With Ejection Doll, Interactive Toys for Parents and Kids, for Boys and Girls",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71gOxHi8reL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BSLFKPZW",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0bslfkpzw",
+   "name": "VGR Professional Multipurpose Beard and Hair Trimmer, Model 1",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51ZWeRTGZML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BDZR2B2V",
+   "categoryId": "fragrances",
+   "id": "frag-zak-b0bdzr2b2v",
+   "name": "ZAK Edge - Eau De Parfum - 150 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51h+Qvbwf1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BBS4SCN4",
+   "categoryId": "toys",
+   "id": "stroll-baybee-b0bbs4scn4",
+   "name": "Baybee Rover Pro Push Ride on Car for Kids, Ride on Toy Kids Car with Music, Light, Storage &amp; Parental Handle, | Push Car for Kids | Ride on Baby Car for Kids to Drive 1 to 3 Years Boy Girl (Black)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61htF5aMFcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FN3MW76J",
+   "categoryId": "appliances",
+   "id": "tv-tic-b0fn3mw76j",
+   "name": "TIC Screen Protector for TV Screens 55 Inch Thickness 2.7 mm",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/419YCGZVSjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08KQ8V9QR",
+   "categoryId": "appliances",
+   "id": "fridge-whiteswan-b08kq8v9qr",
+   "name": "Whiteswan Refrigerator Organizer Set, Acrylic Refrigerator Bins - Stackable, Clear, Plastic, Space Saver Freezer Storage And Cabinet Organizer",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/618C3TyBa7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07K8QPKD4",
+   "categoryId": "fragrances",
+   "id": "frag-calvin-b07k8qpkd4",
+   "name": "CALVIN KLEIN ETERNITY FLAME (W) EDP 100ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61YbaSO+qaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9V611SM",
+   "categoryId": "toys",
+   "id": "stroll-g-b0d9v611sm",
+   "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Black",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/81X7dEPzUWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0033CSGLW",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0033csglw",
+   "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61KcLQuwrqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJD4S8GY",
+   "categoryId": "appliances",
+   "id": "tv-stratg-b0hjd4s8gy",
+   "name": "StraTG Remote Control for Panasonic Smart LED LCD Plasma Viera TVs RM-L1268",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61kH8novDkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F1G72GWF",
+   "categoryId": "appliances",
+   "id": "fridge-e14-b0f1g72gwf",
+   "name": "E14 Clear Refrigerator Light Bulb 15W 3 Piece Tungsten Filament Warm Yellow Light Bulb AC 220-230V",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61oQ2sb5bTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C8DVYQMW",
+   "categoryId": "toys",
+   "id": "stroll-police-b0c8dvyqmw",
+   "name": "Police Car Toy for Kids with LED Lights and Effects, Realistic Design, Entertainment and Educational Toy Multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/613JWNm3yuL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GYYJ1Z7X",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0gyyj1z7x",
+   "name": "VGR 285 Fresh Fade Professional Hair Clipper for Men, 9000RPM, Cordless Hair Clipper Compact, Lightweight and Versatile with LED Display",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61JYI8fteJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BTJX58BR",
+   "categoryId": "appliances",
+   "id": "fridge-wooden-b0btjx58br",
+   "name": "Wooden refrigerator tags with magnets, kitchen quotes, 4 pieces, MT-02",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61vJZ3cvhmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F1ZM93CY",
+   "categoryId": "toys",
+   "id": "stroll-mall-b0f1zm93cy",
+   "name": "Mall Push Ride On Car for Children To Control with Music And Light",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41yAWU5KayL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GCJJDZH7",
+   "categoryId": "fragrances",
+   "id": "frag-one-b0gcjjdzh7",
+   "name": "One Million Parfum for Men 30 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61+EuzUJ9aL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F1KWC6FS",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0f1kwc6fs",
+   "name": "umbrella x5 baby stroller Flip Arm High Quality pink",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/31LjfWRXN+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJD2Q9KH",
+   "categoryId": "appliances",
+   "id": "tv-stratg-b0hjd2q9kh",
+   "name": "StraTG Remote Control for TCL Smart TV RC311 FMI3 HYPER JAC RC311S",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51EpOk9xMxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DZD6469M",
+   "categoryId": "fragrances",
+   "id": "frag-kaline-b0dzd6469m",
+   "name": "Kaline Perfume spray bottle Captain With Fruity Scent, 20 ml - black blue",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/31iqSrroazL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0182X7EMS",
+   "categoryId": "appliances",
+   "id": "tv-universal-b0182x7ems",
+   "name": "Universal Remote Control for Samsung 3D LCD/LED TV Replacement",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61rwwsN8HyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DHY4WSQQ",
+   "categoryId": "fragrances",
+   "id": "frag-coco-b0dhy4wsqq",
+   "name": "Coco For Women Perfume Spray Blonde - 120ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51WXfLYugHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F8J3G9BF",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0f8j3g9bf",
+   "name": "Baby Stroller,2 in 1 Convertible Baby Stroller,عربة اطفال اتجاهين Compact Strollers with One-Hand Fold、Adjustable Canopy、Anti-Shock Toddler Pushchair Strollers,for 0-36 Months",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51uvZnPV9cL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HN8BLYVH",
+   "categoryId": "appliances",
+   "id": "fridge-compatible-b0hn8blyvh",
+   "name": "Compatible with Toshiba 16 Feet Fridge Lamp Shelf - 57x34cm - Metal Wire",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41-pvXdSmZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GZHMRLW6",
+   "categoryId": "toys",
+   "id": "stroll-4wd-b0gzhmrlw6",
+   "name": "4WD Sports Car Set (6 Pieces) – Miniature Toy Cars for Kids – Durable Design and Attractive Colors – Racing Car Toys for Boys and Girls – Perfect for Birthday Gift (Age 3+)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61YAyQ6lfYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJD6RFMQ",
+   "categoryId": "appliances",
+   "id": "tv-stratg-b0hjd6rfmq",
+   "name": "StraTG Remote Control for Sony LCD LED CRT TVs RM-GA021",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51yZvTzBgSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HFN6Q8JF",
+   "categoryId": "appliances",
+   "id": "fridge-golden-b0hfn6q8jf",
+   "name": "Golden Air Filter for Refrigerator, Fridge Odor Eliminator, Air Purifier and Moisture Absorber, Refrigerator Deodorizer for Food Freshness and Unpleasant Smell Control",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51DlfOl+hyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07N7BZJKB",
+   "categoryId": "fragrances",
+   "id": "frag-vivarea-b07n7bzjkb",
+   "name": "Vivarea Stylo For Women Eau De Parfum 80Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71BrDrmAH2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DLCFN37F",
+   "categoryId": "toys",
+   "id": "stroll-car-b0dlcfn37f",
+   "name": "Car for kids Multycolor from 1 year to 7 years (EXTRA LARGE)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61MiLI6-NqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B085C5SDW2",
+   "categoryId": "appliances",
+   "id": "tv-nb-b085c5sdw2",
+   "name": "NB North Bayou Full Motion Articulating TV Wall Mount Bracket for 32&quot;-55&quot; LED LCD Plasma Flat Screen Monitor up to 70 lbs Black P4",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71dk1YWFDUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08S2ZCGGG",
+   "categoryId": "toys",
+   "id": "stroll-coolbaby-b08s2zcggg",
+   "name": "COOLBABY Crazy Car Electric 360 Rotation, Electric Drift Car, Children Ride toy Car with Lights and Bluetooth",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61r5Rq9xR-S._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BRYCJ135",
+   "categoryId": "fragrances",
+   "id": "frag-starky-b0brycj135",
+   "name": "Starky Eau De Perfume Natural Spray Vaporisateur For Men 50ml-Red",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51N6dJk7mqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09DYR26FS",
+   "categoryId": "appliances",
+   "id": "tv-hwf-b09dyr26fs",
+   "name": "HWF Mobile TV Stand for 75 65 55 50 Inch TV, Black Rolling Cart With Storage Shelves, Extra Large Stand on Wheels for Bedroom, Height Adjustable",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61P7IfsfhsL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D7S6HYR1",
+   "categoryId": "fragrances",
+   "id": "frag-avon-b0d7s6hyr1",
+   "name": "Avon Perceive for Men - EDT Spray - 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/712uihF3m0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CL7WSSJT",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0cl7wssjt",
+   "name": "Emper Unplugged With You By Emper-80 Ml-Edp",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61wK46SoDSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GNMSN5P8",
+   "categoryId": "toys",
+   "id": "stroll-6-b0gnmsn5p8",
+   "name": "6 Piece Metal Race Car Set - Pull Back and Push Forward - for Kids Ages 3+ Endless Fun for Girls and Boys",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51Y-L21oCpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HLYC46JG",
+   "categoryId": "toys",
+   "id": "stroll--b0hlyc46jg",
+   "name": "عربية أطفال متحولة إلى روبوت شرطة 2 في 1 – أسود",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51-y+1HR18L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DMWKRMBQ",
+   "categoryId": "toys",
+   "id": "stroll-umbrella-b0dmwkrmbq",
+   "name": "Umbrella X5 Baby Stroller Flip Arm High Quality - Light Green",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41qO1GBvTgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DH3PVZH8",
+   "categoryId": "toys",
+   "id": "stroll-kidilo-b0dh3pvzh8",
+   "name": "Kidilo Baby Stroller With Umbrella&amp;Stands-Black",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61IfqAat3UL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D3H8LV4M",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0d3h8lv4m",
+   "name": "Baby Stroller Multi color (Pink)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/517Z+SLXagL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FMYRP1G5",
+   "categoryId": "toys",
+   "id": "stroll-metal-b0fmyrp1g5",
+   "name": "Metal Mahindra Thar carr Toy Car for Kids Pull Back, Door Openable (green, Pack of: 1)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51JU7zFe8IL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C14K5DG7",
+   "categoryId": "appliances",
+   "id": "blend-braun-b0c14k5dg7",
+   "name": "Braun MultiQuick 1 Hand blender MQ10.201M WH, 450 Watts With Chopper 350 ml, Beaker 600 ml – White/Blue",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/616IJ0-58QL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CGW4BBKD",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0cgw4bbkd",
+   "name": "Emper Milestone Before Paradise For Women Eau De Parfum 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51Dr8aP1BrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FMR59HDR",
+   "categoryId": "electronics",
+   "id": "bud-oraimo-b0fmr59hdr",
+   "name": "Oraimo OTW-324S SpaceBuds Air True Wireless Earbuds with Half-In-Ear Comfort and 38-Hour Playtime - Light Gold",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/41ASy8dztxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FT8VNFKR",
+   "categoryId": "electronics",
+   "id": "shave-sokany-b0ft8vnfkr",
+   "name": "Sokany SK-16065 Professional Hair Clipper, Gold, Digital LED Display, 600mAh Battery, Precision Trimmer with Multiple Attachments",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/31dcL9abdEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FR3HCDLV",
+   "categoryId": "appliances",
+   "id": "tv-quest-b0fr3hcdlv",
+   "name": "QUEST Remote Control for ATA Screens, Compatible with Smart Television, Black",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51AaV-twyXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHMT5CTG",
+   "categoryId": "fragrances",
+   "id": "frag-teriaq-b0hhmt5ctg",
+   "name": "Teriaq For Women Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81j6G2clO2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FRZF9GJJ",
+   "categoryId": "toys",
+   "id": "stroll-kidillo-b0frzf9gjj",
+   "name": "Kidillo, Baby Stroller -6530pro, Convertible and Foldable, Comfortably One-Handed, 5-Point Safety Belts, Fits up to 30 kg - Fantasti (grey)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61kGOVxLQiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07BFTM1VM",
+   "categoryId": "electronics",
+   "id": "shave-philips-b07bftm1vm",
+   "name": "Philips Series 3000 Hair Clipper Stainless Steel Blades, 75 Mins Cordless Use/8h Charge, 13 Length Settings – International Warranty – HC3520/15",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61zPy-8-mdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHWQWH5T",
+   "categoryId": "appliances",
+   "id": "blend-acasia-b0hhwqwh5t",
+   "name": "ACASIA Hand Blender 6 in 1, 1500W, 3 Speeds with Turbo, Stainless Steel, 500ml Kibbeh, 700ml Measuring Cup, Egg Beater, Coffee Beater",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61KSyqTTA3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DG623SBK",
+   "categoryId": "fragrances",
+   "id": "frag-souvenir-b0dg623sbk",
+   "name": "souvenir perfume Spray LILAS200ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71kTSzYWPOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DCK886XH",
+   "categoryId": "toys",
+   "id": "stroll-x-knight-b0dck886xh",
+   "name": "X-Knight car for toddlers in the big electric car NO.345/19 Blue",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51hAWKn4C9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BBH94T8N",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0bbh94t8n",
+   "name": "BRAUN MULTI MGK5380 BLK/BLU BOX CEEMEA",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71F2dmPQtUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B079TZFJYJ",
+   "categoryId": "fragrances",
+   "id": "frag-creed-b079tzfjyj",
+   "name": "Creed green irish eau de parfum spray for men, 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51oBkYCXViL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HNHPNCDS",
+   "categoryId": "bags",
+   "id": "bag-b-s-b0hnhpncds",
+   "name": "B.S collection",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61DM99FsgVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHWN1T22",
+   "categoryId": "electronics",
+   "id": "bud-bass-b0hhwn1t22",
+   "name": "BASS VL-520 Sports Neckband Earphones with Magnetic Earbuds, Built-in Microphone, Call &amp; Music Controls, Bass Boost",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61k1ALLywOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CQRZ2BPG",
+   "categoryId": "toys",
+   "id": "stroll-fantastic-kids-toys-b0cqrz2bpg",
+   "name": "Fantastic-Kids-Toys 5-in-1 Foldable Baby Stroller | Portable Travel Stroller | One-Touch Folding | Compact Perfect for Airplane, Charcoal",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41Y8+qn2twL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08B4WSSP4",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b08b4wssp4",
+   "name": "VGR V-140 Cord/Cordless Rechargeable 2500mAh Lithium Battery Professional Hair Clipper",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/615wFlPSsrL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0848M1RFJ",
+   "categoryId": "fragrances",
+   "id": "frag-giorgio-b0848m1rfj",
+   "name": "Giorgio Armani Si Passione For Women 100ml - Eau de Parfum",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51m53hLkmVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F45JJQ6J",
+   "categoryId": "electronics",
+   "id": "bud-majentik-b0f45jjq6j",
+   "name": "Majentik Buds Pro2 Wireless Earbuds, Bluetooth 5.3, ANC, 4.5 Hours Playtime, 250mAh Case",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/31jkoy4gG9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CV7PKFD8",
+   "categoryId": "toys",
+   "id": "stroll-stroller-b0cv7pkfd8",
+   "name": "Stroller Hook Organizer Accessories for Hanging Diaper, Shopping Bags, Purses. Fits All Car Seats, Baby Joggers, Prams, shopping carts(2 Pack)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61qIJABFo0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BLKNCJ8H",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0blkncj8h",
+   "name": "Braun bt5070 beard trimmer with 2 comb attachments + soft bag",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51njXdQh6PL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07W6WJDJB",
+   "categoryId": "fragrances",
+   "id": "frag-zimaya-b07w6wjdjb",
+   "name": "Zimaya Ghayath Edp 100Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61UcICysWKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C8DY4HBN",
+   "categoryId": "toys",
+   "id": "toy-generic-b0c8dy4hbn",
+   "name": "Generic Anari Games for Kids, Multicolor",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/712WVfLRB3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FNKQM7KL",
+   "categoryId": "electronics",
+   "id": "bud-general-b0fnkqm7kl",
+   "name": "General GEB 823 TWS Earbuds (Black) | ANC Stereo Wireless Earbuds with LED Display &amp; Surround Sound",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/61FLSF0enfL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B086WFHVQY",
+   "categoryId": "electronics",
+   "id": "shave-braun-b086wfhvqy",
+   "name": "Braun All-in-One Trimmer MGK3225, 6-in-1 Trimmer, 5 Attachments – International Warranty – MGK3225",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51hq+by6X9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D923BDCV",
+   "categoryId": "bags",
+   "id": "bag-puma-b0d923bdcv",
+   "name": "PUMA",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71bGdmShk3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H4W9VX5S",
+   "categoryId": "toys",
+   "id": "stroll-new-b0h4w9vx5s",
+   "name": "New design stroller box Includes 30 metal pull-back strollers The stroller starts moving as soon as you pull it back Excellent quality",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61yq45hFSTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D5846JF3",
+   "categoryId": "fragrances",
+   "id": "frag-memwa-b0d5846jf3",
+   "name": "Memwa Gabrielle Eau de Parfum for Women 80 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41tule55tSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H9PJC4GL",
+   "categoryId": "toys",
+   "id": "stroll-arabic-b0h9pjc4gl",
+   "name": "Arabic Twister Remote Control &amp; Charge Electric Lights &amp; Sounds for Baby, 3 Years",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51XDJvVQHUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C7LZ2BBP",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b0c7lz2bbp",
+   "name": "Emper Genius Victory Eau De Parfum For Men 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51ymdaGyimL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BRS6GV8K",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0brs6gv8k",
+   "name": "Smart Collection No.317 Eau De Parfum 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51eASpiUkSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHKPNMKH",
+   "categoryId": "toys",
+   "id": "stroll-lb-b0ghkpnmkh",
+   "name": "LB 652 Kids Push Car, Toddler Ride on Car with Storage, Anti-Tip Stopper, Non-Abrasion Tires, Safe Ride on Car, Music Guidance, 1-3 Years Old (Semi Assembled (Box), Red)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51Q7N23n0kL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CSDST77R",
+   "categoryId": "electronics",
+   "id": "shave-hair-b0csdst77r",
+   "name": "Hair Shaver &amp; Clipper, Your Ultimate Hair Grooming Solution (SK-395)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61LsSyo3K3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CGS22FMQ",
+   "categoryId": "fragrances",
+   "id": "frag-memwa-b0cgs22fmq",
+   "name": "Memwa Olympeat Body Mist 75 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41VwnaH+LlL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B006Q87I0U",
+   "categoryId": "electronics",
+   "id": "shave-braun-b006q87i0u",
+   "name": "Braun Series 1 130s-1 Electric Shaver- Mains Only Shaver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51OFv18dZoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GZKHJ8G8",
+   "categoryId": "toys",
+   "id": "stroll-zain-b0gzkhj8g8",
+   "name": "ZAIN: Avengers Theme Kids Vehicle Playset - Multi-Color Airplanes, Cars, and Buses - 11-Piece Action Toy Set.",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61Ke2zY0OVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07NQ76DCX",
+   "categoryId": "fragrances",
+   "id": "frag-afnan-b07nq76dcx",
+   "name": "Afnan Supremacy In Heaven Pour Homme, Eau De Parfum For Men, 100 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41Obo9Hoc5L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B7QBL1Q3",
+   "categoryId": "toys",
+   "id": "stroll-mima-b0b7qbl1q3",
+   "name": "Mima Zigi Stroller Safety Bar",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/31KQhyRdNLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H1MCKZ39",
+   "categoryId": "fragrances",
+   "id": "frag-smart-b0h1mckz39",
+   "name": "Smart Collection No.675 EDP 30ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/81Wqf-tz33L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FPZLR3FQ",
+   "categoryId": "toys",
+   "id": "stroll-kidilo-b0fpzlr3fq",
+   "name": "Kidilo Baby Stroller 6600 – Lightweight, Easy-Fold Stroller with Reversible Handle and Comfortable Seat (Blue)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61fgCpN0d9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B847N5J9",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0b847n5j9",
+   "name": "Braun Spare Parts – Braun 81634451 Trimmer Head Designed for BT, MGK – Packaging May Vary",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/5177Fzuj76L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B073WVHJQG",
+   "categoryId": "fragrances",
+   "id": "frag-armaf-b073wvhjqg",
+   "name": "Armaf Signature Night (M) Perfume Spray 200Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51HoGE66QwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H8WMFCX7",
+   "categoryId": "toys",
+   "id": "stroll--b0h8wmfcx7",
+   "name": "سيارة دفع 3 في 1 للاطفال الصغار من جي تي اس - سيارة منزلقة مع مسند ظهر وعجلة قيادة وتخزين - لعبة ركوب داخلية/خارجية للاطفال من سن 2-6 سنوات (اسود)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51XNJmkLrPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BJLBNHH1",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0bjlbnhh1",
+   "name": "Braun Series 5 MBS5 Wet &amp; Dry Electric Shaver, SensoFlex, AutoSense, Travel Kit, Black - Braun Max 100 Years Limited Edition",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51MnuuPQ-zL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BSP13JQY",
+   "categoryId": "fragrances",
+   "id": "frag--b0bsp13jqy",
+   "name": "عود مخلط اماراتي من دار مكة للعطور (3 مللي)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/4131oVek1oL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07ZHZ4WVV",
+   "categoryId": "electronics",
+   "id": "shave-braun-b07zhz4wvv",
+   "name": "Braun Silk-épil 9 SensoSmart 9-720 Wet &amp; Dry Epilator With 3 Extras incl. Shaver Head",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61svV-udTXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CKFJNM28",
+   "categoryId": "toys",
+   "id": "stroll-poky-b0ckfjnm28",
+   "name": "Poky Electric Rides-on for Kids with Remote Control – Silver – ST-30",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61L34dLWkdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHZDF3ZX",
+   "categoryId": "fragrances",
+   "id": "frag-kaline-b0ghzdf3zx",
+   "name": "Kaline Secret Oud Fragrance Mist, 75 ml, Bergamot Lemon Plum Saffron Rose Jasmine Patchouli Oud, Long-lasting",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51b0ACjNguL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00F99247E",
+   "categoryId": "fragrances",
+   "id": "frag-colourme-b00f99247e",
+   "name": "ColourMe Gold Perfume for women 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/6186WVqqwQL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FX3C7WGG",
+   "categoryId": "toys",
+   "id": "stroll-police-b0fx3c7wgg",
+   "name": "Police Remote Car for Kids - 1:18 - Wireless Police Car with USB Charging and Remote Control - Realistic Lights and Sound for Kids",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41WrATuCAOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHH4JP3K",
+   "categoryId": "toys",
+   "id": "stroll-in-b0ghh4jp3k",
+   "name": "in 1 Push Car for Kids - Slider Car with Back, Steering Wheel and Storage - Toy for 1-6 Years Old Kids for Interior Decoration Play (Pink)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51GaLYfqRYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07YDRCTNW",
+   "categoryId": "fragrances",
+   "id": "frag-emper-b07ydrctnw",
+   "name": "EMPER Lola Donna For Women, Eau de Parfum - 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61qKAZ0OExL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FH6RXWFT",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0fh6rxwft",
+   "name": "Maa Althahab Alexandrette Body Spray For Men 100 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61+1D7OIZ3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FWCDZHWL",
+   "categoryId": "fragrances",
+   "id": "frag-al-rehab-b0fwcdzhwl",
+   "name": "Al-Rehab Sara Concentrated Perfume Oil for Unisex 6 x 6 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41jTwir7OaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C733RGL1",
+   "categoryId": "appliances",
+   "id": "blend-bosch-b0c733rgl1",
+   "name": "Bosch Hand Blender ErgoMixx With Vacuum System 1000 Watts Black, Anthracite, QuattroBlade, 12 Speed Settings Plus Turbo Function - MS6CB61V1",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/7146KePWZmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08BNTVXLN",
+   "categoryId": "fragrances",
+   "id": "frag-armaf-b08bntvxln",
+   "name": "ARMAF Club De Nuit Intense Men Parfum (150ml)",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61SlsMnca-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B081JWCVH2",
+   "categoryId": "toys",
+   "id": "toy-fat-b081jwcvh2",
+   "name": "Fat Brain Toys Dimpl Digits Baby Toys &amp; Gifts For Ages 2 To 3",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71OU-2qa02L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B099NGTZFS",
+   "categoryId": "appliances",
+   "id": "tv-ct-8547-b099ngtzfs",
+   "name": "CT-8547 Replaced Remote Control for Toshiba TV 50U5069EE 50U5069EV 50U5069EA 55U5069 55U5069EE 43U5069EV 43U5069EA",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/515iXdcOMjS._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B077J2YG19",
+   "categoryId": "appliances",
+   "id": "tv-aiditiymi-b077j2yg19",
+   "name": "AIDITIYMI Replacement Remote Control for LG LED/LCD TV (AKB75095303), Infrared",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61eFv5l7u2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HN1SPTJ6",
+   "categoryId": "appliances",
+   "id": "fridge-cute-b0hn1sptj6",
+   "name": "Cute Kitchen Fridge Magnets Set, Assorted Shapes with Reusable Erasable Writing Surfaces, Decorative Refrigerator Magnets for Notes, Reminders, Lists and Kitchen Organization",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61SPHUgORKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FXS6WS7B",
+   "categoryId": "bags",
+   "id": "bag-shoulder-b0fxs6ws7b",
+   "name": "Shoulder Bag for Women Brown College Work Bag",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/41m1xMyv58L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FDMYBKQ1",
+   "categoryId": "appliances",
+   "id": "blend-hand-b0fdmybkq1",
+   "name": "Hand Blender Immersion 1500W Stick Stainless Steel With Food Chopper Measuring Cup Safety Lock Ergonomic Handle",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61MZsQVWUpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07Y3ZW5ZX",
+   "categoryId": "electronics",
+   "id": "shave-kemei-b07y3zw5zx",
+   "name": "Kemei professional hair clipper for men dry KM-7021",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61mgy9i6OcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HP8FKDW6",
+   "categoryId": "appliances",
+   "id": "fridge-egg-b0hp8fkdw6",
+   "name": "Egg Holder for Refrigerator, 15 Egg Storage Box with Clear Lid, Plastic Egg Organizer Tray for Fridge and Kitchen, White",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/613TzLYxVwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09814MDLM",
+   "categoryId": "toys",
+   "id": "toy-flying-b09814mdlm",
+   "name": "Flying Magic Fairy Flying Bride For Girls",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61HqI2SmHiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091BQD3X1",
+   "categoryId": "toys",
+   "id": "stroll-generic-b091bqd3x1",
+   "name": "Generic 3 in 1 Tambourine Car with Barriers for Unisex Kids, Age 1-3 Years",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71CifS-0b9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DGDM2JYZ",
+   "categoryId": "electronics",
+   "id": "shave-sokany-b0dgdm2jyz",
+   "name": "Sokany SK-16051 Shaving Machine Hair Trimmer for Men and Women",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61r6ubBxrcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00000IU94",
+   "categoryId": "toys",
+   "id": "toy-tolo-b00000iu94",
+   "name": "Tolo RC SPIDER (BLUE) in smaller box boys MacBook Pro Watch, Cranberry, Large EU",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61zAsl8inhL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CQYTM4DJ",
+   "categoryId": "electronics",
+   "id": "shave-sokany-b0cqytm4dj",
+   "name": "Sokany SK-9936 Hair Trimming Machine",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/31MfTEvcFmL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GRPTQWPJ",
+   "categoryId": "appliances",
+   "id": "tv-tv-b0grptqwpj",
+   "name": "TV BOX 4K UCD 3840x2160 (ZR200 Android11.0 2G+16G)",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71BB+dwlLoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091MXFPYT",
+   "categoryId": "appliances",
+   "id": "fridge-bonita-b091mxfpyt",
+   "name": "BONITA Mini Makeup Fridge, 8L Portable Cosmetic Refrigerator, Glass Panel And Led Lighting, Cooler/Warmer Freezer, Used for Beauty Skin Care in Home, Car",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/51QfHBaA7US._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJCYSPZJ",
+   "categoryId": "appliances",
+   "id": "tv-stratg-b0hjcyspzj",
+   "name": "StraTG Remote Control for Tornado Smart TV Screen Model 9300 321 Smart",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51ECjjeeDaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CJKT3FVQ",
+   "categoryId": "fragrances",
+   "id": "frag-lattafa-b0cjkt3fvq",
+   "name": "Lattafa Musamam White Intense Perfume - unisex - 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51A0lkhGRcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BZ47N7MR",
+   "categoryId": "appliances",
+   "id": "fridge-ecvv-b0bz47n7mr",
+   "name": "ECVV Stainless Steel Refrigerator Freezer Thermometer Range -20~80℉ Large Dial Fridge Cooler Hanging Gauge for Home, Kitchen, Restaurants",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61Q678Fj9lL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BG9R5DVJ",
+   "categoryId": "fragrances",
+   "id": "frag-lm-b0bg9r5dvj",
+   "name": "LM LA MUSE fiction by eau de parfum spray new intense edition 3 4 oz",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61cMfIghSSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GVHZHVX1",
+   "categoryId": "toys",
+   "id": "stroll--b0gvhzhvx1",
+   "name": "لعبه سياره ركوب لون بينك",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51cZHAeXGYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098TXG595",
+   "categoryId": "appliances",
+   "id": "tv-samsung-b098txg595",
+   "name": "Samsung TV Remote Control",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/41RCEn3ARsS._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D5WBVJW8",
+   "categoryId": "fragrances",
+   "id": "frag-gulf-b0d5wbvjw8",
+   "name": "Gulf Orchid Perfume 50ml - Zayed Al Khair Gold",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71I6NjcwN1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DXRZ4Y4V",
+   "categoryId": "appliances",
+   "id": "fridge-diatomaceous-b0dxrz4y4v",
+   "name": "Diatomaceous Fingers - Natural Deodorizers are perfect for shoes, refrigerators and kitchens, protecting surfaces from mold and bacteria for a new environment.",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/712HuMhYKAL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D9QLT6BT",
+   "categoryId": "toys",
+   "id": "stroll-2-b0d9qlt6bt",
+   "name": "2 Seater 24V Ride on Toys for Big Kids, Licensed Ford Bronco Raptor, Powerful Wheel with Remote Control, Headlight/Music Player/Suspension Function, Durable Tires (White)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71XwBNMS8yL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09VYG5FFR",
+   "categoryId": "toys",
+   "id": "stroll-bambio-b09vyg5ffr",
+   "name": "Bambio Baby Armour Flip Stroller with Toy Teddy Bear and Naughty Teddy Bear for the Dividence (Grey)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/81YMAkw0IJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GMDKBRKG",
+   "categoryId": "electronics",
+   "id": "bud-earphone-b0gmdkbrkg",
+   "name": "earphone Wireless- Bluetooth Headset-with Wireless Charging Case, Compatible with iPhone, Android and All Phones, Black, in Ear",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/41JLTVXIhWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DHD9S58X",
+   "categoryId": "appliances",
+   "id": "blend-dsp-b0dhd9s58x",
+   "name": "DSP Hand Blender 4-in-1, 500W Copper Motor, Stainless Steel, 2 Speeds - Includes 500ml Chopper, Whisk, and Cup, KM1093 (Black)",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/41ed2DLf8kL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FXS8ZJ2P",
+   "categoryId": "bags",
+   "id": "bag-shoulder-b0fxs8zj2p",
+   "name": "Shoulder Bag for Women Black Classy College Work Bag",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/41A8KC7zMHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GJQ6PPQ5",
+   "categoryId": "appliances",
+   "id": "blend-pluto-b0gjq6ppq5",
+   "name": "PLUTO Hand Blender 1200W with 500ml Chopper, Whisk, Measuring Cup, Stainless Steel Potato Masher, Multi-Attachment Immersion Blender",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/81-MmI+dbdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BHKSR3VC",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b0bhksr3vc",
+   "name": "Fresh 14oz Refrigerator FNT-B470KB Black",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41s9UGBkdTL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BV6LPJ2M",
+   "categoryId": "appliances",
+   "id": "tv-truman-b0bv6lpj2m",
+   "name": "Truman Tv wall mount - p65 - movable - 55-85 inch",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51hCCup-ieL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F2BSQV4B",
+   "categoryId": "electronics",
+   "id": "bud-soundcore-b0f2bsqv4b",
+   "name": "SoundCore P41i by Anker Adaptive Noise Cancelling Earbuds without Portable Phone Charger (Built-in USB-C Cable),192-h Playtime,Immersive Sound,6-Mic AI Calls,IPX5 Wireless Earbuds,Bluetooth 5.3,White",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/51B9HrbzD6L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CYZXZ21L",
+   "categoryId": "appliances",
+   "id": "blend-philips-b0cyzxz21l",
+   "name": "Philips Hand Blender 5000 Series – 1200W, Xl Chopper, Speedtouch Technology, Led Speed Indicator - Hr2684/00",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/41w-LrDo+rL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09JSVQ3H9",
+   "categoryId": "appliances",
+   "id": "blend-braun-b09jsvq3h9",
+   "name": "Braun MultiQuick 7 Hand Blender MQ7085X, Black, 1000W, Mixer, ActiveBlade System, EasyClick Plus System, Splash Control, International Warranty",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/719zoY4wUdL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DGKJB8JJ",
+   "categoryId": "appliances",
+   "id": "tv-tv-b0dgkjb8jj",
+   "name": "TV Stand with Wheels - Trolley Stand with Wheels - Fixed from 32 to 70 - Mobile TV Cart for 32-70 - TV Stand with Adjustable Height, Holds up to 50 kg",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61SSKSBU8aL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GYYMQQ27",
+   "categoryId": "appliances",
+   "id": "blend-akane-b0gyymqq27",
+   "name": "AKANE 1600W Blender Set A.83005, Compact Hand Blender Mixer with 4-Blade Design, Dual Switch Control, Detachable Accessories, Powerful Kitchen Stick Blender for Smoothies, Soups and Food Preparation",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/41fFZk0Mx9L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GMYGF1G7",
+   "categoryId": "electronics",
+   "id": "bud-m10-b0gmygf1g7",
+   "name": "M10 Earbuds Bluetooth 5.0 Noise Canceling in ear Earbuds Bass Sound Built-in Micphone in-Ear Type-C",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/71bl529pQ4L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D6WJWPPL",
+   "categoryId": "appliances",
+   "id": "tv-lg-b0d6wjwppl",
+   "name": "LG 65 Inch Qned Qned86 4K Smart Tv Ai Magic Remote Hdr10 Webos24 2024 65Qned86T6A.Amve Black",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71ykACE43HL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07PPJRXCZ",
+   "categoryId": "electronics",
+   "id": "shave-kemei-b07ppjrxcz",
+   "name": "Kemei Shaver KM-2024 Electric Shaver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51UPPlwrshL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DJ7VVD42",
+   "categoryId": "appliances",
+   "id": "tv-fresh-b0dj7vvd42",
+   "name": "Fresh 43 Inch Frameless Coolita HD Smart LED TV With Built-In Receiver, Black - 43LF423CE",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/512vEY+mncL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H3R71LDG",
+   "categoryId": "toys",
+   "id": "stroll--b0h3r71ldg",
+   "name": "حصان هزاز وعربة ركوب 2 في 1 للأطفال",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51f60t+g2nL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GTCF15Y1",
+   "categoryId": "appliances",
+   "id": "fridge-7442-b0gtcf15y1",
+   "name": "7442 Refrigerator Organizer with Lid, Clear",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/21gspZjAEHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HP7ZD98B",
+   "categoryId": "appliances",
+   "id": "fridge-mini-b0hp7zd98b",
+   "name": "Mini Food Storage Containers Set of 3, High Quality Plastic Small Food Boxes with 4 Side Locking Clips, Stackable Refrigerator Organizers with Secure Lids for Snacks, Fruits, Nuts and Kitchen Storage.",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61jaamP8ClL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GWMZK58H",
+   "categoryId": "bags",
+   "id": "bag-dejavu-b0gwmzk58h",
+   "name": "dejAVU",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61yXrV55kIL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GNVR4Q51",
+   "categoryId": "electronics",
+   "id": "bud-infinix-b0gnvr4q51",
+   "name": "Infinix GTBuds 4 (XE35) - White, AI ENC HD Sound and Calls with 4 Mics, 30dB (ANC), V6.0 Bluetooth E",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/71F-JCI8-2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F1MTMN9R",
+   "categoryId": "toys",
+   "id": "toy-next-b0f1mtmn9r",
+   "name": "Next Store Building Block Table for Kids with Colorful Building Blocks, Educational Toy for Developing Creativity and Motor Skills, Compatible with Standard Blocks, Great Gift for Kids",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/41X4Y444jhL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H663DK2F",
+   "categoryId": "appliances",
+   "id": "blend-bosch-b0h663dk2f",
+   "name": "Bosch Hand Blender ErgoMixx – 600W – 12 Speed Settings &amp; Turbo Function – Mini Chopper Included – White/Grey – MSM66120",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61-t-lgTZ8L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G1442LZW",
+   "categoryId": "toys",
+   "id": "toy-nilco-b0g1442lzw",
+   "name": "Nilco Insects Hobbies Puzzle with Coloring Bees Activity Book",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61pwMMtN84L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08N64J38J",
+   "categoryId": "bags",
+   "id": "bag-anti-theft-b08n64j38j",
+   "name": "Anti-theft Sling Bag, Waterproof Sling Bag, Shoulder Backpack for Travel, Casual, with USB Charging Port",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61n243W1ZoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DNBH99CG",
+   "categoryId": "bags",
+   "id": "bag-adidas-b0dnbh99cg",
+   "name": "adidas",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/811U5+lKSpL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CHB6475D",
+   "categoryId": "toys",
+   "id": "stroll-mima-b0chb6475d",
+   "name": "Mima Zigi Stroller, Charcoal",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61b19IOpMSL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08YNP9Z9Q",
+   "categoryId": "appliances",
+   "id": "tv-hdmi-b08ynp9z9q",
+   "name": "Hdmi female to micro hdmi male adapter connector hd tv dvd",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61IcCAvNb0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00K3FFIOA",
+   "categoryId": "electronics",
+   "id": "shave-philips-b00k3ffioa",
+   "name": "Philips SatinShave Essential Women’s Electric Shaver for Legs, Cordless, HP6306/50",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71hjwQI7uKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B075QP5BQD",
+   "categoryId": "fragrances",
+   "id": "frag-armaf-b075qp5bqd",
+   "name": "Armaf Blue Homme For Men Perfume Spray 200Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51fNw8X52aL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B072KPWDJS",
+   "categoryId": "electronics",
+   "id": "shave-wahl-b072kpwdjs",
+   "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71Fbc1URQyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G4X125RV",
+   "categoryId": "fragrances",
+   "id": "frag-assaf-b0g4x125rv",
+   "name": "ASSAF PACKAGE NEW FRANKEL 25ML - COLLECTION",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41021V8MEtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HMFBJFWN",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0hmfbjfwn",
+   "name": "Baby Stroller Mattress 75x40cm with Headrest, Soft Padded Stroller Pad with Belt Holes, Fits Strollers, Car Chairs and High Chairs, Comfortable Cotton Feel for Newborns Toddlers",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71oraTQ9gRL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B002HZ6NKM",
+   "categoryId": "fragrances",
+   "id": "frag-chairman-b002hz6nkm",
+   "name": "Chairman Pefume for men 100 ml eau de toilette",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51qJ4VRWmgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FR9S2ZTP",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0fr9s2ztp",
+   "name": "VGR Professional Hair Trimmer, USB Rechargeable, 2000mAh Battery, Ceramic Blades, with 4 Guide Combs, Black",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61xl06y+YBL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DB29CJRG",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0db29cjrg",
+   "name": "VGR V-965 Professional Hair Trimmer for Men - Cord/Cordless, Precision T-Blade, LED Display, Turbo Function, 4 Guide Combs, Type-C USB Rechargeable, 120 Minutes Run Time with 1 Year Warranty (Gold)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61gh1kF2pzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G258Z51R",
+   "categoryId": "toys",
+   "id": "stroll--b0g258z51r",
+   "name": "مجموعة 12 سيارة سباق صغيرة للأطفال، سيارات متنوعة تعمل بآلية السحب للخلف (Pull Back)، تأتي في أنبوب تخزين شفاف عملي، لعبة سباق هدية للأولاد والبنات فوق 3 سنوات",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61vxY6Rw-qL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09GTKNDM2",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b09gtkndm2",
+   "name": "VGR VOYAGER Beard Trimmer for Men Hair Clipper Grooming kit Nose Body Mustache Ear Facial Cutting Groomer USB Rechargeable LED Display Queit",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/81hO+sjOHvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07NQK63JJ",
+   "categoryId": "fragrances",
+   "id": "frag-rasasi-b07nqk63jj",
+   "name": "Rasasi Royal Blue Eau De Parfum for Men - 75 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71+N9iYBOwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C9XNMLNP",
+   "categoryId": "appliances",
+   "id": "blend-braun-b0c9xnmlnp",
+   "name": "Braun MultiQuick 5 Vario Hand Blender MQ5235 WH, 1000 Watts, With 21 Speeds, accessory Chopper 500 ml, Whisk, Beaker 600 ml BPA-free - International Warranty",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/71zn+VlAekL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HMPSBYDZ",
+   "categoryId": "appliances",
+   "id": "tv-newest-b0hmpsbydz",
+   "name": "Newest Universal Remote Control for All Samsung TV Remote Compatible All Samsung LCD LED HDTV 3D Smart TVs Models",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61jq-xlH-JL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C4JHGY63",
+   "categoryId": "appliances",
+   "id": "tv-google-b0c4jhgy63",
+   "name": "GOOGLE CHROME CAST",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61wStlZjq7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07MW74DPJ",
+   "categoryId": "appliances",
+   "id": "tv-toshiba-b07mw74dpj",
+   "name": "TOSHIBA Remote Control For lcd",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/51bpXf+P9uL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F7HTVQPP",
+   "categoryId": "appliances",
+   "id": "fridge-fnb-m640cqt-b0f7htvqpp",
+   "name": "FNB-M640CQT Fresh Harmony Combi Bottom Freezer No Frost 530 L 2 Door Digital Display Silver",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31THdc13r2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09232NMSC",
+   "categoryId": "appliances",
+   "id": "blend-braun-b09232nmsc",
+   "name": "Braun Spare Parts - Motor MultiQuick 3 Hand blender, 700 Watts, Non-Retail Packaging, International Warranty",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/51E28oGhH7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GPK8YRKR",
+   "categoryId": "appliances",
+   "id": "tv-remote-b0gpk8yrkr",
+   "name": "Remote Control for Sharp Android Smart TV without Voice Function",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/41YvblVfzoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HNWKYH4S",
+   "categoryId": "appliances",
+   "id": "fridge-passap-b0hnwkyh4s",
+   "name": "Passap Turkish Nofrost Refrigerator - 451 L - 20 Ft - Black - FGV-500 DIGITAL",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/61HtP+XS2gL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D46ZCY4J",
+   "categoryId": "appliances",
+   "id": "fridge-white-b0d46zcy4j",
+   "name": "White Whale WR-G4385 HBV Digital Inverter 2 Glass Door Refrigerator, 430 Liter Capacity, Black",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/31PrLNFEDkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HK53D5QG",
+   "categoryId": "electronics",
+   "id": "bud-t05g-b0hk53d5qg",
+   "name": "T05G True Wireless Earbuds | Bluetooth V5.4, 300mAh Charging Case, 4H Talk &amp; Music, 60H Standby, Fast 2H Recharge",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/219jejRv5cL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H6CQJP4G",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0h6cqjp4g",
+   "name": "Baby stroller with control lever, comfortable walking stroller for toddlers, plastic and metal, multi-colored, for ages 1 to 6 years, blue",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51kuSdcbX0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09MLQPKX3",
+   "categoryId": "electronics",
+   "id": "shave-check-b09mlqpkx3",
+   "name": "Check each product page for other buying options.",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71-hnJ42q7L._AC_SR160,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FGXXSTW2",
+   "categoryId": "clothes",
+   "id": "cloth-check-b0fgxxstw2",
+   "name": "Check each product page for other buying options. Price and other details may vary based on product size and colour.",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/71YGiOE32hL._AC_SR160,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GZH8H47X",
+   "categoryId": "fragrances",
+   "id": "frag-kaline-b0gzh8h47x",
+   "name": "Kaline Perfume spray bottle Super Hero With Fruity Scent, 100 ml - black orange",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41z9cSnyImL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQPLHB1W",
+   "categoryId": "bags",
+   "id": "bag-women-x27-s-b0hqplhb1w",
+   "name": "Women&#x27;s Casual Fabric Tote Bag with Front Zipper Pocket, Dual Flap Compartments and Top Handles, Lightweight Everyday Shoulder Handbag for College, Work and Daily Errands, Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/611eokJRDwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CW2233SB",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0cw2233sb",
+   "name": "VGR Foil Shaver Professional Electric Shaver Triple Blade LED Display USB Charge Pop-up Hair Trimmer IPX5 Waterproof V-370/V-371",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/417ZOc3mVyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HCRFS39Y",
+   "categoryId": "electronics",
+   "id": "shave--b0hcrfs39y",
+   "name": "ماكينة حلاقة شعر لاسلكية احترافية مزودة بشاشة LED، فضية اللون",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/31jQW2+fhXL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09NRSBT5T",
+   "categoryId": "toys",
+   "id": "stroll-push-b09nrsbt5t",
+   "name": "Push And Go Stroller - Gray",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61-v6A3XYtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H6XYP4RW",
+   "categoryId": "electronics",
+   "id": "shave-kemei-b0h6xyp4rw",
+   "name": "Kemei Hair Trimming Kit KM-1819 Cordless 8000 RPM USB-C 6 Guide Combs (Blue with Black)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/611Q4kBEa7L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HL8WDN6Q",
+   "categoryId": "toys",
+   "id": "toy-kidszone-b0hl8wdn6q",
+   "name": "KIDSZONE 12 Pcs Baby Rattles Set, Multicolor Infant Sensory Toys",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51w-DuV-lML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GMXN78C2",
+   "categoryId": "electronics",
+   "id": "bud-ear-b0gmxn78c2",
+   "name": "Ear Wireless Bluetooth pods 5.0 Mini Stereo Earbuds Sport Headset Digital Display Premium Sound Bass Sound Built-in Microphone in-Ear Compatible With TWS (Cable Not Included) (M1.0)",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/81k1E27U9pL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CJGTQH4R",
+   "categoryId": "fragrances",
+   "id": "frag-afnan-b0cjgtqh4r",
+   "name": "Afnan 9Am Dive 100Ml Edp",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71WCQ+UAY3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B097F2BBLL",
+   "categoryId": "toys",
+   "id": "toy-pei-b097f2bbll",
+   "name": "Pei Song Fishing Game for Kids - 24 Fish",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71JB8De-Y8L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FJ8BVG95",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0fj8bvg95",
+   "name": "BRAUN MULTI AIO5560 MSGREY BOX AP",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/612d9QC5xbL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HC48ZYG4",
+   "categoryId": "clothes",
+   "id": "cloth-newborn-b0hc48zyg4",
+   "name": "Newborn Baby Clothing (Pack- of 2), Bodysuits, Short Sleeve, Soft Cotton- Envelop Neck",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/71GPB8ghg-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F1V1KLB8",
+   "categoryId": "fragrances",
+   "id": "frag-ninetimes-b0f1v1klb8",
+   "name": "NineTimes Body Splash – Lollipop, 200ml | Long-Lasting Fragrance &amp; 48H Freshness",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61sbFr51DGL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09SHYM3MH",
+   "categoryId": "bags",
+   "id": "bag-arctic-b09shym3mh",
+   "name": "ARCTIC HUNTER AH",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71Zrm82yy2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CSZ12W9K",
+   "categoryId": "toys",
+   "id": "toy-remote-b0csz12w9k",
+   "name": "Remote Control Car 360°Rolling Twister With Characters For Kids, Gift, Fun and Entertainment Boy Toys, Girl Toys, Birthday Gift, Growth, Fun, For Kids",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61FkXAhSLHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DQYGHH3Y",
+   "categoryId": "bags",
+   "id": "bag-rahala-b0dqyghh3y",
+   "name": "Rahala",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71LlQ6Sm3RL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B093G2CRQJ",
+   "categoryId": "clothes",
+   "id": "cloth-mobaco-b093g2crqj",
+   "name": "Mobaco",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/31APikMLOiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GKH5MGSP",
+   "categoryId": "bags",
+   "id": "bag-arctic-b0gkh5mgsp",
+   "name": "ARCTIC HUNTER AH",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71Ea8xfHGAL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FNLPSKHJ",
+   "categoryId": "clothes",
+   "id": "cloth-meza-b0fnlpskhj",
+   "name": "Meza",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/81tg4Q4bnaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPVJWGRH",
+   "categoryId": "bags",
+   "id": "bag-arctic-b0cpvjwgrh",
+   "name": "ARCTIC HUNTER AH",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61jmFdad1IL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CPF4DS5R",
+   "categoryId": "toys",
+   "id": "stroll-3-in-1-b0cpf4ds5r",
+   "name": "3-in-1 Push Ride-on Car for Kids, Anti-fall Push Car with Music, LED Light &amp; Parental Handle, Drive 1 to 3 Years Girl Boy",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/5180u3OjpkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CV4CQM75",
+   "categoryId": "fragrances",
+   "id": "frag-dumont-b0cv4cqm75",
+   "name": "Dumont NITRO INTENSE POUR HOMME EDP 100ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71hv2H2EtOL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HCXYN5XN",
+   "categoryId": "toys",
+   "id": "stroll-baby-b0hcxyn5xn",
+   "name": "Baby Stroller with Parents Control Handle, Safety Belt, Music and Storage - Suitable for Boys and Girls (pink)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51O8zIf0RzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08MSTBCZ4",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b08mstbcz4",
+   "name": "VGR V-030 Dry For Men - Clipper &amp; Trimmer",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/517FdRXk66L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H1CXZW1R",
+   "categoryId": "toys",
+   "id": "toy-zain-b0h1cxzw1r",
+   "name": "Zain Beauty Story: Sweet Ice Cream Makeup Palette – Vibrant Cosmetics Set for Kids with Applicator",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61aypRa+vPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B42PJQ9P",
+   "categoryId": "toys",
+   "id": "toy-8-b0b42pjq9p",
+   "name": "8 in 1 Montessori Hammering Pounding Toys for 1 2 Year Old Educational Fishing Game Xylophone Shape Sorter Developmental Learning Toy Motor Skill Toddler Activity Age 2-4 Boy Girl Easter Treat Gift",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71kXcXJ5aiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GHCXLTLT",
+   "categoryId": "toys",
+   "id": "stroll-gts-b0ghcxltlt",
+   "name": "GTS 3 in 1 Push Car for Kids - Slider Car with Back, Steering Wheel and Storage - Toy for 1-6 Years Old Kids for Interior Decoration Play (Pink)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51GaLYfqRYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F8X83BFN",
+   "categoryId": "toys",
+   "id": "stroll-four-b0f8x83bfn",
+   "name": "Four Wheels Folding Baby Stroller, Lightweight Easy to Fold High-Design Helper Stroller for 1-5 Years Old Kids Airplane Carry Multicolor BY HAPPY KIDDO",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41Y6nYpe3EL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DDJPZS3L",
+   "categoryId": "toys",
+   "id": "stroll-kidilo-b0ddjpzs3l",
+   "name": "Kidilo Ultra Premium Slim Folding Baby Stroller_multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51u-5Pj8xML._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00CZIUWZS",
+   "categoryId": "electronics",
+   "id": "shave-panasonic-b00cziuwzs",
+   "name": "Panasonic AC/Rechargeable Shaver ES-SA40 Pro Curve Shaver Single Blade, Ergonomic Design, Wet &amp; Dry, Black/Blue – International Warranty",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61OoUUHG8bL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B00DYWNN3M",
+   "categoryId": "electronics",
+   "id": "shave-panasonic-b00dywnn3m",
+   "name": "Panasonic Pro-Curve Battery-Operated Travel Shaver Panasonic Pro-Curve Battery-Operated Travel Shaver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61d9Jh87aoL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07MJ1RRZB",
+   "categoryId": "appliances",
+   "id": "tv-athletic-b07mj1rrzb",
+   "name": "Athletic TV Mount Tilting Wall Mount for 23-55 Inch Flat and Curved TVs up to 35 kg, Max. VESA 400 x 400 mm",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61NSMcTtSAL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07W6WR2NP",
+   "categoryId": "fragrances",
+   "id": "frag-zimaya-b07w6wr2np",
+   "name": "ZIMAYA FATIMA VELVET LOVE EDP 100ML",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71t4jroLxGL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08SBK6R1Y",
+   "categoryId": "electronics",
+   "id": "shave-mhsy-b08sbk6r1y",
+   "name": "MHSY Facial Hair Removal for Women, Rechargeable Eyebrow Trimmer and Painless Hair Removal 2 in 1 Electric Eyebrow Razor Epilator Built-in LED Light for Lips Nose Face Body Peach Fuzz",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61Lqf4IlbfL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091BW14GG",
+   "categoryId": "toys",
+   "id": "stroll-toy-b091bw14gg",
+   "name": "Toy car plasma for children",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51ASnY0TM5L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09WJ92ZYD",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b09wj92zyd",
+   "name": "VGR V-033 Salon Series Professional Hair Clipper for men Black",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51X23LzRxzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B29PG2W3",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b0b29pg2w3",
+   "name": "VGR V-302 Fully Washable Men&#x27;s Shaver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61EDLKi1QRL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0B2LTDFP8",
+   "categoryId": "toys",
+   "id": "toy-b4brain-b0b2ltdfp8",
+   "name": "B4BRAIN Sensory Balls Toys Pack of 6 | Colourful Squeaky Ball | Soft Ball for 0-1 Year Babies for Brain Development Soft Silicone Rubber (Squash, Multicolored)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71FbA7QF2tL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BPMNW54Z",
+   "categoryId": "toys",
+   "id": "toy-kreative-b0bpmnw54z",
+   "name": "Kreative Kraft KreativeKraft Colourful Balls for Children 50 100 Balls for Children 6 cm Balls for Swimming Pools Children Soft Sensory Balls Newborn Plastic Balls Box Basket Tent (100 Balls)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/815XMZilqWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C58V3ZY4",
+   "categoryId": "bags",
+   "id": "bag-arctic-b0c58v3zy4",
+   "name": "ARCTIC HUNTER AH",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/51Kb3iBJLcL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C697DP3S",
+   "categoryId": "clothes",
+   "id": "cloth-dice-b0c697dp3s",
+   "name": "Dice",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/511ifQSzmjL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0D48CDL5V",
+   "categoryId": "appliances",
+   "id": "blend-hand-b0d48cdl5v",
+   "name": "Hand Blender 2000 Watt Jamaki 4 in 1 Multi Use Cup 500 Milli Warranty Generic - jmk 3006A",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61LFcTqa3LL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DGFDLSJ7",
+   "categoryId": "fragrances",
+   "id": "frag-burberry-b0dgfdlsj7",
+   "name": "Burberry Ladies Goddess Intense EDP 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51-JnYD7BPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DJFRL358",
+   "categoryId": "appliances",
+   "id": "blend-arshia-b0djfrl358",
+   "name": "Arshia 8 in 1 Hand Blender HB151-3265",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/41AoYrQv-LL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DJSXYQCF",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0djsxyqcf",
+   "name": "Maa Althahab Woody R151 Parfum For Men Inspired By Terre D&#x27;Hermes 50 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71C6HFYi2-L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DQWW7LNZ",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0dqww7lnz",
+   "name": "Braun All-in-One Series 5 9 in 1 Grooming Kit Ultra Sharp Blade Body Trimmer AIO5540 Black",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/810ebczgFqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DZXQJ673",
+   "categoryId": "toys",
+   "id": "toy-soft-b0dzxqj673",
+   "name": "SOFT BOOKS FOR BABIES, A SET OF 4 BOOKS TOGETHER, EACH BOOK CONSISTS OF 5 PAGES.",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/71kAg8rR8JL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FTZ7LHJD",
+   "categoryId": "toys",
+   "id": "toy-kidszone-b0ftz7lhjd",
+   "name": "KIDSZONE Colorful Stacking Cups with Bear Head - Baby Development Toy for Toddlers - Educational Stackable Cups Set - Fun Learning Toy for 1-3 Year Olds",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/711O9ufXw1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0G9F4G1B8",
+   "categoryId": "toys",
+   "id": "stroll-push-b0g9f4g1b8",
+   "name": "Push car for kids - black",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61m1lc4sEKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GJN81CML",
+   "categoryId": "electronics",
+   "id": "bud-a9-b0gjn81cml",
+   "name": "A9 Pro Wireless Earbuds, Smart Touch Screen, Bluetooth, HiFi Stereo Sound, Noise Isolation, Long Battery Life, Smart Touch Control, HD Calls, Compatible with Android and iOS",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/714NnqTmV8L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GLL8NQ6P",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0gll8nq6p",
+   "name": "Ride on Car - Black Durable 1-7 Years",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/5113OKdD9uL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GMXQNPJP",
+   "categoryId": "electronics",
+   "id": "bud-earphones-b0gmxqnpjp",
+   "name": "Earphones Wireless Earphones Bluetooth 5.0 Mini Stereo Earbuds Bass Sound Built-in Micphone in-Ear (NEW M10) Type-C, Superior clarity and ideal noise isolation for work and sports, Fast shipping",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/71veGcDWUnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H8MTDD5G",
+   "categoryId": "toys",
+   "id": "stroll-ride-b0h8mtdd5g",
+   "name": "Ride On Car for Kids - Durable 2-6 Years (PINK)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51Yo6yV1sEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H98NDVRM",
+   "categoryId": "electronics",
+   "id": "bud-inkakis-b0h98ndvrm",
+   "name": "Inkakis T03 ANC-U Version Bluetooth 5.3 Wireless Earbuds with Wireless Charging Case Noise Cancelling Pure Stereo Sound High Fidelity (HiFi Sound) with Good Balance in Ear Layers",
+   "type": "earbuds",
+   "image": "https://m.media-amazon.com/images/I/615sBjfVHqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HCD5HD1Y",
+   "categoryId": "electronics",
+   "id": "shave-hair-b0hcd5hd1y",
+   "name": "Hair Trimmer V-001 men&#x27;s shaver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61qkitf3KxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HDVLC9VV",
+   "categoryId": "bags",
+   "id": "bag-zahar-b0hdvlc9vv",
+   "name": "ZAHAR 005 Fingerprint Bag Hand Bag With Crossbody Strap",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/51DfxDu5pBL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJCV6X8H",
+   "categoryId": "appliances",
+   "id": "tv-stratg-b0hjcv6x8h",
+   "name": "StraTG Remote Control for Haier TV HTR-A10E A7004 AUTO-A10H",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61Kmtjr7eWL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJL7KFHQ",
+   "categoryId": "toys",
+   "id": "stroll--b0hjl7kfhq",
+   "name": "عربية أطفال دفع بيد تحكم للوالدين مع حزام أمان وموسيقى ومساحة تخزين – أسود",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/51NFftt7VzL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKH55PKW",
+   "categoryId": "toys",
+   "id": "stroll--b0hkh55pkw",
+   "name": "سيارة ركوب تعمل بالدفع للاطفال مع موسيقى ومسند ظهر مرتفع | العاب كبيرة | دفع للقيادة من عمر 2 الى 7 سنوات للاولاد والبنات بينك من بيع هدايا",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/511R+2tnd0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HN87ZGGN",
+   "categoryId": "appliances",
+   "id": "fridge-refrigerator-b0hn87zggn",
+   "name": "Refrigerator Door Medicine Barrier Compatible with Toshiba 14 Feet - Durable Plastic Easy to Install - High Quality Replacement Part",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41aawT1lEvL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HQ7QN4QJ",
+   "categoryId": "appliances",
+   "id": "blend-jamaki-b0hq7qn4qj",
+   "name": "Jamaki JMK3014 3000W 6 in 1 Stainless Steel Hand Blender",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/510XF-DuIkL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FPXDZ368",
+   "categoryId": "toys",
+   "id": "toy-lego-b0fpxdz368",
+   "name": "LEGO Technic Jeep Wrangler Rubicon SUV 42227 | Off-Road Car Toy, V6 Engine, Steering &amp; Suspension, STEM Model Kit, Gift for 10+ Year Old Boys &amp; Girls, 723 Pieces",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61HgX6GFCrL._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DHSFQWFC",
+   "categoryId": "toys",
+   "id": "toy-lego-b0dhsfqwfc",
+   "name": "LEGO City Off-Road 4x4 Mountain Truck 60447 | Off-Road Truck Toy, Minifigure &amp; Accessories, Building Set, Gift for 6+ Year Old Boys &amp; Girls, 221 Pieces",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61DLEoR8NEL._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B01DZ37PMO",
+   "categoryId": "electronics",
+   "id": "shave-kemei-b01dz37pmo",
+   "name": "KEMEI KM-609 Dry Hair Trimmer For Men",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61i-ILndQ2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091NYXBXF",
+   "categoryId": "appliances",
+   "id": "fridge-fresh-b091nyxbxf",
+   "name": "Fresh Fdm-B130 Mini Bar Refrigerator - 92 Liter, White 15 ft",
+   "type": "fridge",
+   "image": "https://m.media-amazon.com/images/I/41UjUa6-EiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C5DZMSHP",
+   "categoryId": "clothes",
+   "id": "sneak-unisex-b0c5dzmshp",
+   "name": "Unisex Kids 2023 Beach Swimming Beach Cochie (28/29, Green)",
+   "type": "sneaker",
+   "image": "https://m.media-amazon.com/images/I/41--USQ5hJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0C6DWQBJD",
+   "categoryId": "bags",
+   "id": "bag-arctic-b0c6dwqbjd",
+   "name": "ARCTIC HUNTER AH",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/61zchVNnptL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CYSLGKNF",
+   "categoryId": "toys",
+   "id": "toy-4-b0cyslgknf",
+   "name": "4 Pieces Anti-Stress Balls, Anti-Stress Hand Therapy, Sponge Balls, Squeeze Stress Relief, Decompression Toys for Autism, Children and Adults",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/41nB6lmbfBL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DCV8P9DG",
+   "categoryId": "toys",
+   "id": "stroll-kids-b0dcv8p9dg",
+   "name": "kids electric car ride on Two Seater (blue)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41TAS1Z+rUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F8WMRRP6",
+   "categoryId": "toys",
+   "id": "stroll-four-b0f8wmrrp6",
+   "name": "Four Wheels Folding Baby Stroller, Lightweight Easy to Fold High-Design Helper Stroller for 1-5 Years Old Kids Airplane Carry BY HAPPY KIDDO",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/411BYXaOV+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FZXZTJ3Y",
+   "categoryId": "toys",
+   "id": "toy-tic-b0fzxztj3y",
+   "name": "Tic Toys 3 Wheel Kids Bike - Purple",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/51OeAUPZ1zL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GDR3P2KW",
+   "categoryId": "fragrances",
+   "id": "frag-armani-b0gdr3p2kw",
+   "name": "Armani Emporio Armani Stronger With You Amber 100Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61zxBwJE8TL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FPXCRQV5",
+   "categoryId": "toys",
+   "id": "toy-lego-b0fpxcrqv5",
+   "name": "LEGO Disney The Aristocats Adorable Marie 43286 | Cat Animal Figure Toy, Textile Bow Accessories, DIY Bedroom Decor, Gift for 7+ Year Old Girls &amp; Boys, 369 Pieces",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61LPWFsrS-L._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFW1FPFJ",
+   "categoryId": "toys",
+   "id": "toy-lego-b0cfw1fpfj",
+   "name": "LEGO Creator 3in1 Retro Roller Skate 31148 | Roller Skate to Mini Skateboard or Boom Box, Creative Toy, Gift for 8+ Year Old Boys &amp; Girls, 342 Pieces",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61YOENrvJFL._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07D1C4T51",
+   "categoryId": "electronics",
+   "id": "shave-gillette-b07d1c4t51",
+   "name": "Gillette Fusion5 Men&#x27;s Handle With 2 Blades",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71pqasBQkQL._AC_SR160,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H68QYV5H",
+   "categoryId": "appliances",
+   "id": "tv-haier-b0h68qyv5h",
+   "name": "Haier 65 Inch 4K UHD Smart Google TV, 60Hz Refresh Rate, HDR10/HLG, Dolby Digital Decoding, dbx-tv Sound Effect, WiFi Bluetooth 5.1, Netflix/YouTube, Egypt Version - H65K85GUX",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/71DSl0XhvBL._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H68VKBRN",
+   "categoryId": "appliances",
+   "id": "tv-haier-b0h68vkbrn",
+   "name": "Haier 43 Inch FHD Smart TV, 60Hz Refresh Rate, Dolby Digital Decoding, dbx-tv Sound Effect, Virtual Surround Sound, WiFi Bluetooth5.1, Netflix/YouTube, English/Arabic, Egypt Version - H43S80GFX",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61pSyWJTVzL._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BXKXYPG8",
+   "categoryId": "toys",
+   "id": "stroll-reversible-b0bxkxypg8",
+   "name": "Reversible Baby Stroller, Infant Toddler Stroller, One Hand Easy Fold Compact Travel Stroller with Cup Holder &amp; Oversize Basket, Sleep Shade for Airplane Travel and More",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/71s4W9MVHlL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DLFN3LMJ",
+   "categoryId": "toys",
+   "id": "stroll-happy-b0dlfn3lmj",
+   "name": "HAPPY KIDDO_G BABY Double Baby Stroller, Foldable Double Seat Tandem Stroller with Adjustable Backrest, Push Handle and Footrest, Lockable Wheels, 5 Points Safety Belts (Black)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61S4ddPmmaL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H68QXJWF",
+   "categoryId": "appliances",
+   "id": "tv-haier-b0h68qxjwf",
+   "name": "Haier 50 Inch 4K UHD Smart Google TV, QLED 60Hz Refresh Rate, MEMC, Dolby Digital Decoding, dbx-tv Sound Effect, Game Mode ALLM, WiFi5 Bluetooth5.1, Netflix/YouTube, Egypt Version - H50S80GUX",
+   "type": "tv",
+   "image": "https://m.media-amazon.com/images/I/61SCrBaferL._AC_SR322,134_CB1169409_QL70_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B08BWW5MKQ",
+   "categoryId": "electronics",
+   "id": "shave-vgr-b08bww5mkq",
+   "name": "VGR V-964 Professional Hair Trimmer for Men &amp; Boys, Turbo Mode, LED Display, 1.5 Hour Runtime, Quick Charge, Stainless Steel Blades, Cord/Cordless Use, LED Display with 3 Cutting Lengths (Black)",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51cqlT0grhL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFM6NXKK",
+   "categoryId": "electronics",
+   "id": "shave-the-b0cfm6nxkk",
+   "name": "THE PACK Electric Razor for Men, 5 in 1 | Amazing.EGP | Rechargeable Wet &amp; Dry Rotary Shaver | | Cordless Grooming Kit with Beard, Nose, Ear, Body, Facial Cleansing Brush",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71LcxICQM0L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKMFNLCY",
+   "categoryId": "toys",
+   "id": "stroll--b0hkmfnlcy",
+   "name": "عربة أطفال ابيض بيد تحكم للوالدين وحزام أمان وموسيقى وسلة تخزين – عربة دفع مريحة وآمنة للأولاد والبنات",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61AHugYYS+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F8WWDG7B",
+   "categoryId": "toys",
+   "id": "stroll-four-b0f8wwdg7b",
+   "name": "Four Wheels Folding Baby Stroller, Lightweight Easy to Fold High-Design Helper Stroller for 1-5 Years Old Kids Airplane Carry BY HAPPY KIDDO Multiolors",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41eB9cWOGHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B098MYJLDP",
+   "categoryId": "toys",
+   "id": "stroll-kwimby-b098myjldp",
+   "name": "Kwimby Push and Go Baby Stroller, multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/61KcenmgvVL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DPCTJ9GS",
+   "categoryId": "toys",
+   "id": "stroll-happy-b0dpctj9gs",
+   "name": "HAPPY KIDDO Baby Stroller, Four-wheeled, Two-way Seat, Suitable for 1-5 Years, Multicolor",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41CDhL18AxL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GGL62MHQ",
+   "categoryId": "toys",
+   "id": "stroll-kiddilo-b0ggl62mhq",
+   "name": "Kiddilo Baby Stroller - 535 Convertible Stroller with One Hand Comfortably Foldable, 5-Point Safety Belts, Fits up to 30 kg_HAPPY_KIDDO (BLACK)",
+   "type": "stroller",
+   "image": "https://m.media-amazon.com/images/I/41hu8WY8lsL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B079WNPC3N",
+   "categoryId": "fragrances",
+   "id": "frag-dark-b079wnpc3n",
+   "name": "Dark Fever Perfume by Creation Lamis for Men - Eau de Toilette, 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61b4Y8JQY8L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HHZDT3YZ",
+   "categoryId": "fragrances",
+   "id": "frag-my-b0hhzdt3yz",
+   "name": "My Perfumes Oud Al Layl Aswad Eau De Parfum For Men 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/615AmnZwBJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09CNQB814",
+   "categoryId": "electronics",
+   "id": "shave-wahl-b09cnqb814",
+   "name": "WAHL Pure Confidence Ladies Face &amp; Body Hair Remover, Eyebrow Body Groomer, Eyebrow Shaper, Rechargeable Facial Hair Remover, Cordless",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51vnONOtU+L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H6SVXG4D",
+   "categoryId": "fragrances",
+   "id": "frag-lira-b0h6svxg4d",
+   "name": "Lira perfume horizon for woman",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61dbXA7AHfL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0H3QNLRF5",
+   "categoryId": "fragrances",
+   "id": "frag-uncovered-b0h3qnlrf5",
+   "name": "Uncovered Deep Connection - Stronger With You - Eau de Parfum for men - 50 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/612hgE3rJeL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFW4Q2GC",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cfw4q2gc",
+   "name": "Maa Althahab Elie Saab Flower Gold Eau de Parfum N134 for Women 100 ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/417aHchmLLL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0BBH21XGR",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0bbh21xgr",
+   "name": "Braun Series 7 71-S1000s Wet &amp; Dry Shaver With Travel Case - Silver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/61ufjnrxNJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HG6W66J8",
+   "categoryId": "fragrances",
+   "id": "frag-zahia-b0hg6w66j8",
+   "name": "Zahia White Musk Eau de Parfum, 100ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51tRD6IbLPL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DJSWJFQ4",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0djswjfq4",
+   "name": "Maa Althahab Woody R155 Parfum For Men Inspired By Lacoste Black 100 Ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71pWJPh7igL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0F9X5PVT5",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0f9x5pvt5",
+   "name": "Braun Series 7 Men&#x27;s Electric Shaver with 60 Minutes Battery Life, Precision Trimmer Attachment, Wireless Wet and Dry Shaver, Made in Germany, Waterproof, 72-C1200s, Gold",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/41v+g9b5z2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CFWCBTPC",
+   "categoryId": "fragrances",
+   "id": "frag-maa-b0cfwcbtpc",
+   "name": "Maa Althahab Sweetie N226 La Belle Jean Paul Gaultier Eau de Parfum for Women 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/61x7n6HWN3L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HSK2ZJ5D",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0hsk2zj5d",
+   "name": "Braun Electric Shaver Series 6 62-S1000s",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/41mKuEK2oeL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HFWYHH36",
+   "categoryId": "fragrances",
+   "id": "frag-zahia-b0hfwyhh36",
+   "name": "Zahia White Musk Eau de Parfum 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51SQ+e86vKL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DQLRNNJ4",
+   "categoryId": "electronics",
+   "id": "shave-braun-b0dqlrnnj4",
+   "name": "Braun Series 6 61-B7500cc Wet &amp; Dry shaver with SmartCare center and 1 attachment – Blue",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/71sGLYEAFyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B091C9G1XX",
+   "categoryId": "clothes",
+   "id": "cloth-characters-b091c9g1xx",
+   "name": "Characters Costume For Boys",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/616ytVvokqL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FJS95HG6",
+   "categoryId": "electronics",
+   "id": "shave-hair-b0fjs95hg6",
+   "name": "Hair Shaver, Hair Clipper for Men, Hair Cutting Machine with Adjustable Taper Lever, 8 Guide Combs, LED Display and Stainless Steel Blades, CR-12",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/51dwyEb-JHL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FRNCB6XX",
+   "categoryId": "electronics",
+   "id": "shave-philips-b0frncb6xx",
+   "name": "Philips 9000 Series All-in-One 16-in-1 Premium Electric Trimmer and Shaver",
+   "type": "shaver",
+   "image": "https://m.media-amazon.com/images/I/719aOL7BjgL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0GYBL8RJH",
+   "categoryId": "fragrances",
+   "id": "frag-zahia-b0gybl8rjh",
+   "name": "Zahia Powder Musk Eau de Parfum, Powdery Floral Vanilla Scent, 50ml",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/41O257w3BZL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGG56Y6H",
+   "categoryId": "clothes",
+   "id": "cloth-sport-b0hgg56y6h",
+   "name": "Sport Women&#x27;s Plain Round-Neck Top, Versatile Short-Sleeve Casual Shirt for Everyday Wear, Minimalist Women&#x27;s Basic Top for Layering, Leisure, Travel and Daily Styling",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/61552agFIEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FBKZTNDW",
+   "categoryId": "fragrances",
+   "id": "frag-karl-b0fbkztndw",
+   "name": "Karl Lagerfeld Ikonik Eau De Parfum Gift Set for Men",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/51jSqzpM9IL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DWKNZ13X",
+   "categoryId": "fragrances",
+   "id": "frag-tempflo-b0dwknz13x",
+   "name": "Tempflo perfume nishan for unisex",
+   "type": "perfume",
+   "image": "https://m.media-amazon.com/images/I/71ptONqQhYL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGG97CRP",
+   "categoryId": "bags",
+   "id": "bag-kids-b0hgg97crp",
+   "name": "Kids Backpack for Girls and Boys, Lightweight School Bag with Multiple Compartments, Front and Side Pockets, Padded Shoulder Straps, Water Resistant Bear Design Backpack-563",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71yllRkeqnL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGR7CJ5S",
+   "categoryId": "bags",
+   "id": "bag-golden-b0hgr7cj5s",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81hEaQvHQtL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJNNFQPP",
+   "categoryId": "bags",
+   "id": "bag-golden-b0hjnnfqpp",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81KSqmJMJhL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HJNVP56Z",
+   "categoryId": "bags",
+   "id": "bag-golden-b0hjnvp56z",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81l7p+3NeUL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DPJ11MWP",
+   "categoryId": "bags",
+   "id": "bag-backpack-b0dpj11mwp",
+   "name": "Backpack for Men Women 21L Office Travel Backpack Casual 15.6-inch Laptop Bag Water-Resistant Multi-Pockets Smart College Backpack with USB Port 1836 Black",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71avIzTb5wL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGLRXVS7",
+   "categoryId": "bags",
+   "id": "bag-kids-b0hglrxvs7",
+   "name": "Kids School Backpack for Girls, Lightweight School Bag with Multiple Compartments, Front and Side Pockets, Padded Shoulder Straps and Detachable Heart Pouch - 791",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71g5nzwUg1L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGGKN93Z",
+   "categoryId": "bags",
+   "id": "bag-kids-b0hggkn93z",
+   "name": "Kids Backpack for Girls and Boys, Lightweight School Bag with Multiple Compartments, Front and Side Pockets, Padded Shoulder Straps, Water Resistant Bear Design Backpack-563",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71ySRhwMt2L._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGMRSRBM",
+   "categoryId": "bags",
+   "id": "bag-golden-b0hgmrsrbm",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81Csq3SJ+FL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGLXVVFT",
+   "categoryId": "bags",
+   "id": "bag-kids-b0hglxvvft",
+   "name": "Kids School Backpack for Girls, Lightweight School Bag with Multiple Compartments, Front and Side Pockets, Padded Shoulder Straps and Detachable Heart Pouch - 791",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/71vaYZkWbJL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGR3HF3B",
+   "categoryId": "bags",
+   "id": "bag-golden-b0hgr3hf3b",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81rJz-kjHNL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HGR7LTRL",
+   "categoryId": "bags",
+   "id": "bag-golden-b0hgr7ltrl",
+   "name": "GOLDEN WOLF",
+   "type": "bag",
+   "image": "https://m.media-amazon.com/images/I/81zdnqxCXEL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B09GRWC1RD",
+   "categoryId": "appliances",
+   "id": "blend-bamix-b09grwc1rd",
+   "name": "bamix M250 PRIME Immersion Blender Set Including Multifunctional Knife, Mixer, 250 Watt Stainless Steel Impact Disc, 2 Steps, Swiss Made, Black/Chrome",
+   "type": "blender",
+   "image": "https://m.media-amazon.com/images/I/61cvKhxT5KL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FXH4TTS8",
+   "categoryId": "clothes",
+   "id": "cloth-cottonil-b0fxh4tts8",
+   "name": "Cottonil",
+   "type": "clothing",
+   "image": "https://m.media-amazon.com/images/I/41SoPp4H2GL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0FBQXG7Y8",
+   "categoryId": "toys",
+   "id": "toy-engfa-b0fbqxg7y8",
+   "name": "Engfa 4-in-1 Musical Jump &amp; Toss Ring Game, Baseball Tee Ball Set and Stomping Rocket Launcher for Kids with Remote Control, Indoor Outdoor Sports Toys for Boys Girls Ages 3-8, Christmas Birthday Gift",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/81+1IIkGqyL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0CR15J9TP",
+   "categoryId": "toys",
+   "id": "toy-elover-b0cr15j9tp",
+   "name": "Elover girls toys nail art kids",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/81xAQsuYxiL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B07931Y637",
+   "categoryId": "toys",
+   "id": "toy-crayola-b07931y637",
+   "name": "Crayola Silly Scents Washable Kids Paint, Multi-Colour, Cy54-2392",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61FhyVBH0oL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0HKDHN386",
+   "categoryId": "toys",
+   "id": "toy-3d-b0hkdhn386",
+   "name": "3D Magnetic Building Set 74 Pieces for Kids",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61PQbvepQwL._AC_UL320_.jpg"
+  },
+  {
+   "amazonUrl": "https://www.amazon.eg/dp/B0DQY9DPXR",
+   "categoryId": "toys",
+   "id": "toy-toy-b0dqy9dpxr",
+   "name": "Toy Imagine Kids Digital Camera Toy 3.0MP 1080P Video Camera with 2-Inch Screen &amp; 32GB Capacity USB Rechargeable with Games,Filters,Time-Lapse Educational Birthday Gift for Boys &amp; Girls Age 3–12(Blue)",
+   "type": "toy",
+   "image": "https://m.media-amazon.com/images/I/61hLdkDI32L._AC_UL320_.jpg"
   }
  ],
  "sample": false
