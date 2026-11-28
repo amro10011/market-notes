@@ -36,13 +36,19 @@
           "priceEgp": 19500,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:48.882Z",
+          "priceEgp": 19500,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 19500,
       "baselineSetAt": "2026-11-27T15:24:44.150Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 19500,
-      "lastCheckedAt": "2026-11-28T01:05:52.070Z",
+      "lastCheckedAt": "2026-11-28T03:53:48.882Z",
       "id": "cooker-zanussi-coolmax-zcg94396xa",
       "name": "Zanussi CoolMax ZCG94396XA — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
       "burners": 5,
@@ -91,13 +97,19 @@
           "priceEgp": 25804,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:52.928Z",
+          "priceEgp": 25804,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 25804,
       "baselineSetAt": "2026-11-27T15:24:44.926Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 25804,
-      "lastCheckedAt": "2026-11-28T01:05:59.942Z",
+      "lastCheckedAt": "2026-11-28T03:53:52.928Z",
       "id": "cooker-lagermania-9h10gla1x4aww",
       "name": "La Germania Supremo 9H10GLA1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
       "burners": 5,
@@ -140,13 +152,19 @@
           "priceEgp": 28132,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:38.085Z",
+          "priceEgp": 28132,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 32892.56,
       "baselineSetAt": "2026-11-27T15:24:45.050Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 28132,
-      "lastCheckedAt": "2026-11-27T21:54:33.452Z",
+      "lastCheckedAt": "2026-11-28T03:53:38.085Z",
       "id": "cooker-lagermania-9l10g4a1x4aww",
       "name": "La Germania Moderna+ 9L10G4A1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
       "burners": 5,
@@ -189,13 +207,19 @@
           "priceEgp": 31161,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:47.455Z",
+          "priceEgp": 31161,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 31000,
       "baselineSetAt": "2026-11-27T15:24:45.140Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 31161,
-      "lastCheckedAt": "2026-11-28T01:05:52.352Z",
+      "lastCheckedAt": "2026-11-28T03:53:47.455Z",
       "id": "cooker-bosch-series8-hjy5g7v61s",
       "name": "Bosch Series 8 HJY5G7V61S — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
       "burners": 5,
@@ -233,13 +257,19 @@
           "priceEgp": 32950,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:41.226Z",
+          "priceEgp": 32950,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 30150,
       "baselineSetAt": "2026-11-27T15:24:45.559Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 32950,
-      "lastCheckedAt": "2026-11-28T01:05:46.651Z",
+      "lastCheckedAt": "2026-11-28T03:53:41.226Z",
       "id": "cooker-lagermania-9g10g1a1x4aww",
       "name": "La Germania Eleganza 9G10G1A1X4AWW — freestanding gas cooker, 5 burners, 90x60 cm, stainless steel",
       "burners": 5,
@@ -283,13 +313,15 @@
       "baselineSetAt": "2026-11-27T15:24:45.562Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 23699,
-      "lastCheckedAt": "2026-11-27T21:54:30.485Z",
+      "lastCheckedAt": "2026-11-28T03:53:36.917Z",
       "id": "cooker-fresh-modena",
       "name": "Fresh Modena — freestanding gas cooker, 5 burners, 60x90 cm, stainless steel",
       "burners": 5,
       "type": "freestanding",
       "categoryId": "cookers",
-      "amazonUrl": "https://www.amazon.eg/dp/B091NY1NHJ"
+      "amazonUrl": "https://www.amazon.eg/dp/B091NY1NHJ",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:53:36.917Z"
     },
     "cooker-kiriazi-8900": {
       "history": [
@@ -326,13 +358,19 @@
           "priceEgp": 14900,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:41.106Z",
+          "priceEgp": 14900,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 14900,
       "baselineSetAt": "2026-11-27T15:24:46.058Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 14900,
-      "lastCheckedAt": "2026-11-27T21:54:37.185Z",
+      "lastCheckedAt": "2026-11-28T03:53:41.106Z",
       "id": "cooker-kiriazi-8900",
       "name": "Kiriazi 8900 — freestanding gas cooker, 5 burners, stainless steel",
       "burners": 5,
@@ -397,13 +435,19 @@
           "priceEgp": 3999,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:39.224Z",
+          "priceEgp": 3999,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 3999,
       "baselineSetAt": "2026-11-27T15:24:46.333Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 3999,
-      "lastCheckedAt": "2026-11-28T01:05:45.324Z",
+      "lastCheckedAt": "2026-11-28T03:53:39.224Z",
       "id": "cooker-technogalaxy-4burner",
       "name": "Techno Galaxy — freestanding gas cooker, 4 burners, stainless steel",
       "burners": 4,
@@ -434,7 +478,7 @@
       "baselineSetAt": "2026-11-27T15:24:46.554Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 16189,
-      "lastCheckedAt": "2026-11-28T01:05:53.217Z",
+      "lastCheckedAt": "2026-11-28T03:53:47.719Z",
       "id": "cooker-beko-bggr12113gxf",
       "name": "Beko Flame+ BGGR 12113 GXF — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
       "burners": 5,
@@ -442,7 +486,7 @@
       "categoryId": "cookers",
       "amazonUrl": "https://www.amazon.eg/dp/B0GNK2TNPJ",
       "status": "unavailable",
-      "lastUnavailableAt": "2026-11-28T01:05:53.217Z"
+      "lastUnavailableAt": "2026-11-28T03:53:47.719Z"
     },
     "cooker-universal-classic": {
       "history": [
@@ -474,13 +518,19 @@
           "priceEgp": 10499,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:39.969Z",
+          "priceEgp": 10499,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 10499,
       "baselineSetAt": "2026-11-27T15:24:47.563Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 10499,
-      "lastCheckedAt": "2026-11-28T01:05:45.337Z",
+      "lastCheckedAt": "2026-11-28T03:53:39.969Z",
       "id": "cooker-universal-classic",
       "name": "Universal Classic — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -584,13 +634,19 @@
           "priceEgp": 7800,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:38.602Z",
+          "priceEgp": 7800,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 7800,
       "baselineSetAt": "2026-11-27T15:24:47.615Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 7800,
-      "lastCheckedAt": "2026-11-27T21:54:41.378Z",
+      "lastCheckedAt": "2026-11-28T03:53:38.602Z",
       "id": "cooker-chefcook-90x60",
       "name": "Chef Cook 90x60 — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -683,13 +739,19 @@
           "priceEgp": 12716,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:43.195Z",
+          "priceEgp": 12716,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 12716,
       "baselineSetAt": "2026-11-27T15:24:48.693Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 12716,
-      "lastCheckedAt": "2026-11-28T01:05:46.614Z",
+      "lastCheckedAt": "2026-11-28T03:53:43.195Z",
       "id": "cooker-unionaire-hero-master-cook",
       "name": "Unionaire Hero Master Cook — freestanding gas cooker, 5 burners, 90 cm, stainless steel",
       "burners": 5,
@@ -783,13 +845,19 @@
           "priceEgp": 4699,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:50.005Z",
+          "priceEgp": 4699,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 4699,
       "baselineSetAt": "2026-11-27T15:24:48.949Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 4699,
-      "lastCheckedAt": "2026-11-28T01:05:56.402Z",
+      "lastCheckedAt": "2026-11-28T03:53:50.005Z",
       "id": "cooker-technogalaxy-white-4burner-55x55",
       "name": "TechnoGalaxy White — freestanding gas cooker, 4 burners, 55x55 cm, white",
       "burners": 4,
@@ -882,13 +950,19 @@
           "priceEgp": 16999,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:43.990Z",
+          "priceEgp": 16999,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 16999,
       "baselineSetAt": "2026-11-27T15:24:50.154Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 16999,
-      "lastCheckedAt": "2026-11-28T01:05:47.753Z",
+      "lastCheckedAt": "2026-11-28T03:53:43.990Z",
       "id": "cooker-bosch-hgv1f8y52s-2",
       "name": "Bosch HGV1F8Y52S — freestanding gas cooker, 5 burners, 90 cm, 147 L, stainless steel (2nd listing)",
       "burners": 5,
@@ -932,13 +1006,19 @@
           "priceEgp": 7250,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:52.869Z",
+          "priceEgp": 7250,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 7250,
       "baselineSetAt": "2026-11-27T15:26:08.723Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 7250,
-      "lastCheckedAt": "2026-11-28T01:05:59.050Z",
+      "lastCheckedAt": "2026-11-28T03:53:52.869Z",
       "id": "cooker-technogaz-55x55",
       "name": "Techno-Gaz 55x55 — freestanding gas cooker, 4 burners, black/silver",
       "burners": 4,
@@ -1091,13 +1171,19 @@
           "priceEgp": 7849,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:44.424Z",
+          "priceEgp": 7849,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 7849,
       "baselineSetAt": "2026-11-27T15:26:10.680Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 7849,
-      "lastCheckedAt": "2026-11-28T01:05:47.914Z",
+      "lastCheckedAt": "2026-11-28T03:53:44.424Z",
       "id": "cooker-first-cook-5burner-black-gold-80x60",
       "name": "First Cook Cooker — freestanding gas cooker, 5 burners, auto ignition, 80x60 cm, black gold",
       "burners": 5,
@@ -1140,13 +1226,19 @@
           "priceEgp": 10899,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:50.219Z",
+          "priceEgp": 10899,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 10899,
       "baselineSetAt": "2026-11-27T15:26:10.690Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 10899,
-      "lastCheckedAt": "2026-11-28T01:05:55.201Z",
+      "lastCheckedAt": "2026-11-28T03:53:50.219Z",
       "id": "cooker-unionaire-gusto-90x60-black",
       "name": "Unionaire Gusto Gas Cooker 90x60 — freestanding gas cooker, 5 burners, black",
       "burners": 5,
@@ -1184,13 +1276,19 @@
           "priceEgp": 15980,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:44.371Z",
+          "priceEgp": 15980,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 15979,
       "baselineSetAt": "2026-11-27T15:26:11.011Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 15980,
-      "lastCheckedAt": "2026-11-28T01:05:50.832Z",
+      "lastCheckedAt": "2026-11-28T03:53:44.371Z",
       "id": "cooker-bosch-hgv1f8y52s",
       "name": "Bosch HGV1F8Y52S — freestanding gas cooker, 5 burners, 90 cm, 147 L, stainless steel",
       "burners": 5,
@@ -1234,13 +1332,19 @@
           "priceEgp": 17790,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:52.128Z",
+          "priceEgp": 17790,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 17790,
       "baselineSetAt": "2026-11-27T15:26:11.521Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 17790,
-      "lastCheckedAt": "2026-11-28T01:05:57.735Z",
+      "lastCheckedAt": "2026-11-28T03:53:52.128Z",
       "id": "cooker-beko-gas-cooker",
       "name": "Beko Gas Cooker - 90 cm - 5 Burners - Cast Iron Holders - Cooling and Cooking Fans - Full Safety - Stainless Steel - BGGR 11125 GB",
       "burners": 5,
@@ -1278,13 +1382,19 @@
           "priceEgp": 13400,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:45.846Z",
+          "priceEgp": 13400,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 13400,
       "baselineSetAt": "2026-11-27T15:26:11.953Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 13400,
-      "lastCheckedAt": "2026-11-28T01:05:51.018Z",
+      "lastCheckedAt": "2026-11-28T03:53:45.846Z",
       "id": "cooker-gas-cooker-90-x",
       "name": "Gas Cooker 90 x 60 cm, 5 Italian Gas Burners, Fan Oven with Thermostat, Motorized Rotisserie, Cast Iron Pan Supports, Digital Timer, Grey, 900201",
       "burners": 5,
@@ -1372,13 +1482,19 @@
           "priceEgp": 10800,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:45.399Z",
+          "priceEgp": 10800,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 10800,
       "baselineSetAt": "2026-11-27T15:27:25.969Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 10800,
-      "lastCheckedAt": "2026-11-28T01:05:50.646Z",
+      "lastCheckedAt": "2026-11-28T03:53:45.399Z",
       "id": "cooker-unionaire-max11-80",
       "name": "Unionaire MAX11 80 — freestanding gas cooker, 5 burners, 60x80 cm, stainless steel",
       "burners": 5,
@@ -1504,13 +1620,19 @@
           "priceEgp": 18495,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:45.295Z",
+          "priceEgp": 18495,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 18495,
       "baselineSetAt": "2026-11-27T15:27:28.277Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 18495,
-      "lastCheckedAt": "2026-11-28T01:05:51.808Z",
+      "lastCheckedAt": "2026-11-28T03:53:45.295Z",
       "id": "cooker-beko-bggr11225gb",
       "name": "Beko BGGR11225GB — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -1548,13 +1670,19 @@
           "priceEgp": 31950,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:42.530Z",
+          "priceEgp": 31950,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 31950,
       "baselineSetAt": "2026-11-27T15:27:28.928Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 31950,
-      "lastCheckedAt": "2026-11-28T01:05:50.298Z",
+      "lastCheckedAt": "2026-11-28T03:53:42.530Z",
       "id": "cooker-mg-panorama-family-chef",
       "name": "MG Panorama Family Chef — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -1598,13 +1726,19 @@
           "priceEgp": 9999,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:54.783Z",
+          "priceEgp": 9999,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 9999,
       "baselineSetAt": "2026-11-27T15:27:29.001Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 9999,
-      "lastCheckedAt": "2026-11-28T01:06:03.581Z",
+      "lastCheckedAt": "2026-11-28T03:53:54.783Z",
       "id": "cooker-unionaire-gusto-c69ss",
       "name": "Unionaire Gusto C69SS — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -1648,13 +1782,19 @@
           "priceEgp": 11750,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:52.357Z",
+          "priceEgp": 11750,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 11750,
       "baselineSetAt": "2026-11-27T15:27:29.858Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 11750,
-      "lastCheckedAt": "2026-11-28T01:05:58.927Z",
+      "lastCheckedAt": "2026-11-28T03:53:52.357Z",
       "id": "cooker-fresh-jumbo-star",
       "name": "Fresh Jumbo Star — freestanding gas cooker, 5 burners, 60x90 cm, silver",
       "burners": 5,
@@ -1748,13 +1888,19 @@
           "priceEgp": 9252,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:57.770Z",
+          "priceEgp": 9252,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 9252,
       "baselineSetAt": "2026-11-27T15:27:31.212Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 9252,
-      "lastCheckedAt": "2026-11-28T01:06:09.171Z",
+      "lastCheckedAt": "2026-11-28T03:53:57.770Z",
       "id": "cooker-fresh-flat-hafr90cm",
       "name": "Fresh Flat Gas 90cm — freestanding gas cooker, 5 burners, stainless steel, HAFR90CMSC1-8869",
       "burners": 5,
@@ -1798,13 +1944,19 @@
           "priceEgp": 12626,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:53.654Z",
+          "priceEgp": 12626,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 12626,
       "baselineSetAt": "2026-11-27T15:27:32.038Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 12626,
-      "lastCheckedAt": "2026-11-28T01:06:00.941Z",
+      "lastCheckedAt": "2026-11-28T03:53:53.654Z",
       "id": "cooker-tecnogas-techno-jazz",
       "name": "Tecnogas Techno Jazz — freestanding gas cooker, 5 burners, 60x90, full stainless, oven fan",
       "burners": 5,
@@ -1848,13 +2000,15 @@
       "baselineSetAt": "2026-11-27T15:27:32.350Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 18590,
-      "lastCheckedAt": "2026-11-27T21:54:35.702Z",
+      "lastCheckedAt": "2026-11-28T03:53:39.491Z",
       "id": "cooker-zanussi-cool-max-gas",
       "name": "Zanussi Cool Max Gas Cooker 90x60 cm, 5 Burners, Digital Screen, Cooling Fan, Cast Iron Pan Support, Full Safety, Free Standing Cooker with Oven, ZCG94396XB, Stainless Steel",
       "burners": 5,
       "type": "freestanding",
       "categoryId": "cookers",
-      "amazonUrl": "https://www.amazon.eg/dp/B0HR6M8124"
+      "amazonUrl": "https://www.amazon.eg/dp/B0HR6M8124",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:53:39.491Z"
     },
     "cooker-real-tech-plus-5": {
       "history": [
@@ -1886,13 +2040,19 @@
           "priceEgp": 11499,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:50.010Z",
+          "priceEgp": 11499,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 11499,
       "baselineSetAt": "2026-11-27T15:27:32.589Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 11499,
-      "lastCheckedAt": "2026-11-28T01:05:53.367Z",
+      "lastCheckedAt": "2026-11-28T03:53:50.010Z",
       "id": "cooker-real-tech-plus-5",
       "name": "REAL TECH PLUS 5 BURNERS 60 * 90 CM FULL STAINLESS FAN AUTO-IGNITION ROOM BURNERS 902202",
       "burners": 5,
@@ -1930,13 +2090,19 @@
           "priceEgp": 16666,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:47.360Z",
+          "priceEgp": 16666,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 16666,
       "baselineSetAt": "2026-11-27T15:27:33.496Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 16666,
-      "lastCheckedAt": "2026-11-28T01:05:51.962Z",
+      "lastCheckedAt": "2026-11-28T03:53:47.360Z",
       "id": "cooker-gas-cooker-90cm-cool",
       "name": "Gas cooker 90cm Cool Cast (New Edition), 5-burner, with gas oven hob, full safety, silver ZCG91236XB",
       "burners": 5,
@@ -1950,8 +2116,8 @@
       "name": "Kiriazi 6400S — freestanding gas cooker, 4 burners, stainless steel",
       "amazonUrl": "https://www.amazon.eg/dp/B096L7WZ9N",
       "status": "unavailable",
-      "lastUnavailableAt": "2026-11-28T01:05:52.994Z",
-      "lastCheckedAt": "2026-11-28T01:05:52.994Z"
+      "lastUnavailableAt": "2026-11-28T03:53:46.573Z",
+      "lastCheckedAt": "2026-11-28T03:53:46.573Z"
     },
     "cooker-global-55x55": {
       "history": [
@@ -1984,13 +2150,19 @@
           "priceEgp": 5300,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:47.076Z",
+          "priceEgp": 5300,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 5300,
       "baselineSetAt": "2026-11-27T16:00:31.981Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 5300,
-      "lastCheckedAt": "2026-11-28T01:05:53.112Z",
+      "lastCheckedAt": "2026-11-28T03:53:47.076Z",
       "id": "cooker-global-55x55",
       "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, black/stainless steel",
       "burners": 4,
@@ -2029,13 +2201,19 @@
           "priceEgp": 4899,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:48.617Z",
+          "priceEgp": 4899,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 4899,
       "baselineSetAt": "2026-11-27T16:00:33.193Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 4899,
-      "lastCheckedAt": "2026-11-28T01:05:54.163Z",
+      "lastCheckedAt": "2026-11-28T03:53:48.617Z",
       "id": "cooker-technochef-55x55",
       "name": "Techno Chef — freestanding gas cooker, 4 burners, 55x55 cm, stainless steel",
       "burners": 4,
@@ -2125,13 +2303,19 @@
           "priceEgp": 11665,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:50.880Z",
+          "priceEgp": 11665,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 11665,
       "baselineSetAt": "2026-11-27T16:00:34.311Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 11665,
-      "lastCheckedAt": "2026-11-28T01:05:55.255Z",
+      "lastCheckedAt": "2026-11-28T03:53:50.880Z",
       "id": "cooker-unionaire-eco-90x60",
       "name": "Unionaire Eco 90x60 — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -2170,13 +2354,19 @@
           "priceEgp": 5300,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:50.750Z",
+          "priceEgp": 5300,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 5300,
       "baselineSetAt": "2026-11-27T16:00:34.977Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 5300,
-      "lastCheckedAt": "2026-11-28T01:05:56.462Z",
+      "lastCheckedAt": "2026-11-28T03:53:50.750Z",
       "id": "cooker-global-55x55-silver",
       "name": "Global — freestanding gas cooker, 4 burners, 55x55 cm, silver, stainless steel top",
       "burners": 4,
@@ -2221,13 +2411,19 @@
           "priceEgp": 4990,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:58.059Z",
+          "priceEgp": 4990,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 4990,
       "baselineSetAt": "2026-11-27T16:00:36.247Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 4990,
-      "lastCheckedAt": "2026-11-28T01:06:10.283Z",
+      "lastCheckedAt": "2026-11-28T03:53:58.059Z",
       "id": "cooker-mastercook-102",
       "name": "Master Cook 102 — freestanding gas cooker, 4 burners, silver, full stainless steel",
       "burners": 4,
@@ -2502,13 +2698,19 @@
           "priceEgp": 7799,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:55.263Z",
+          "priceEgp": 7799,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 7799,
       "baselineSetAt": "2026-11-27T16:06:12.658Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 7799,
-      "lastCheckedAt": "2026-11-28T01:06:04.112Z",
+      "lastCheckedAt": "2026-11-28T03:53:55.263Z",
       "id": "cooker-fresh-rock-500016094",
       "name": "Fresh Rock 500016094 — freestanding gas cooker, 4 burners, 60x60 cm, stainless steel, auto ignition",
       "burners": 4,
@@ -2550,13 +2752,19 @@
           "priceEgp": 11900,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:37.152Z",
+          "priceEgp": 11900,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 11900,
       "baselineSetAt": "2026-11-27T17:12:22.301Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 11900,
-      "lastCheckedAt": "2026-11-27T21:54:21.548Z",
+      "lastCheckedAt": "2026-11-28T03:53:37.152Z",
       "id": "cooker-unionaire-super-steel-60x90",
       "name": "Unionaire Super Steel 60x90 — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -2595,13 +2803,19 @@
           "priceEgp": 10010,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:53.975Z",
+          "priceEgp": 10010,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 10010,
       "baselineSetAt": "2026-11-27T17:12:23.209Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 10010,
-      "lastCheckedAt": "2026-11-28T01:06:01.864Z",
+      "lastCheckedAt": "2026-11-28T03:53:53.975Z",
       "id": "cooker-mg-professional-80x60",
       "name": "MG Professional 80x60 — freestanding gas cooker, 5 burners",
       "burners": 5,
@@ -2640,13 +2854,19 @@
           "priceEgp": 5400,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:56.205Z",
+          "priceEgp": 5400,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 5400,
       "baselineSetAt": "2026-11-27T17:12:24.102Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 5400,
-      "lastCheckedAt": "2026-11-28T01:06:06.554Z",
+      "lastCheckedAt": "2026-11-28T03:53:56.205Z",
       "id": "cooker-world-55x55",
       "name": "World — freestanding gas cooker, 4 burners, 55x55 cm, stainless steel",
       "burners": 4,
@@ -2775,13 +2995,19 @@
           "priceEgp": 4999,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:56.177Z",
+          "priceEgp": 4999,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 4999,
       "baselineSetAt": "2026-11-27T17:12:25.609Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 4999,
-      "lastCheckedAt": "2026-11-28T01:06:05.755Z",
+      "lastCheckedAt": "2026-11-28T03:53:56.177Z",
       "id": "cooker-mastercook-101",
       "name": "Master Cook 101 — freestanding gas cooker, 4 burners, silver, full stainless steel",
       "burners": 4,
@@ -2820,13 +3046,19 @@
           "priceEgp": 14451,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:55.087Z",
+          "priceEgp": 14451,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 14451,
       "baselineSetAt": "2026-11-27T17:12:26.855Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 14451,
-      "lastCheckedAt": "2026-11-28T01:06:05.260Z",
+      "lastCheckedAt": "2026-11-28T03:53:55.087Z",
       "id": "cooker-longlife-golden-plus",
       "name": "LONGLIFE Golden Plus — freestanding gas cooker, 5 burners, 60x90 cm",
       "burners": 5,
@@ -2859,13 +3091,19 @@
           "priceEgp": 13400,
           "source": "brightdata",
           "lane": "brightdata"
+        },
+        {
+          "at": "2026-11-28T03:53:35.797Z",
+          "priceEgp": 13400,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 13400,
       "baselineSetAt": "2026-11-27T17:12:27.152Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 13400,
-      "lastCheckedAt": "2026-11-27T21:54:27.193Z",
+      "lastCheckedAt": "2026-11-28T03:53:35.797Z",
       "id": "cooker-tecnogas-5burner-60x80",
       "name": "Tecnogas — freestanding gas cooker, 5 burners, 60x80 cm, stainless steel",
       "burners": 5,
@@ -2949,13 +3187,19 @@
           "priceEgp": 11000,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:53:56.251Z",
+          "priceEgp": 11000,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 11000,
       "baselineSetAt": "2026-11-27T17:12:28.260Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 11000,
-      "lastCheckedAt": "2026-11-28T01:06:06.661Z",
+      "lastCheckedAt": "2026-11-28T03:53:56.251Z",
       "id": "cooker-unionaire-uni-gas-stainless",
       "name": "Unionaire Uni Gas Stainless Steel 5 Gas Burners Cooker, 60 x 90 cm, Silver and Black - C6090SS-AC-187-F",
       "burners": 5,
@@ -3033,13 +3277,19 @@
           "priceEgp": 17771,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:53:43.030Z",
+          "priceEgp": 17771,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 17771,
       "baselineSetAt": "2026-11-27T17:12:29.155Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 17771,
-      "lastCheckedAt": "2026-11-28T01:05:45.897Z",
+      "lastCheckedAt": "2026-11-28T03:53:43.030Z",
       "id": "cooker-fresh-rock-mirror-gas",
       "name": "Fresh Rock Mirror Gas Cooker, 90x60, 5 Burners, Mechanical,5 Burners, 60×90 cm, Full Safety, Oven Fan, Hydraulic Door, Black",
       "burners": 5,
@@ -3072,13 +3322,19 @@
           "priceEgp": 6199,
           "source": "rayobyte",
           "lane": "rayobyte"
+        },
+        {
+          "at": "2026-11-28T03:53:40.024Z",
+          "priceEgp": 6199,
+          "source": "brightdata",
+          "lane": "brightdata"
         }
       ],
       "baselineEgp": 6199,
       "baselineSetAt": "2026-11-27T17:12:29.437Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 6199,
-      "lastCheckedAt": "2026-11-27T21:54:32.105Z",
+      "lastCheckedAt": "2026-11-28T03:53:40.024Z",
       "id": "cooker-al-ahram-cooker-5",
       "name": "Al Ahram Cooker, 5 Burners, 80x60 cm, Full Stainless with Fan",
       "burners": 5,
@@ -3141,13 +3397,19 @@
           "priceEgp": 1218.77,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:28.709Z",
+          "priceEgp": 1499,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 1218.77,
       "baselineSetAt": "2026-11-27T21:54:42.416Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
-      "currentEgp": 1218.77,
-      "lastCheckedAt": "2026-11-27T21:54:42.416Z",
+      "currentEgp": 1499,
+      "lastCheckedAt": "2026-11-28T03:54:28.709Z",
       "id": "blender-mediatech-b08yy1nzft",
       "name": "MediaTech 5-in-1 Hand Blender Set, 700W Copper Motor, Stainless Steel Blades, 2 Speeds, 500ml Chopper, Whisk and Measuring Cup, MT-HB14, Black/Silver, 2-Year Warranty",
       "burners": null,
@@ -3222,13 +3484,19 @@
           "priceEgp": 3659,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:59.904Z",
+          "priceEgp": 3659,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 3627,
       "baselineSetAt": "2026-11-27T21:54:43.683Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 3659,
-      "lastCheckedAt": "2026-11-28T01:07:10.121Z",
+      "lastCheckedAt": "2026-11-28T03:54:59.904Z",
       "id": "blender-braun-b086hwcn75",
       "name": "Braun MultiQuick 5 Vario Hand Blender 1000 Watts, With 21 Speeds, accessory Chopper 500 ml, Whisk, Beaker 600 ml BPA-free – International Warranty – MQ5235 WH",
       "burners": null,
@@ -3249,13 +3517,19 @@
           "priceEgp": 1116.29,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:59.171Z",
+          "priceEgp": 1116.29,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1116.29,
       "baselineSetAt": "2026-11-27T21:54:45.193Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1116.29,
-      "lastCheckedAt": "2026-11-28T01:07:09.956Z",
+      "lastCheckedAt": "2026-11-28T03:54:59.171Z",
       "id": "blender-raf-b0hr214h5p",
       "name": "RAF Electric Hand Blender 4-in-1 800W Hand Blender with 600ml Chopper Bowl Whisk Beater Measuring Cup 600ml Multifunction Food Processor Black R.327",
       "burners": null,
@@ -3387,13 +3661,19 @@
           "priceEgp": 1530,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:30.054Z",
+          "priceEgp": 1530,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1530,
       "baselineSetAt": "2026-11-27T21:54:49.911Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1530,
-      "lastCheckedAt": "2026-11-27T21:54:49.911Z",
+      "lastCheckedAt": "2026-11-28T03:54:30.054Z",
       "id": "toy-smart-b0gf2mvxp1",
       "name": "SMART FIT ®- 3 Wheel Scooter for Kids Kick Scooter with Anti-Slip Deck Kids Tricycle 3 in 1 Toddler Balance Bike Scooter Ride On Toys (Blue) - 6222305608574",
       "burners": null,
@@ -3489,13 +3769,19 @@
           "priceEgp": 162,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:29.948Z",
+          "priceEgp": 187,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 162,
       "baselineSetAt": "2026-11-27T21:54:54.922Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
-      "currentEgp": 162,
-      "lastCheckedAt": "2026-11-27T21:54:54.922Z",
+      "currentEgp": 187,
+      "lastCheckedAt": "2026-11-28T03:54:29.948Z",
       "id": "frag-sugar-b0hhmtm8rm",
       "name": "Sugar Pink For Women Eau De Parfum 30ml",
       "burners": null,
@@ -3510,13 +3796,19 @@
           "priceEgp": 864.93,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:30.040Z",
+          "priceEgp": 1199,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 864.93,
       "baselineSetAt": "2026-11-27T21:54:57.003Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
-      "currentEgp": 864.93,
-      "lastCheckedAt": "2026-11-27T21:54:57.003Z",
+      "currentEgp": 1199,
+      "lastCheckedAt": "2026-11-28T03:54:30.040Z",
       "id": "bud-infinix-b0dm9f26qh",
       "name": "Infinix Buds Nc XE28 : Bluetooth Earbuds, Clear Calls & Sound with 4 Mics, ENC Noise Cancellation, Long Battery life 35 hours, Wireless earphone, IPX4 Water resistant, 1 Year Warranty",
       "burners": null,
@@ -3579,13 +3871,19 @@
           "priceEgp": 9299,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:30.420Z",
+          "priceEgp": 9299,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 9299,
       "baselineSetAt": "2026-11-27T21:54:59.127Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 9299,
-      "lastCheckedAt": "2026-11-27T21:54:59.127Z",
+      "lastCheckedAt": "2026-11-28T03:54:30.420Z",
       "id": "tv-grouhy-b0fh2rnhll",
       "name": "Grouhy 43 Inch Frameless FHD Smart LED TV With Built-in Receiver - GLD43SDV2",
       "burners": null,
@@ -3627,13 +3925,19 @@
           "priceEgp": 29000,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:55:00.793Z",
+          "priceEgp": 29000,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 27999,
       "baselineSetAt": "2026-11-27T21:54:59.765Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 29000,
-      "lastCheckedAt": "2026-11-28T01:07:13.194Z",
+      "lastCheckedAt": "2026-11-28T03:55:00.793Z",
       "id": "fridge-midea-b0hcm6gr3q",
       "name": "Midea Fridge 2D 505L Inverter Steel Gray MDRT689MMN46DO No Frost, Inverter Compressora Super Freeze, Active Fresh, Steel Gray",
       "burners": null,
@@ -3780,13 +4084,19 @@
           "priceEgp": 481.78,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:32.073Z",
+          "priceEgp": 481.78,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 481.78,
       "baselineSetAt": "2026-11-27T21:55:04.053Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 481.78,
-      "lastCheckedAt": "2026-11-27T21:55:04.053Z",
+      "lastCheckedAt": "2026-11-28T03:54:32.073Z",
       "id": "frag-milestone-b0cfwm314t",
       "name": "Milestone perfumes Enjoy For Women Eau De Parfum 85ml",
       "burners": null,
@@ -3807,13 +4117,19 @@
           "priceEgp": 1199,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:55:01.154Z",
+          "priceEgp": 1199,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1199,
       "baselineSetAt": "2026-11-27T21:55:04.061Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1199,
-      "lastCheckedAt": "2026-11-28T01:07:15.059Z",
+      "lastCheckedAt": "2026-11-28T03:55:01.154Z",
       "id": "frag-hayaati-b0cbgltcj3",
       "name": "Hayaati Al Maleky | Eau De Parfum 100ml | Maison Alhambra",
       "burners": null,
@@ -3834,13 +4150,19 @@
           "priceEgp": 175.7,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:55:01.230Z",
+          "priceEgp": 175.7,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 175.7,
       "baselineSetAt": "2026-11-27T21:55:04.364Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 175.7,
-      "lastCheckedAt": "2026-11-28T01:07:15.270Z",
+      "lastCheckedAt": "2026-11-28T03:55:01.230Z",
       "id": "frag-tobacco-b0hhmmzvfw",
       "name": "Tobacco For Men Eau De Parfum 30ml",
       "burners": null,
@@ -3876,13 +4198,19 @@
           "priceEgp": 922.69,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:32.470Z",
+          "priceEgp": 922.69,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 922.69,
       "baselineSetAt": "2026-11-27T21:55:05.816Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 922.69,
-      "lastCheckedAt": "2026-11-27T21:55:05.816Z",
+      "lastCheckedAt": "2026-11-28T03:54:32.470Z",
       "id": "toy-coolbaby-b0bdsfr4j3",
       "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
       "burners": null,
@@ -3897,13 +4225,19 @@
           "priceEgp": 946.47,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:32.342Z",
+          "priceEgp": 946.47,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 946.47,
       "baselineSetAt": "2026-11-27T21:55:06.656Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 946.47,
-      "lastCheckedAt": "2026-11-27T21:55:06.656Z",
+      "lastCheckedAt": "2026-11-28T03:54:32.342Z",
       "id": "toy-kids-b0fmfjfp2t",
       "name": "Kids Scooter with 3 LED Light Up Wheels – Adjustable Handlebar, Non-Slip Base – Suitable for Indoor and Outdoor Play, Ideal Gift for Boys and Girls Ages 3-12",
       "burners": null,
@@ -3939,13 +4273,19 @@
           "priceEgp": 598,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:32.795Z",
+          "priceEgp": 598,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 598,
       "baselineSetAt": "2026-11-27T21:55:07.211Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 598,
-      "lastCheckedAt": "2026-11-27T21:55:07.211Z",
+      "lastCheckedAt": "2026-11-28T03:54:32.795Z",
       "id": "toy-happy-b0dlgh1qht",
       "name": "HAPPY KIDDO Scooters for Kids Toddler Scooter - Aluminum 3 Wheel Glider w/Kick n Go, Lean 2 Turn Wheels, Step 4 Brake, Toddlers Training Three Wheeled Kid Ride on Toys Best for Boys & Girls - BLUE",
       "burners": null,
@@ -3966,13 +4306,19 @@
           "priceEgp": 1569.8,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:55:01.771Z",
+          "priceEgp": 1569.8,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1569.8,
       "baselineSetAt": "2026-11-27T21:55:07.540Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1569.8,
-      "lastCheckedAt": "2026-11-28T01:07:16.120Z",
+      "lastCheckedAt": "2026-11-28T03:55:01.771Z",
       "id": "bag-ah-b084lbmkmt",
       "name": "ah arctic hunter Backpack 15.6 Inch Laptop Bag Water-Resistant Slim Business Backpack for Office Travel School Smart Bag with USB Port for Men and Women, Black",
       "burners": null,
@@ -4071,13 +4417,19 @@
           "priceEgp": 2188,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:34.074Z",
+          "priceEgp": 2188,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 2188,
       "baselineSetAt": "2026-11-28T01:06:14.392Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2188,
-      "lastCheckedAt": "2026-11-28T01:06:14.392Z",
+      "lastCheckedAt": "2026-11-28T03:54:34.074Z",
       "id": "blender-sokany-b0h21q16vl",
       "name": "SOKANY SK-02042 Hand Blender Set, 1500W, Whisk, Chopper and Slicing Discs",
       "burners": null,
@@ -4155,13 +4507,19 @@
           "priceEgp": 827.9,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:34.295Z",
+          "priceEgp": 827.9,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 827.9,
       "baselineSetAt": "2026-11-28T01:06:17.082Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 827.9,
-      "lastCheckedAt": "2026-11-28T01:06:17.082Z",
+      "lastCheckedAt": "2026-11-28T03:54:34.295Z",
       "id": "bag-bunny-b0hgg5tc7y",
       "name": "Bunny Girls School Backpack Water-Resistant Lightweight Bookbag with Detachable Small Pouch, black (46x31x16 cm)476-black",
       "burners": null,
@@ -4197,13 +4555,19 @@
           "priceEgp": 2685,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:35.092Z",
+          "priceEgp": 2685,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 2685,
       "baselineSetAt": "2026-11-28T01:06:18.407Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2685,
-      "lastCheckedAt": "2026-11-28T01:06:18.407Z",
+      "lastCheckedAt": "2026-11-28T03:54:35.092Z",
       "id": "toy-fast-b07dg3mf8f",
       "name": "Fast 88 Kids/Adult Scooter With 3 Seconds Easy-Folding System, 220Lb Folding Adjustable Scooter With Disc Brake And 200Mm Large Wheels (Multi Color)",
       "burners": null,
@@ -4239,13 +4603,19 @@
           "priceEgp": 2500,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:35.309Z",
+          "priceEgp": 2500,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 2500,
       "baselineSetAt": "2026-11-28T01:06:19.062Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2500,
-      "lastCheckedAt": "2026-11-28T01:06:19.062Z",
+      "lastCheckedAt": "2026-11-28T03:54:35.309Z",
       "id": "frag-dunhill-b071d4n4mm",
       "name": "Dunhill london icon racing green perfume for men - eau de parfum, 100 ml",
       "burners": null,
@@ -4281,13 +4651,19 @@
           "priceEgp": 219.26,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:35.385Z",
+          "priceEgp": 219.26,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 219.26,
       "baselineSetAt": "2026-11-28T01:06:20.610Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 219.26,
-      "lastCheckedAt": "2026-11-28T01:06:20.610Z",
+      "lastCheckedAt": "2026-11-28T03:54:35.385Z",
       "id": "frag-my-b0f4pk59mp",
       "name": "My Way - Perfume, Ego, Eau De Parfum For Men, Long Lasting Perfume Spray, 60ML",
       "burners": null,
@@ -4302,13 +4678,19 @@
           "priceEgp": 749,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:35.828Z",
+          "priceEgp": 749,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 749,
       "baselineSetAt": "2026-11-28T01:06:21.590Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 749,
-      "lastCheckedAt": "2026-11-28T01:06:21.590Z",
+      "lastCheckedAt": "2026-11-28T03:54:35.828Z",
       "id": "frag-karen-b01lmncbri",
       "name": "Karen Low Code 37 Perfume for women 100ml eau de parfum",
       "burners": null,
@@ -4374,13 +4756,19 @@
           "priceEgp": 165,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:36.741Z",
+          "priceEgp": 165,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 165,
       "baselineSetAt": "2026-11-28T01:06:23.123Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 165,
-      "lastCheckedAt": "2026-11-28T01:06:23.123Z",
+      "lastCheckedAt": "2026-11-28T03:54:36.741Z",
       "id": "frag-al-b0hhmnnc7c",
       "name": "Al Dirgham Men Eau De Parfum 30ml",
       "burners": null,
@@ -4395,13 +4783,19 @@
           "priceEgp": 187.5,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:37.069Z",
+          "priceEgp": 182.5,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 187.5,
       "baselineSetAt": "2026-11-28T01:06:23.436Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
-      "currentEgp": 187.5,
-      "lastCheckedAt": "2026-11-28T01:06:23.436Z",
+      "currentEgp": 182.5,
+      "lastCheckedAt": "2026-11-28T03:54:37.069Z",
       "id": "frag-maya-b0hhmvygvm",
       "name": "Maya Intense For Women Eau De Parfum 30ml",
       "burners": null,
@@ -4437,13 +4831,19 @@
           "priceEgp": 719.1,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:37.048Z",
+          "priceEgp": 719.1,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 719.1,
       "baselineSetAt": "2026-11-28T01:06:25.261Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 719.1,
-      "lastCheckedAt": "2026-11-28T01:06:25.261Z",
+      "lastCheckedAt": "2026-11-28T03:54:37.048Z",
       "id": "cloth-women-s-b0hlzkm8b1",
       "name": "Women's Cotton Long Dress – Comfortable for Daily and Outdoor Use with Breathable & Moisture Wicking",
       "burners": null,
@@ -4479,13 +4879,19 @@
           "priceEgp": 290,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:37.889Z",
+          "priceEgp": 290,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 290,
       "baselineSetAt": "2026-11-28T01:06:26.217Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 290,
-      "lastCheckedAt": "2026-11-28T01:06:26.217Z",
+      "lastCheckedAt": "2026-11-28T03:54:37.889Z",
       "id": "bud-wireless-b0hqkgz8xz",
       "name": "Wireless Bluetooth Earbuds Pro 2 + Protective Case, IPX5 Waterproof Earbuds, Touch Control, HD Mic for Calls, Stereo Sound, Compatible with All Devices - White",
       "burners": null,
@@ -4500,13 +4906,19 @@
           "priceEgp": 680,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:37.936Z",
+          "priceEgp": 680,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 680,
       "baselineSetAt": "2026-11-28T01:06:26.666Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 680,
-      "lastCheckedAt": "2026-11-28T01:06:26.666Z",
+      "lastCheckedAt": "2026-11-28T03:54:37.936Z",
       "id": "bud-spkexa-b0hbf78v1v",
       "name": "Spkexa A9 Pro Wireless Earbuds with ANC & ENC, Smart Touch Display Charging Case, Bluetooth 5.4, HiFi Stereo Sound, Touch Control, USB-C, Black",
       "burners": null,
@@ -4521,13 +4933,19 @@
           "priceEgp": 5999,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:38.221Z",
+          "priceEgp": 5999,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 5999,
       "baselineSetAt": "2026-11-28T01:06:26.964Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 5999,
-      "lastCheckedAt": "2026-11-28T01:06:26.964Z",
+      "lastCheckedAt": "2026-11-28T03:54:38.221Z",
       "id": "tv-haier-b0h68jt4hk",
       "name": "Haier 32 Inch HD LED TV with Built-in Receiver - H32K70G Black",
       "burners": null,
@@ -4551,13 +4969,19 @@
           "priceEgp": 9349,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:38.427Z",
+          "priceEgp": 9349,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 9349,
       "baselineSetAt": "2026-11-28T01:06:27.487Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 9349,
-      "lastCheckedAt": "2026-11-28T01:06:27.487Z",
+      "lastCheckedAt": "2026-11-28T03:54:38.427Z",
       "id": "tv-arion-b0gdk9lh18",
       "name": "Arion 43-Inch Full HD Smart Android TV, A+ Grade Panel, Frameless Design, Wi-Fi, HDMI &amp; USB Connectivity – AR-43 T4S",
       "burners": null,
@@ -4707,13 +5131,19 @@
           "priceEgp": 1699.38,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:39.935Z",
+          "priceEgp": 1699.38,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1699.38,
       "baselineSetAt": "2026-11-28T01:06:31.277Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1699.38,
-      "lastCheckedAt": "2026-11-28T01:06:31.277Z",
+      "lastCheckedAt": "2026-11-28T03:54:39.935Z",
       "id": "toy-3-b0hkm785w8",
       "name": "3 in 1 Kids Scooter and Kids Bike with Seat and Pedals, Convertible Balance Bike, Height Adjustable with Cup Holder - Red",
       "burners": null,
@@ -4749,13 +5179,19 @@
           "priceEgp": 1763.99,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:40.489Z",
+          "priceEgp": 1763.99,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 1763.99,
       "baselineSetAt": "2026-11-28T01:06:31.649Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1763.99,
-      "lastCheckedAt": "2026-11-28T01:06:31.649Z",
+      "lastCheckedAt": "2026-11-28T03:54:40.489Z",
       "id": "toy-scooter-b07yf99v5j",
       "name": "Scooter 2-4 Years Old Boys & Girls Three-Wheeled Five-in-one Children Scooter Kids Slide Car Buggy Toy Liftable Bike Thicken Widen Toddler Tool with Backrest 57x16.5cm for Children",
       "burners": null,
@@ -4770,13 +5206,19 @@
           "priceEgp": 142,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:40.633Z",
+          "priceEgp": 142,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 142,
       "baselineSetAt": "2026-11-28T01:06:32.400Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 142,
-      "lastCheckedAt": "2026-11-28T01:06:32.400Z",
+      "lastCheckedAt": "2026-11-28T03:54:40.633Z",
       "id": "shave-pharaonic-b0cxklgdl9",
       "name": "Pharaonic Shaver WS-T99",
       "burners": null,
@@ -4812,13 +5254,19 @@
           "priceEgp": 1376.49,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:41.249Z",
+          "priceEgp": 1450,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1376.49,
       "baselineSetAt": "2026-11-28T01:06:33.082Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
-      "currentEgp": 1376.49,
-      "lastCheckedAt": "2026-11-28T01:06:33.082Z",
+      "currentEgp": 1450,
+      "lastCheckedAt": "2026-11-28T03:54:41.249Z",
       "id": "stroll-ride-on-b0gvvs9rbj",
       "name": "Ride-On Push Car with Parent Handle – 3-in-1 Toddler Push Car – Safe Guardrail, Steering Wheel with Music – Max Load 50kg (Blue)",
       "burners": null,
@@ -4896,13 +5344,19 @@
           "priceEgp": 1330,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:41.932Z",
+          "priceEgp": 1330,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 1330,
       "baselineSetAt": "2026-11-28T01:06:34.473Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1330,
-      "lastCheckedAt": "2026-11-28T01:06:34.473Z",
+      "lastCheckedAt": "2026-11-28T03:54:41.932Z",
       "id": "stroll-next-b0gf6rnlm5",
       "name": "Next Store Grand Plus Stroller, Ride-on Car for 1-7 Year Old Baby for Kids (Grey)",
       "burners": null,
@@ -5001,13 +5455,19 @@
           "priceEgp": 3545.17,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:42.738Z",
+          "priceEgp": 3545.17,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 3545.17,
       "baselineSetAt": "2026-11-28T01:06:35.787Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 3545.17,
-      "lastCheckedAt": "2026-11-28T01:06:35.787Z",
+      "lastCheckedAt": "2026-11-28T03:54:42.738Z",
       "id": "stroll-baby-b0dmgnd8gr",
       "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight five belt point",
       "burners": null,
@@ -5022,13 +5482,19 @@
           "priceEgp": 2020,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:43.333Z",
+          "priceEgp": 2020,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 2020,
       "baselineSetAt": "2026-11-28T01:06:36.152Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2020,
-      "lastCheckedAt": "2026-11-28T01:06:36.152Z",
+      "lastCheckedAt": "2026-11-28T03:54:43.333Z",
       "id": "shave-philips-b0c2j8dqc1",
       "name": "PHILIPS OneBlade Trimmer and Scraper with 3 Combs, Waterproof, Bivolt - QP2724/10",
       "burners": null,
@@ -5052,13 +5518,19 @@
           "priceEgp": 201,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:43.214Z",
+          "priceEgp": 201,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 201,
       "baselineSetAt": "2026-11-28T01:06:37.024Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 201,
-      "lastCheckedAt": "2026-11-28T01:06:37.024Z",
+      "lastCheckedAt": "2026-11-28T03:54:43.214Z",
       "id": "toy-bouncing-b091d8l9yz",
       "name": "Bouncing Horse Multicolour (3 Years and Above)",
       "burners": null,
@@ -5073,13 +5545,19 @@
           "priceEgp": 810,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:43.747Z",
+          "priceEgp": 810,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 810,
       "baselineSetAt": "2026-11-28T01:06:37.534Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 810,
-      "lastCheckedAt": "2026-11-28T01:06:37.534Z",
+      "lastCheckedAt": "2026-11-28T03:54:43.747Z",
       "id": "bud-anker-b0dq8tzlby",
       "name": "Anker Soundcore R50i Black True Wireless (TWS) Earbuds 10mm Drivers with Big Bass, Bluetooth 5.3, 30H Playtime, IPX5-Water Resistant, AI Clear Calls with 2 Mics, Black, 18 Months",
       "burners": null,
@@ -5094,13 +5572,19 @@
           "priceEgp": 30.05,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:43.931Z",
+          "priceEgp": 30.05,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 30.05,
       "baselineSetAt": "2026-11-28T01:06:37.730Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 30.05,
-      "lastCheckedAt": "2026-11-28T01:06:37.730Z",
+      "lastCheckedAt": "2026-11-28T03:54:43.931Z",
       "id": "toy-other-b091gwb3mk",
       "name": "Other Generic Drawing Toys Large Magic Color Scratch Note book Paper",
       "burners": null,
@@ -5115,13 +5599,19 @@
           "priceEgp": 16164.46,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:43.896Z",
+          "priceEgp": 16164.46,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 16164.46,
       "baselineSetAt": "2026-11-28T01:06:38.374Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 16164.46,
-      "lastCheckedAt": "2026-11-28T01:06:38.374Z",
+      "lastCheckedAt": "2026-11-28T03:54:43.896Z",
       "id": "fridge-kiriazi-b093g3mnlw",
       "name": "Kiriazi K 330/1 Refrigerator, 12 Feet - White",
       "burners": null,
@@ -5177,8 +5667,8 @@
       "name": "Fogg Scent Oud For Men, Eau De Parfum - 50 Ml",
       "amazonUrl": "https://www.amazon.eg/dp/B0BHRFXFVK",
       "status": "unavailable",
-      "lastUnavailableAt": "2026-11-28T01:06:39.491Z",
-      "lastCheckedAt": "2026-11-28T01:06:39.491Z"
+      "lastUnavailableAt": "2026-11-28T03:54:44.715Z",
+      "lastCheckedAt": "2026-11-28T03:54:44.715Z"
     },
     "stroll-lightweight-b0f8j8cnyk": {
       "history": [
@@ -5187,13 +5677,19 @@
           "priceEgp": 1670.1,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:45.110Z",
+          "priceEgp": 1670.1,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1670.1,
       "baselineSetAt": "2026-11-28T01:06:39.763Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1670.1,
-      "lastCheckedAt": "2026-11-28T01:06:39.763Z",
+      "lastCheckedAt": "2026-11-28T03:54:45.110Z",
       "id": "stroll-lightweight-b0f8j8cnyk",
       "name": "Lightweight Baby Stroller, Folding Buggy with Sunshade (Brown + Pad + Sunshade)",
       "burners": null,
@@ -5271,13 +5767,19 @@
           "priceEgp": 1800,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:46.148Z",
+          "priceEgp": 1800,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 1800,
       "baselineSetAt": "2026-11-28T01:06:41.490Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1800,
-      "lastCheckedAt": "2026-11-28T01:06:41.490Z",
+      "lastCheckedAt": "2026-11-28T03:54:46.148Z",
       "id": "blend-dsp-b0dhd6qn6h",
       "name": "dsp Hand Blender 5-in-1 Blender Set - 800W Full Copper Motor, Turbo Function, Variable Speed, Stainless Steel Body &amp; Blades, KM1153 (Black)",
       "burners": null,
@@ -5406,13 +5908,19 @@
           "priceEgp": 22899,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:46.963Z",
+          "priceEgp": 22899,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 22899,
       "baselineSetAt": "2026-11-28T01:06:43.942Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 22899,
-      "lastCheckedAt": "2026-11-28T01:06:43.942Z",
+      "lastCheckedAt": "2026-11-28T03:54:46.963Z",
       "id": "tv-haier-b0h8dldrzm",
       "name": "Haier 55 Inch 4K UHD QLED Smart Google TV with Built-in Receiver - DLG 120Hz | MEMC/VRR/ALLM | HDR10/HDR10+ | HDMI 2.1 | Chromecast | 2GB+32GB | BT 5.1 | Wi-Fi | 55H6GUX",
       "burners": null,
@@ -5426,8 +5934,8 @@
       "name": "Maa Althahab Sweetie N164 Olympia Gold Water Eau de Parfum for Women 50 ml",
       "amazonUrl": "https://www.amazon.eg/dp/B0CFWK32DK",
       "status": "unavailable",
-      "lastUnavailableAt": "2026-11-28T01:06:44.046Z",
-      "lastCheckedAt": "2026-11-28T01:06:44.046Z"
+      "lastUnavailableAt": "2026-11-28T03:54:46.923Z",
+      "lastCheckedAt": "2026-11-28T03:54:46.923Z"
     },
     "stroll-g-b0d58q15w3": {
       "history": [
@@ -5457,13 +5965,19 @@
           "priceEgp": 420,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:47.358Z",
+          "priceEgp": 420,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 420,
       "baselineSetAt": "2026-11-28T01:06:45.089Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 420,
-      "lastCheckedAt": "2026-11-28T01:06:45.089Z",
+      "lastCheckedAt": "2026-11-28T03:54:47.358Z",
       "id": "bud-wireless-b0hkw9w197",
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "burners": null,
@@ -5478,13 +5992,19 @@
           "priceEgp": 2157.01,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:47.513Z",
+          "priceEgp": 2157.01,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 2157.01,
       "baselineSetAt": "2026-11-28T01:06:45.151Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2157.01,
-      "lastCheckedAt": "2026-11-28T01:06:45.151Z",
+      "lastCheckedAt": "2026-11-28T03:54:47.513Z",
       "id": "stroll-happy-b0djkhblsc",
       "name": "HAPPY KIDDO Baby crutch stroller",
       "burners": null,
@@ -5499,13 +6019,19 @@
           "priceEgp": 59699,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:48.081Z",
+          "priceEgp": 59699,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 59699,
       "baselineSetAt": "2026-11-28T01:06:45.925Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 59699,
-      "lastCheckedAt": "2026-11-28T01:06:45.925Z",
+      "lastCheckedAt": "2026-11-28T03:54:48.081Z",
       "id": "tv-xiaomi-b0f63q517w",
       "name": "Xiaomi TV A Pro 75&quot; 2026 | Google TV | 4K QLED Display | Dolby Audio, DTS-X, And DTS Virtual:X | Premium Metal Finish| 360° Bluetooth Remote Control",
       "burners": null,
@@ -5541,13 +6067,19 @@
           "priceEgp": 7617.06,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:48.218Z",
+          "priceEgp": 7617.06,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 7617.06,
       "baselineSetAt": "2026-11-28T01:06:46.401Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 7617.06,
-      "lastCheckedAt": "2026-11-28T01:06:46.401Z",
+      "lastCheckedAt": "2026-11-28T03:54:48.218Z",
       "id": "stroll-fantastic-kids-toys-b0cyxkxh8q",
       "name": "Fantastic-Kids-Toys 4-in-1 Multifunctional Foldable Lightweight Baby Stroller 2-Way Pushchair Seat for Newborn 0-3 Years Old",
       "burners": null,
@@ -5571,13 +6103,19 @@
           "priceEgp": 4654.93,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:48.831Z",
+          "priceEgp": 4654.93,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 4654.93,
       "baselineSetAt": "2026-11-28T01:06:47.797Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 4654.93,
-      "lastCheckedAt": "2026-11-28T01:06:47.797Z",
+      "lastCheckedAt": "2026-11-28T03:54:48.831Z",
       "id": "stroll-g-b0d9ttgltr",
       "name": "G Baby (4B) The Multi-functional 2 In 1 Baby Stroller High Landscape Folding Light Weight Portable Travel Pram Kids Trolley Suitable 4 Seasons[BLACK]",
       "burners": null,
@@ -5592,13 +6130,19 @@
           "priceEgp": 188.97,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:49.271Z",
+          "priceEgp": 188.97,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 188.97,
       "baselineSetAt": "2026-11-28T01:06:47.811Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 188.97,
-      "lastCheckedAt": "2026-11-28T01:06:47.811Z",
+      "lastCheckedAt": "2026-11-28T03:54:49.271Z",
       "id": "frag-my-b09233s58v",
       "name": "My Way Romance For Women 45ml - Eau de Toilette",
       "burners": null,
@@ -5655,13 +6199,19 @@
           "priceEgp": 870.53,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:49.411Z",
+          "priceEgp": 870.53,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 870.53,
       "baselineSetAt": "2026-11-28T01:06:49.001Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 870.53,
-      "lastCheckedAt": "2026-11-28T01:06:49.001Z",
+      "lastCheckedAt": "2026-11-28T03:54:49.411Z",
       "id": "stroll-ride-b0g8rf36c6",
       "name": "Ride on Car for Kids, Mercedes, with Music Storage, Ages 1-7 Years (Red)",
       "burners": null,
@@ -5718,13 +6268,19 @@
           "priceEgp": 1236.33,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:50.051Z",
+          "priceEgp": 1969,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1236.33,
       "baselineSetAt": "2026-11-28T01:06:50.191Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
-      "currentEgp": 1236.33,
-      "lastCheckedAt": "2026-11-28T01:06:50.191Z",
+      "currentEgp": 1969,
+      "lastCheckedAt": "2026-11-28T03:54:50.051Z",
       "id": "frag-jaguar-b000cnkjsi",
       "name": "Jaguar Classic Blue 100Ml Edt",
       "burners": null,
@@ -5802,13 +6358,19 @@
           "priceEgp": 750,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:51.090Z",
+          "priceEgp": 750,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 750,
       "baselineSetAt": "2026-11-28T01:06:52.064Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 750,
-      "lastCheckedAt": "2026-11-28T01:06:52.064Z",
+      "lastCheckedAt": "2026-11-28T03:54:51.090Z",
       "id": "stroll-kids-b0ghbjqly6",
       "name": "Kids Ride On Car - Arabic Kids (2-6 Years) - Red",
       "burners": null,
@@ -5864,8 +6426,8 @@
       "name": "Si Red Parfum for Women 30 ml",
       "amazonUrl": "https://www.amazon.eg/dp/B0GCFW8CCH",
       "status": "unavailable",
-      "lastUnavailableAt": "2026-11-28T01:06:53.224Z",
-      "lastCheckedAt": "2026-11-28T01:06:53.224Z"
+      "lastUnavailableAt": "2026-11-28T03:54:51.445Z",
+      "lastCheckedAt": "2026-11-28T03:54:51.445Z"
     },
     "toy-generic-b0g53p6n74": {
       "history": [
@@ -5895,13 +6457,19 @@
           "priceEgp": 773.95,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:52.152Z",
+          "priceEgp": 773.95,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 773.95,
       "baselineSetAt": "2026-11-28T01:06:53.570Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 773.95,
-      "lastCheckedAt": "2026-11-28T01:06:53.570Z",
+      "lastCheckedAt": "2026-11-28T03:54:52.152Z",
       "id": "frag-lattafa-b01exk6jpm",
       "name": "Lattafa Raghba Gift Set Fragrances",
       "burners": null,
@@ -5916,13 +6484,19 @@
           "priceEgp": 149.95,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:52.182Z",
+          "priceEgp": 149.95,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 149.95,
       "baselineSetAt": "2026-11-28T01:06:54.678Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 149.95,
-      "lastCheckedAt": "2026-11-28T01:06:54.678Z",
+      "lastCheckedAt": "2026-11-28T03:54:52.182Z",
       "id": "frag-kesma-b0fpg8j269",
       "name": "Kesma &amp; Chabrawichi Lavender EDC With Stronger Strength - 100ML",
       "burners": null,
@@ -5936,8 +6510,8 @@
       "name": "Maa Althahab Maa Althahab Fruity N166 Very Sexy Now Eau de Parfum for Women 50 ml",
       "amazonUrl": "https://www.amazon.eg/dp/B0CFWK32DB",
       "status": "unavailable",
-      "lastUnavailableAt": "2026-11-28T01:06:54.854Z",
-      "lastCheckedAt": "2026-11-28T01:06:54.854Z"
+      "lastUnavailableAt": "2026-11-28T03:54:52.043Z",
+      "lastCheckedAt": "2026-11-28T03:54:52.043Z"
     },
     "stroll-teknum-b09b44ty3j": {
       "history": [
@@ -5946,13 +6520,19 @@
           "priceEgp": 4028,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:52.216Z",
+          "priceEgp": 4028,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 4028,
       "baselineSetAt": "2026-11-28T01:06:55.316Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 4028,
-      "lastCheckedAt": "2026-11-28T01:06:55.316Z",
+      "lastCheckedAt": "2026-11-28T03:54:52.216Z",
       "id": "stroll-teknum-b09b44ty3j",
       "name": "Teknum Explorer Travel Stroller-Grey",
       "burners": null,
@@ -5973,13 +6553,15 @@
       "baselineSetAt": "2026-11-28T01:06:55.968Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 93.45,
-      "lastCheckedAt": "2026-11-28T01:06:55.968Z",
+      "lastCheckedAt": "2026-11-28T03:54:52.549Z",
       "id": "toy-ghazal-b0g8qh8s9t",
       "name": "GHAZAL light-up flying saucer ball toy.Random Color Selection Based on Stock",
       "burners": null,
       "type": "toy",
       "categoryId": "toys",
-      "amazonUrl": "https://www.amazon.eg/dp/B0G8QH8S9T"
+      "amazonUrl": "https://www.amazon.eg/dp/B0G8QH8S9T",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:54:52.549Z"
     },
     "stroll-kiddlou-b0cj8frdds": {
       "history": [
@@ -6009,13 +6591,19 @@
           "priceEgp": 2140.8,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:53.401Z",
+          "priceEgp": 2140.8,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 2140.8,
       "baselineSetAt": "2026-11-28T01:06:56.958Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2140.8,
-      "lastCheckedAt": "2026-11-28T01:06:56.958Z",
+      "lastCheckedAt": "2026-11-28T03:54:53.401Z",
       "id": "stroll-g-b0cmxzffk1",
       "name": "G baby stroller_grey",
       "burners": null,
@@ -6051,13 +6639,19 @@
           "priceEgp": 1440,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:53.493Z",
+          "priceEgp": 1440,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 1440,
       "baselineSetAt": "2026-11-28T01:06:57.859Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1440,
-      "lastCheckedAt": "2026-11-28T01:06:57.859Z",
+      "lastCheckedAt": "2026-11-28T03:54:53.493Z",
       "id": "blend-acasia-b0hcw9psst",
       "name": "Acasia Hand Blender 1200 Watt Multi Use 5 in 1 with Kibbeh Stainless Whisk and Graduated Cup - Black/Stainless",
       "burners": null,
@@ -6072,13 +6666,19 @@
           "priceEgp": 5265.91,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:54.212Z",
+          "priceEgp": 5265.91,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 5265.91,
       "baselineSetAt": "2026-11-28T01:06:58.162Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 5265.91,
-      "lastCheckedAt": "2026-11-28T01:06:58.162Z",
+      "lastCheckedAt": "2026-11-28T03:54:54.212Z",
       "id": "stroll-happy-b0dlj554w5",
       "name": "HAPPY KIDDO Kidilo K10G Baby Stroller K10G | Convertible Stroller | Comfortably Foldable, with 5 Point Safety Belts | Army Green |",
       "burners": null,
@@ -6156,13 +6756,19 @@
           "priceEgp": 8856.46,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:54.636Z",
+          "priceEgp": 8856.46,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 8856.46,
       "baselineSetAt": "2026-11-28T01:07:00.463Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 8856.46,
-      "lastCheckedAt": "2026-11-28T01:07:00.463Z",
+      "lastCheckedAt": "2026-11-28T03:54:54.636Z",
       "id": "fridge--b0hjpbwhdr",
       "name": "ثلاجة صغيرة ، تبريد مباشر 29 لتر- وجهه زجاجي - تصميم معدني مدمج، كفاءة الطاقة 55 واط، مثالية للمنزل/المكتب/المسكن - غرفه النوم",
       "burners": null,
@@ -6312,13 +6918,19 @@
           "priceEgp": 21999,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:56.210Z",
+          "priceEgp": 21999,
+          "source": "worker",
+          "lane": "worker"
         }
       ],
       "baselineEgp": 21999,
       "baselineSetAt": "2026-11-28T01:07:03.991Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 21999,
-      "lastCheckedAt": "2026-11-28T01:07:03.991Z",
+      "lastCheckedAt": "2026-11-28T03:54:56.210Z",
       "id": "fridge-haier-b0d1y47d9s",
       "name": "Haier 2-Door Refrigerator, With Chiller Zone system, Fresh Box, Deo Technology Filter, TWIN-Inverter 357 Liter - Black Metal Color, HRF-380TMBM (Black)",
       "burners": null,
@@ -6396,13 +7008,19 @@
           "priceEgp": 1497.49,
           "source": "worker",
           "lane": "worker"
+        },
+        {
+          "at": "2026-11-28T03:54:57.128Z",
+          "priceEgp": 1497.49,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 1497.49,
       "baselineSetAt": "2026-11-28T01:07:05.833Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 1497.49,
-      "lastCheckedAt": "2026-11-28T01:07:05.833Z",
+      "lastCheckedAt": "2026-11-28T03:54:57.128Z",
       "id": "shave-philips-b07c1cl1xm",
       "name": "Philips Series 3000 Corded Hair Clipper with 13 Length Settings and Stainless Steel Blades – HC3505/15",
       "burners": null,
@@ -6417,13 +7035,19 @@
           "priceEgp": 2899,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:57.085Z",
+          "priceEgp": 2899,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 2899,
       "baselineSetAt": "2026-11-28T01:07:06.259Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2899,
-      "lastCheckedAt": "2026-11-28T01:07:06.259Z",
+      "lastCheckedAt": "2026-11-28T03:54:57.085Z",
       "id": "shave-philips-b0cztwy2sw",
       "name": "Philips OneBlade Gen Z Beard and Body Trimmer and Styler | Ideal for the 1st finish | Designed for skin comfort, no cuts and nicks, dual protection technology | Prone to acne, beard",
       "burners": null,
@@ -6438,13 +7062,19 @@
           "priceEgp": 2824.92,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:57.244Z",
+          "priceEgp": 2824.92,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 2824.92,
       "baselineSetAt": "2026-11-28T01:07:07.184Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2824.92,
-      "lastCheckedAt": "2026-11-28T01:07:07.184Z",
+      "lastCheckedAt": "2026-11-28T03:54:57.244Z",
       "id": "stroll-bambio-b0cn9r6s6y",
       "name": "BamBio baby stroller from Newborn to toddler_NavyBlue",
       "burners": null,
@@ -6501,13 +7131,19 @@
           "priceEgp": 299,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:58.276Z",
+          "priceEgp": 299,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 299,
       "baselineSetAt": "2026-11-28T01:07:07.712Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 299,
-      "lastCheckedAt": "2026-11-28T01:07:07.712Z",
+      "lastCheckedAt": "2026-11-28T03:54:58.276Z",
       "id": "shave-sokany-b0cqywcm5r",
       "name": "Sokany SK-9942 3-In-1 Professional Hair Clipper",
       "burners": null,
@@ -6522,13 +7158,19 @@
           "priceEgp": 2597.15,
           "source": "direct",
           "lane": "direct"
+        },
+        {
+          "at": "2026-11-28T03:54:58.473Z",
+          "priceEgp": 2597.15,
+          "source": "direct",
+          "lane": "direct"
         }
       ],
       "baselineEgp": 2597.15,
       "baselineSetAt": "2026-11-28T01:07:07.838Z",
       "baselineSetFrom": "first-pull-actual-selling-price",
       "currentEgp": 2597.15,
-      "lastCheckedAt": "2026-11-28T01:07:07.838Z",
+      "lastCheckedAt": "2026-11-28T03:54:58.473Z",
       "id": "shave-braun-b0822ypxfq",
       "name": "Braun All-in-one Trimmer 3 MGK3221, 6-in-1 trimmer, 5 attachments",
       "burners": null,
@@ -6556,6 +7198,1437 @@
       "type": "shaver",
       "categoryId": "electronics",
       "amazonUrl": "https://www.amazon.eg/dp/B0G1CSD9MK"
+    },
+    "blender-braun-b094qh9sw7": {
+      "history": [
+        {
+          "at": "2026-11-28T03:53:58.157Z",
+          "priceEgp": 3799,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 3799,
+      "baselineSetAt": "2026-11-28T03:53:58.157Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 3799,
+      "lastCheckedAt": "2026-11-28T03:53:58.157Z",
+      "id": "blender-braun-b094qh9sw7",
+      "name": "Braun MultiQuick 3 Hand Blender MQ3135 Sauce, With 11 Speeds, 500 ml Chopper, Whisk accessory, BPA-free 600 ml Plastic Measuring Cup, 900W, Black – International Warranty",
+      "burners": null,
+      "type": "hand-blender-set",
+      "categoryId": "blenders",
+      "amazonUrl": "https://www.amazon.eg/dp/B094QH9SW7"
+    },
+    "blender-braun-b0d9vzg1nc": {
+      "history": [
+        {
+          "at": "2026-11-28T03:53:58.480Z",
+          "priceEgp": 3849,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 3849,
+      "baselineSetAt": "2026-11-28T03:53:58.480Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 3849,
+      "lastCheckedAt": "2026-11-28T03:53:58.480Z",
+      "id": "blender-braun-b0d9vzg1nc",
+      "name": "Braun MultiQuick 5 MQ50.236M, Hand Blender, 21 Speeds+Turbo, EasyClick Plus System for Accessories, Chopper 500 ml, Stainless Steel Whisk, Measuring Jug 600 ml, 1000 W, White",
+      "burners": null,
+      "type": "hand-blender-set",
+      "categoryId": "blenders",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D9VZG1NC"
+    },
+    "blender-braun-b0d3j3mdzr": {
+      "history": [
+        {
+          "at": "2026-11-28T03:53:58.868Z",
+          "priceEgp": 4950,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 4950,
+      "baselineSetAt": "2026-11-28T03:53:58.867Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 4950,
+      "lastCheckedAt": "2026-11-28T03:53:58.868Z",
+      "id": "blender-braun-b0d3j3mdzr",
+      "name": "Braun MultiQuick 5 Pro MQ55.236M Hand Blender 1000W with 25 Speeds & Turbo, PowerBell VPlus Anti-Splash Technology, EasyClick Plus System, Stainless Steel Shaft, Chopper, Whisk & Beaker Set – MQ55236M",
+      "burners": null,
+      "type": "hand-blender-set",
+      "categoryId": "blenders",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D3J3MDZR"
+    },
+    "blender-hand-b0gcx5dydp": {
+      "history": [
+        {
+          "at": "2026-11-28T03:53:59.612Z",
+          "priceEgp": 1098,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1098,
+      "baselineSetAt": "2026-11-28T03:53:59.612Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1098,
+      "lastCheckedAt": "2026-11-28T03:53:59.612Z",
+      "id": "blender-hand-b0gcx5dydp",
+      "name": "Hand Blender Set, 200W Power, 4 Speeds, 700ml Beaker, 500ml Chopper, Whisk Attachment, Black. KM-1143",
+      "burners": null,
+      "type": "hand-blender-set",
+      "categoryId": "blenders",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GCX5DYDP"
+    },
+    "blender-hand-b0g6tgvmyk": {
+      "history": [
+        {
+          "at": "2026-11-28T03:53:59.992Z",
+          "priceEgp": 3304.8,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 3304.8,
+      "baselineSetAt": "2026-11-28T03:53:59.992Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 3304.8,
+      "lastCheckedAt": "2026-11-28T03:53:59.992Z",
+      "id": "blender-hand-b0g6tgvmyk",
+      "name": "Hand Blender 4 in 1, 700W Immersion Blender with 2 Speeds, Copper Motor, Stainless Steel Shaft, Whisk, 500ml Chopper and 600ml Beaker, Easy-Clean Kitchen Blender, KM1116",
+      "burners": null,
+      "type": "hand-blender-set",
+      "categoryId": "blenders",
+      "amazonUrl": "https://www.amazon.eg/dp/B0G6TGVMYK"
+    },
+    "bag-kids-b0d25tmm4n": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:00.523Z",
+          "priceEgp": 504,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 504,
+      "baselineSetAt": "2026-11-28T03:54:00.523Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 504,
+      "lastCheckedAt": "2026-11-28T03:54:00.523Z",
+      "id": "bag-kids-b0d25tmm4n",
+      "name": "Kids Backpack for Girls, Spacious School Bag with Adjustable Straps, Ergonomic Kindergarten Backpack for 4-8 Year Olds, Waterproof and Suitable for Laptops for Girls, purple., 42*28*17cm",
+      "burners": null,
+      "type": "bag",
+      "categoryId": "bags",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D25TMM4N"
+    },
+    "bag-handbag-b0bn495gcb": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:00.766Z",
+          "priceEgp": 920,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 920,
+      "baselineSetAt": "2026-11-28T03:54:00.766Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 920,
+      "lastCheckedAt": "2026-11-28T03:54:00.766Z",
+      "id": "bag-handbag-b0bn495gcb",
+      "name": "Handbag And Shoulder Bag Crocodile With Prefect Design - Black",
+      "burners": null,
+      "type": "bag",
+      "categoryId": "bags",
+      "amazonUrl": "https://www.amazon.eg/dp/B0BN495GCB"
+    },
+    "bag-smart-b0fdc533sg": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:00.933Z",
+          "priceEgp": 899,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 899,
+      "baselineSetAt": "2026-11-28T03:54:00.933Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 899,
+      "lastCheckedAt": "2026-11-28T03:54:00.933Z",
+      "id": "bag-smart-b0fdc533sg",
+      "name": "Smart School Backpack for Boys/Girls, 35L Waterproof Bag, Black",
+      "burners": null,
+      "type": "bag",
+      "categoryId": "bags",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FDC533SG"
+    },
+    "bag-elegant-b0hc6ykp5x": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:01.083Z",
+          "priceEgp": 180,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 180,
+      "baselineSetAt": "2026-11-28T03:54:01.083Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 180,
+      "lastCheckedAt": "2026-11-28T03:54:01.083Z",
+      "id": "bag-elegant-b0hc6ykp5x",
+      "name": "Elegant Women's Shoulder Bag - Mist Gray",
+      "burners": null,
+      "type": "bag",
+      "categoryId": "bags",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HC6YKP5X"
+    },
+    "toy-tszcoo-b0bqxjj99z": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:01.980Z",
+          "priceEgp": 1000,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 1000,
+      "baselineSetAt": "2026-11-28T03:54:01.980Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1000,
+      "lastCheckedAt": "2026-11-28T03:54:01.980Z",
+      "id": "toy-tszcoo-b0bqxjj99z",
+      "name": "TSZCOO Scooters for Kids, 3 Wheel Scooter with LED Lights, Adjustable Devil Skates Outdoor Folding, Kids Scooter Toy Gift for Boys Girls 4-12 Years Old",
+      "burners": null,
+      "type": "toy",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0BQXJJ99Z"
+    },
+    "toy-3-b0d3cd78fx": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:02.205Z",
+          "priceEgp": 561.55,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 561.55,
+      "baselineSetAt": "2026-11-28T03:54:02.205Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 561.55,
+      "lastCheckedAt": "2026-11-28T03:54:02.205Z",
+      "id": "toy-3-b0d3cd78fx",
+      "name": "3 Wheel Kick Scooter for Kids Boys Girls Adjustable Height PU Wheels Best Gifts for Children from 3 to 12 Year-Old(Blue, Pink)",
+      "burners": null,
+      "type": "toy",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D3CD78FX"
+    },
+    "toy-coolbaby-b09hkm6hn4": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:02.358Z",
+          "priceEgp": 3900,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 3900,
+      "baselineSetAt": "2026-11-28T03:54:02.358Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 3900,
+      "lastCheckedAt": "2026-11-28T03:54:02.358Z",
+      "id": "toy-coolbaby-b09hkm6hn4",
+      "name": "COOLBABY Kids Drifting Scooter 360 Degree Drift Car High Speed 3 Wheel Scooter Toy RIDE ON",
+      "burners": null,
+      "type": "toy",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B09HKM6HN4"
+    },
+    "toy-foldable-b0hff6pzsh": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:02.831Z",
+          "priceEgp": 1350,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 1350,
+      "baselineSetAt": "2026-11-28T03:54:02.831Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1350,
+      "lastCheckedAt": "2026-11-28T03:54:02.831Z",
+      "id": "toy-foldable-b0hff6pzsh",
+      "name": "Foldable Aluminum Hand and Metal Body 3B Wheels pink Scooter – 673 boy toys, girl toys, birthday gift, Christmas gift, growth, fun, for kids.",
+      "burners": null,
+      "type": "toy",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HFF6PZSH"
+    },
+    "frag-colour-b00f9927sk": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:02.972Z",
+          "priceEgp": 950,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 950,
+      "baselineSetAt": "2026-11-28T03:54:02.972Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 950,
+      "lastCheckedAt": "2026-11-28T03:54:02.972Z",
+      "id": "frag-colour-b00f9927sk",
+      "name": "Colour Me Pearl Edp For Women, Eau De Parfum, 100 Ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B00F9927SK"
+    },
+    "frag-ajmal-b00epjkfxe": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:03.596Z",
+          "priceEgp": 799.95,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 799.95,
+      "baselineSetAt": "2026-11-28T03:54:03.596Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 799.95,
+      "lastCheckedAt": "2026-11-28T03:54:03.596Z",
+      "id": "frag-ajmal-b00epjkfxe",
+      "name": "Ajmal Perfumes NEUTERON EAU DE PARFUM 100 ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B00EPJKFXE"
+    },
+    "frag-maa-b0cfw5zmdp": {
+      "history": [],
+      "id": "frag-maa-b0cfw5zmdp",
+      "name": "Maa Althahab Frutti N190 Gold Eau de Parfum Burberry Her for Women 50 ml",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CFW5ZMDP",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:54:03.896Z",
+      "lastCheckedAt": "2026-11-28T03:54:03.896Z"
+    },
+    "frag-bill-b091j6g7kz": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:04.706Z",
+          "priceEgp": 364,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 364,
+      "baselineSetAt": "2026-11-28T03:54:04.706Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 364,
+      "lastCheckedAt": "2026-11-28T03:54:04.706Z",
+      "id": "frag-bill-b091j6g7kz",
+      "name": "Bill Blass Amazing Pink Perfume for Women 100 ml Eau de Parfum",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B091J6G7KZ"
+    },
+    "frag-memwa-b0cvs2fxph": {
+      "history": [],
+      "id": "frag-memwa-b0cvs2fxph",
+      "name": "Memwa Coco Memwa Long Lasting Perfume Fragrance Luxury Eau De Parfum EDP Perfume for Women",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CVS2FXPH",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:54:04.840Z",
+      "lastCheckedAt": "2026-11-28T03:54:04.840Z"
+    },
+    "frag-wow-b0hhmnyg3n": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:05.138Z",
+          "priceEgp": 224.54,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 224.54,
+      "baselineSetAt": "2026-11-28T03:54:05.138Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 224.54,
+      "lastCheckedAt": "2026-11-28T03:54:05.138Z",
+      "id": "frag-wow-b0hhmnyg3n",
+      "name": "Wow For Women Eau De Parfum 30ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HHMNYG3N"
+    },
+    "frag-al-rehab-b0h14dgrx9": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:05.772Z",
+          "priceEgp": 158.48,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 158.48,
+      "baselineSetAt": "2026-11-28T03:54:05.772Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 158.48,
+      "lastCheckedAt": "2026-11-28T03:54:05.772Z",
+      "id": "frag-al-rehab-b0h14dgrx9",
+      "name": "Al-Rehab Diala Eau De Parfum For Women 50ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H14DGRX9"
+    },
+    "frag-jean-b0dmp64z4n": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:06.202Z",
+          "priceEgp": 1530,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 1530,
+      "baselineSetAt": "2026-11-28T03:54:06.202Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1530,
+      "lastCheckedAt": "2026-11-28T03:54:06.202Z",
+      "id": "frag-jean-b0dmp64z4n",
+      "name": "Jean Antoine Aura Addiction Eau De Parfum For Unisex 100 Ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DMP64Z4N"
+    },
+    "frag-mosul-b0hhn2qzmc": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:06.407Z",
+          "priceEgp": 169,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 169,
+      "baselineSetAt": "2026-11-28T03:54:06.407Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 169,
+      "lastCheckedAt": "2026-11-28T03:54:06.407Z",
+      "id": "frag-mosul-b0hhn2qzmc",
+      "name": "Mosul Waadi For Women Eau De Parfum 30ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HHN2QZMC"
+    },
+    "cloth-maniian-b0gsmz7m3g": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:06.574Z",
+          "priceEgp": 184.99,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 184.99,
+      "baselineSetAt": "2026-11-28T03:54:06.574Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 184.99,
+      "lastCheckedAt": "2026-11-28T03:54:06.574Z",
+      "id": "cloth-maniian-b0gsmz7m3g",
+      "name": "MANIIAN Women's Bodycon Cotton Cherry Print Slip Home Dress, White, V-Neck with Lace Trim, Spaghetti Strap, Mini Dress",
+      "burners": null,
+      "type": "clothing",
+      "categoryId": "clothes",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GSMZ7M3G"
+    },
+    "cloth-men-s-b0fknfds2c": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:06.793Z",
+          "priceEgp": 269.99,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 269.99,
+      "baselineSetAt": "2026-11-28T03:54:06.793Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 269.99,
+      "lastCheckedAt": "2026-11-28T03:54:06.793Z",
+      "id": "cloth-men-s-b0fknfds2c",
+      "name": "Men's Oversized Cotton T-Shirt, 100% Cotton, Comfortable Fit (Light Mint, XL)",
+      "burners": null,
+      "type": "clothing",
+      "categoryId": "clothes",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FKNFDS2C"
+    },
+    "cloth-women-s-b0cbzvfwmg": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:06.998Z",
+          "priceEgp": 1124.1,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1124.1,
+      "baselineSetAt": "2026-11-28T03:54:06.998Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1124.1,
+      "lastCheckedAt": "2026-11-28T03:54:06.998Z",
+      "id": "cloth-women-s-b0cbzvfwmg",
+      "name": "Women's Oversized Cotton T-Shirt Dress, Fuchsia, 3XL/4XL",
+      "burners": null,
+      "type": "clothing",
+      "categoryId": "clothes",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CBZVFWMG"
+    },
+    "fridge-toshiba-b0gzhbkzx4": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:08.299Z",
+          "priceEgp": 19879,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 19879,
+      "baselineSetAt": "2026-11-28T03:54:08.299Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 19879,
+      "lastCheckedAt": "2026-11-28T03:54:08.299Z",
+      "id": "fridge-toshiba-b0gzhbkzx4",
+      "name": "TOSHIBA Refrigerator GR-RT468WE-PMN(49)-PRO, Inverter, Cooling Zone, Pure BIO Filter, Tropical Compressor, Electronic temperature control, 338L Lixiue Grey",
+      "burners": null,
+      "type": "fridge",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GZHBKZX4"
+    },
+    "frag-asad-b0g35bcg4k": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:09.655Z",
+          "priceEgp": 1499,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 1499,
+      "baselineSetAt": "2026-11-28T03:54:09.655Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1499,
+      "lastCheckedAt": "2026-11-28T03:54:09.655Z",
+      "id": "frag-asad-b0g35bcg4k",
+      "name": "Asad Elixir Eau de Parfum 100ml – Long-Lasting Amber Woody Spicy Men’s Fragrance with Tobacco, Cedar & Vanilla Notes | Powerful Masculine Arabic Perfume",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0G35BCG4K"
+    },
+    "stroll-kids-b0gsyxqfm2": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:10.511Z",
+          "priceEgp": 1402,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1402,
+      "baselineSetAt": "2026-11-28T03:54:10.511Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1402,
+      "lastCheckedAt": "2026-11-28T03:54:10.511Z",
+      "id": "stroll-kids-b0gsyxqfm2",
+      "name": "Kids Ride-On Push Car with Parent Handle – 3-in-1 Toddler Push Car – Safe Guardrail, Steering Wheel with Music – Max Load 50kg (Pink)",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GSYXQFM2"
+    },
+    "sneak-mk-b0hpmt4cr6": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:11.060Z",
+          "priceEgp": 700,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 700,
+      "baselineSetAt": "2026-11-28T03:54:11.060Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 700,
+      "lastCheckedAt": "2026-11-28T03:54:11.060Z",
+      "id": "sneak-mk-b0hpmt4cr6",
+      "name": "MK Logo Casual Sneakers for Women - Brown and Gold, 37",
+      "burners": null,
+      "type": "sneaker",
+      "categoryId": "clothes",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HPMT4CR6"
+    },
+    "tv-jack-b0dtbpjzqh": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:11.413Z",
+          "priceEgp": 10499,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 10499,
+      "baselineSetAt": "2026-11-28T03:54:11.413Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 10499,
+      "lastCheckedAt": "2026-11-28T03:54:11.413Z",
+      "id": "tv-jack-b0dtbpjzqh",
+      "name": "Jack 43 Inch Full HD LED Smart Android TV, 1080p, 3 HDMI, 2 USB, Wi-Fi, 2 Year Warranty",
+      "burners": null,
+      "type": "tv",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DTBPJZQH"
+    },
+    "blend-flamngo-b0hfmyfv86": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:11.656Z",
+          "priceEgp": 700,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 700,
+      "baselineSetAt": "2026-11-28T03:54:11.656Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 700,
+      "lastCheckedAt": "2026-11-28T03:54:11.656Z",
+      "id": "blend-flamngo-b0hfmyfv86",
+      "name": "FLAMNGO Hand Blender FM-HB9001, Multi-Purpose Food Mixer with Stainless Steel Blending Shaft, 1 Piece, Black and Silver, Immersion Blender for Soups, Sauces, Smoothies and Food Prep",
+      "burners": null,
+      "type": "blender",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HFMYFV86"
+    },
+    "bag-waterproof-b0blbz7kpk": {
+      "history": [],
+      "id": "bag-waterproof-b0blbz7kpk",
+      "name": "Waterproof Anti-Theft Crossbody Backpack, Unisex Anti-Theft Backpack with USB Port and Password Lock, Multifunctional Bag for Outdoor Activities for Men and Women, Black",
+      "amazonUrl": "https://www.amazon.eg/dp/B0BLBZ7KPK",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:54:12.044Z",
+      "lastCheckedAt": "2026-11-28T03:54:12.044Z"
+    },
+    "stroll-ride-b0gfj2qdk3": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:12.431Z",
+          "priceEgp": 709.75,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 709.75,
+      "baselineSetAt": "2026-11-28T03:54:12.431Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 709.75,
+      "lastCheckedAt": "2026-11-28T03:54:12.431Z",
+      "id": "stroll-ride-b0gfj2qdk3",
+      "name": "Ride On Strollers For Kids (2-7 Years) Color (Yellow)",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GFJ2QDK3"
+    },
+    "tv-truman-b0gzq31lm6": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:12.588Z",
+          "priceEgp": 14449.15,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 14449.15,
+      "baselineSetAt": "2026-11-28T03:54:12.588Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 14449.15,
+      "lastCheckedAt": "2026-11-28T03:54:12.588Z",
+      "id": "tv-truman-b0gzq31lm6",
+      "name": "Truman LED Smart TV 50 inch Full HD Smart LED TV - 5001SK",
+      "burners": null,
+      "type": "tv",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GZQ31LM6"
+    },
+    "blend-sokany-b0cg4pllqh": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:12.676Z",
+          "priceEgp": 1184,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1184,
+      "baselineSetAt": "2026-11-28T03:54:12.676Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1184,
+      "lastCheckedAt": "2026-11-28T03:54:12.676Z",
+      "id": "blend-sokany-b0cg4pllqh",
+      "name": "Sokany Hand Blender Multifunctional Food Proessor SK-1729",
+      "burners": null,
+      "type": "blender",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CG4PLLQH"
+    },
+    "blend-hand-b0f9fynlmp": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:13.579Z",
+          "priceEgp": 1399,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1399,
+      "baselineSetAt": "2026-11-28T03:54:13.579Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1399,
+      "lastCheckedAt": "2026-11-28T03:54:13.579Z",
+      "id": "blend-hand-b0f9fynlmp",
+      "name": "Hand Blender 2000 Watt 4 in 1 Multi Use with Cup 500ml - jmk 3006A",
+      "burners": null,
+      "type": "blender",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0F9FYNLMP"
+    },
+    "bud-soundcore-b0hk4kjj3c": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:13.762Z",
+          "priceEgp": 1255,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1255,
+      "baselineSetAt": "2026-11-28T03:54:13.762Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1255,
+      "lastCheckedAt": "2026-11-28T03:54:13.762Z",
+      "id": "bud-soundcore-b0hk4kjj3c",
+      "name": "Soundcore By Anker R50i NC True Wireless Earbuds 10mm Drivers with Big Bass, Bluetooth 5.3, 45H Playtime, IP54, AI Clear Calls with 4 Mics, 22 Preset EQs via App-Black, International Warranty",
+      "burners": null,
+      "type": "earbuds",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HK4KJJ3C"
+    },
+    "bud-air39-b0h6q787jt": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:14.702Z",
+          "priceEgp": 149,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 149,
+      "baselineSetAt": "2026-11-28T03:54:14.702Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 149,
+      "lastCheckedAt": "2026-11-28T03:54:14.702Z",
+      "id": "bud-air39-b0h6q787jt",
+      "name": "Air39 Pro or Air31 Pro Bluetooth Wireless Earbuds, Luminous Clear Charging Case, Colorful LED Digital Display, V5.3 Technology, Black or White, Multicolor",
+      "burners": null,
+      "type": "earbuds",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H6Q787JT"
+    },
+    "frag-my-b09231f6yq": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:14.926Z",
+          "priceEgp": 219.99,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 219.99,
+      "baselineSetAt": "2026-11-28T03:54:14.926Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 219.99,
+      "lastCheckedAt": "2026-11-28T03:54:14.926Z",
+      "id": "frag-my-b09231f6yq",
+      "name": "My Way Selection Eau De Tollette for Men (65ml)",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B09231F6YQ"
+    },
+    "stroll--b0fg2ylgn6": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:14.940Z",
+          "priceEgp": 687.24,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 687.24,
+      "baselineSetAt": "2026-11-28T03:54:14.940Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 687.24,
+      "lastCheckedAt": "2026-11-28T03:54:14.940Z",
+      "id": "stroll--b0fg2ylgn6",
+      "name": "لعبة عربية اطفال جي TS GTS - زحافة اطفال",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FG2YLGN6"
+    },
+    "stroll-bambio-b09vygzyll": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:16.192Z",
+          "priceEgp": 2530.67,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 2530.67,
+      "baselineSetAt": "2026-11-28T03:54:16.192Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 2530.67,
+      "lastCheckedAt": "2026-11-28T03:54:16.192Z",
+      "id": "stroll-bambio-b09vygzyll",
+      "name": "Bambio Baby Armour Flip Stroller with Toy Teddy Bear multicolor",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B09VYGZYLL"
+    },
+    "fridge-white-b096l83xsg": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:16.624Z",
+          "priceEgp": 9200,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 9200,
+      "baselineSetAt": "2026-11-28T03:54:16.624Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 9200,
+      "lastCheckedAt": "2026-11-28T03:54:16.624Z",
+      "id": "fridge-white-b096l83xsg",
+      "name": "White Point WPR 91 S Mini Bar- Silver",
+      "burners": null,
+      "type": "fridge",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B096L83XSG"
+    },
+    "stroll-burbay-b0gc2h96cy": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:17.368Z",
+          "priceEgp": 5990,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 5990,
+      "baselineSetAt": "2026-11-28T03:54:17.368Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 5990,
+      "lastCheckedAt": "2026-11-28T03:54:17.368Z",
+      "id": "stroll-burbay-b0gc2h96cy",
+      "name": "Burbay Automatic Folding Baby Stroller - Travel Stroller with Trolley Handle, Mosquito Net and Waterproof Fabric",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GC2H96CY"
+    },
+    "stroll-astrollers-b0gm2s2wg3": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:17.585Z",
+          "priceEgp": 3206.34,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 3206.34,
+      "baselineSetAt": "2026-11-28T03:54:17.585Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 3206.34,
+      "lastCheckedAt": "2026-11-28T03:54:17.585Z",
+      "id": "stroll-astrollers-b0gm2s2wg3",
+      "name": "Astrollers for Kids Aluminum &quot;Ultra Light&quot; High Quality - Helpers in 4 Wheels, 360° Catch Wheel, Trolley Handle, and Back Machine 3 Levels - 7.5 Kilo",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GM2S2WG3"
+    },
+    "stroll-kids-b0d8yqk86m": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:17.612Z",
+          "priceEgp": 895.56,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 895.56,
+      "baselineSetAt": "2026-11-28T03:54:17.612Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 895.56,
+      "lastCheckedAt": "2026-11-28T03:54:17.612Z",
+      "id": "stroll-kids-b0d8yqk86m",
+      "name": "Kids Ride On Car - Arabic Kids (2-5 Years) - Blue",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D8YQK86M"
+    },
+    "frag-kesma-b0dvtft4c4": {
+      "history": [],
+      "id": "frag-kesma-b0dvtft4c4",
+      "name": "Kesma &amp; Chabrawichi Jasmin Fresh Impression EDC Spray - 250ML",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DVTFT4C4",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:54:17.755Z",
+      "lastCheckedAt": "2026-11-28T03:54:17.755Z"
+    },
+    "frag-creation-b0014wl4k8": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:18.015Z",
+          "priceEgp": 459.95,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 459.95,
+      "baselineSetAt": "2026-11-28T03:54:18.015Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 459.95,
+      "lastCheckedAt": "2026-11-28T03:54:18.015Z",
+      "id": "frag-creation-b0014wl4k8",
+      "name": "Creation Lamis Diable Bleu Eau de Toilette Perfume for Men, Oriental &amp; Woody Long Lasting Masculine Fragrance, Body Perfume for Men - 100ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0014WL4K8"
+    },
+    "stroll-ride-b0g8smnwhm": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:18.651Z",
+          "priceEgp": 940,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 940,
+      "baselineSetAt": "2026-11-28T03:54:18.651Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 940,
+      "lastCheckedAt": "2026-11-28T03:54:18.651Z",
+      "id": "stroll-ride-b0g8smnwhm",
+      "name": "Ride on Car for Kids, Mercedes, with Music Storage, Ages 1-7 Years (Pink)",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0G8SMNWHM"
+    },
+    "frag-one-b00hbyvrjg": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:18.857Z",
+          "priceEgp": 999,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 999,
+      "baselineSetAt": "2026-11-28T03:54:18.857Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 999,
+      "lastCheckedAt": "2026-11-28T03:54:18.857Z",
+      "id": "frag-one-b00hbyvrjg",
+      "name": "ONE MAN SHOW EDT 100ML",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B00HBYVRJG"
+    },
+    "bag-magnetic-b0gj5gn7rb": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:18.935Z",
+          "priceEgp": 445,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 445,
+      "baselineSetAt": "2026-11-28T03:54:18.935Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 445,
+      "lastCheckedAt": "2026-11-28T03:54:18.935Z",
+      "id": "bag-magnetic-b0gj5gn7rb",
+      "name": "Magnetic Sports Bag – Gym Bag Magnetic with Bottle Holder, Small Sports Bag for Men &amp; Women, Gym Accessory for Training, Travel &amp; Leisure",
+      "burners": null,
+      "type": "bag",
+      "categoryId": "bags",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GJ5GN7RB"
+    },
+    "blend-braun-b09p21vrxg": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:19.591Z",
+          "priceEgp": 5629,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 5629,
+      "baselineSetAt": "2026-11-28T03:54:19.591Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 5629,
+      "lastCheckedAt": "2026-11-28T03:54:19.591Z",
+      "id": "blend-braun-b09p21vrxg",
+      "name": "Braun MultiQuick 7 Hand blender MQ7075X, Black, 1000W, Mixer, ActiveBlade System, EasyClick Plus System – International Warranty",
+      "burners": null,
+      "type": "blender",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B09P21VRXG"
+    },
+    "stroll-baby-b095xxwdhs": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:20.778Z",
+          "priceEgp": 162,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 162,
+      "baselineSetAt": "2026-11-28T03:54:20.778Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 162,
+      "lastCheckedAt": "2026-11-28T03:54:20.778Z",
+      "id": "stroll-baby-b095xxwdhs",
+      "name": "Baby Car Toy for Girls, Pink",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B095XXWDHS"
+    },
+    "fridge-midea-b0dtg93673": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:20.971Z",
+          "priceEgp": 33000,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 33000,
+      "baselineSetAt": "2026-11-28T03:54:20.971Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 33000,
+      "lastCheckedAt": "2026-11-28T03:54:20.971Z",
+      "id": "fridge-midea-b0dtg93673",
+      "name": "Midea Refrigerator Capacity 535 Liter, Tropical Compressor, Active C Fresh Filter, Multi-Air Flow, Silver (MDRT723MTN46D)",
+      "burners": null,
+      "type": "fridge",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DTG93673"
+    },
+    "bud-wireless-b0h7tgtp6q": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:21.574Z",
+          "priceEgp": 288,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 288,
+      "baselineSetAt": "2026-11-28T03:54:21.574Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 288,
+      "lastCheckedAt": "2026-11-28T03:54:21.574Z",
+      "id": "bud-wireless-b0h7tgtp6q",
+      "name": "Wireless Bluetooth Earphones with Charging Case HiFi Stereo Sound Noise Cancelling Waterproof Touch Control Built-in Mic White",
+      "burners": null,
+      "type": "earbuds",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0H7TGTP6Q"
+    },
+    "bud-wireless-b0gqbg4v5m": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:21.790Z",
+          "priceEgp": 151,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 151,
+      "baselineSetAt": "2026-11-28T03:54:21.790Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 151,
+      "lastCheckedAt": "2026-11-28T03:54:21.790Z",
+      "id": "bud-wireless-b0gqbg4v5m",
+      "name": "Wireless Bluetooth Earbuds, M10 Compatible With TWS Version 5.1, with Digital LED, Hi-Fi Stereo Sound with Built-in Microphone, Black Color",
+      "burners": null,
+      "type": "earbuds",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GQBG4V5M"
+    },
+    "frag-slazenger-b07l7rhqhf": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:22.049Z",
+          "priceEgp": 685.2,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 685.2,
+      "baselineSetAt": "2026-11-28T03:54:22.049Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 685.2,
+      "lastCheckedAt": "2026-11-28T03:54:22.049Z",
+      "id": "frag-slazenger-b07l7rhqhf",
+      "name": "Slazenger Actıve Sport Blue For Men 125ml - Eau de Toilette",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B07L7RHQHF"
+    },
+    "bud-wireless-b0g6hhz9nj": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:22.158Z",
+          "priceEgp": 257.99,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 257.99,
+      "baselineSetAt": "2026-11-28T03:54:22.158Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 257.99,
+      "lastCheckedAt": "2026-11-28T03:54:22.158Z",
+      "id": "bud-wireless-b0g6hhz9nj",
+      "name": "Wireless Earbuds Bluetooth Earbuds with Charging Case, Noise Cancelling, IPX5 Waterproof, Touch Control, Built-in Mic, Compatible with iPhone and Android, White",
+      "burners": null,
+      "type": "earbuds",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0G6HHZ9NJ"
+    },
+    "stroll-kidilo-b0gg3yvx4w": {
+      "history": [],
+      "id": "stroll-kidilo-b0gg3yvx4w",
+      "name": "Kidilo B2 Baby Stroller with Big Rear Wheels, Compact Fold, Solar Awning, Safety Harness, Front Spinner Wheels, Spacious Storage Basket, Comfortable Seat for Travel",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GG3YVX4W",
+      "status": "unavailable",
+      "lastUnavailableAt": "2026-11-28T03:54:22.772Z",
+      "lastCheckedAt": "2026-11-28T03:54:22.772Z"
+    },
+    "frag-al-b00bkyb0ig": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:23.446Z",
+          "priceEgp": 178,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 178,
+      "baselineSetAt": "2026-11-28T03:54:23.446Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 178,
+      "lastCheckedAt": "2026-11-28T03:54:23.446Z",
+      "id": "frag-al-b00bkyb0ig",
+      "name": "Al Rehab Sabaya Eau De Perfume 50Ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B00BKYB0IG"
+    },
+    "frag-alrehab-b0fbmwryxg": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:23.800Z",
+          "priceEgp": 160,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 160,
+      "baselineSetAt": "2026-11-28T03:54:23.800Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 160,
+      "lastCheckedAt": "2026-11-28T03:54:23.800Z",
+      "id": "frag-alrehab-b0fbmwryxg",
+      "name": "Alrehab Sara Eau De Parfum For Women 50ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FBMWRYXG"
+    },
+    "frag-555-b0cgrsrz81": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:24.655Z",
+          "priceEgp": 65,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 65,
+      "baselineSetAt": "2026-11-28T03:54:24.655Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 65,
+      "lastCheckedAt": "2026-11-28T03:54:24.655Z",
+      "id": "frag-555-b0cgrsrz81",
+      "name": "555 Kesma &amp; Chabrawichi Secret Atomizer for Women 15 ml",
+      "burners": null,
+      "type": "perfume",
+      "categoryId": "fragrances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0CGRSRZ81"
+    },
+    "blend-turbo-b0hg5klrzh": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:24.720Z",
+          "priceEgp": 1079,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1079,
+      "baselineSetAt": "2026-11-28T03:54:24.720Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1079,
+      "lastCheckedAt": "2026-11-28T03:54:24.720Z",
+      "id": "blend-turbo-b0hg5klrzh",
+      "name": "Turbo Hand Blender with Ultra Bowl 3 in 1 9 Speeds, 1000 Watt, Stainless Steel - UHB103SE",
+      "burners": null,
+      "type": "blender",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HG5KLRZH"
+    },
+    "blend-braun-b09cnq85n9": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:24.794Z",
+          "priceEgp": 7099,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 7099,
+      "baselineSetAt": "2026-11-28T03:54:24.794Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 7099,
+      "lastCheckedAt": "2026-11-28T03:54:24.794Z",
+      "id": "blend-braun-b09cnq85n9",
+      "name": "Braun MultiQuick 7 Hand blender MQ7087X, Black, 1000W, Mixer, ActiveBlade System, EasyClick Plus System, Splash Control, International Warranty",
+      "burners": null,
+      "type": "blender",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B09CNQ85N9"
+    },
+    "shave-vgr-b0gxvqkz4j": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:24.913Z",
+          "priceEgp": 387,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 387,
+      "baselineSetAt": "2026-11-28T03:54:24.913Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 387,
+      "lastCheckedAt": "2026-11-28T03:54:24.913Z",
+      "id": "shave-vgr-b0gxvqkz4j",
+      "name": "VGR V-030 Professional Hair Trimmer for Men Cord and Cordless 120 Min Runtime",
+      "burners": null,
+      "type": "shaver",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GXVQKZ4J"
+    },
+    "stroll--b0gqd9dffr": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:25.938Z",
+          "priceEgp": 660.13,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 660.13,
+      "baselineSetAt": "2026-11-28T03:54:25.938Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 660.13,
+      "lastCheckedAt": "2026-11-28T03:54:25.938Z",
+      "id": "stroll--b0gqd9dffr",
+      "name": "سيارة GTS من Tic Toys – متعة ركوب آمنة للأطفال من 2 إلى 5 سنوات - احمر",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0GQD9DFFR"
+    },
+    "shave-vgr-b0d7cyc6tk": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:26.089Z",
+          "priceEgp": 1198,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 1198,
+      "baselineSetAt": "2026-11-28T03:54:26.089Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 1198,
+      "lastCheckedAt": "2026-11-28T03:54:26.089Z",
+      "id": "shave-vgr-b0d7cyc6tk",
+      "name": "Vgr V-110 8-In-1 Face Hair Body &amp; Private Parts Multi Grooming Kit Hair Trimmer Beard Trimmer Ear &amp; Nose Trimmer Head Shaver Full Body Grooming Kit Metal Body With Travel Pouch Runtime 180 Minutes",
+      "burners": null,
+      "type": "shaver",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0D7CYC6TK"
+    },
+    "fridge-year-b0c6h9gvbs": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:26.709Z",
+          "priceEgp": 19792.9,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 19792.9,
+      "baselineSetAt": "2026-11-28T03:54:26.709Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 19792.9,
+      "lastCheckedAt": "2026-11-28T03:54:26.709Z",
+      "id": "fridge-year-b0c6h9gvbs",
+      "name": "Year Krizzi Classic KR350/2 Refrigerator",
+      "burners": null,
+      "type": "fridge",
+      "categoryId": "appliances",
+      "amazonUrl": "https://www.amazon.eg/dp/B0C6H9GVBS"
+    },
+    "shave-t99-b0dzhzq2zq": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:27.386Z",
+          "priceEgp": 250,
+          "source": "direct",
+          "lane": "direct"
+        }
+      ],
+      "baselineEgp": 250,
+      "baselineSetAt": "2026-11-28T03:54:27.386Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 250,
+      "lastCheckedAt": "2026-11-28T03:54:27.386Z",
+      "id": "shave-t99-b0dzhzq2zq",
+      "name": "T99 Professional Metal Hair Clipper for Men - Gold, Sharp Steel Blades, Rechargeable Battery, Powerful Motor, Premium Design, Multi-Length Combs",
+      "burners": null,
+      "type": "shaver",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0DZHZQ2ZQ"
+    },
+    "shave-kemei-b07j4l7t28": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:27.435Z",
+          "priceEgp": 370,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 370,
+      "baselineSetAt": "2026-11-28T03:54:27.435Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 370,
+      "lastCheckedAt": "2026-11-28T03:54:27.435Z",
+      "id": "shave-kemei-b07j4l7t28",
+      "name": "Kemei Original Rechargeable Professional Hair Trimmer for Men, Women (Multicolor) Km-5017",
+      "burners": null,
+      "type": "shaver",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B07J4L7T28"
+    },
+    "stroll-ride-b0fxrb98mt": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:27.646Z",
+          "priceEgp": 750,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 750,
+      "baselineSetAt": "2026-11-28T03:54:27.646Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 750,
+      "lastCheckedAt": "2026-11-28T03:54:27.646Z",
+      "id": "stroll-ride-b0fxrb98mt",
+      "name": "Ride On Car For Kids - Arabic Kids 2-6 Years red",
+      "burners": null,
+      "type": "stroller",
+      "categoryId": "toys",
+      "amazonUrl": "https://www.amazon.eg/dp/B0FXRB98MT"
+    },
+    "shave--b0hcqlhq27": {
+      "history": [
+        {
+          "at": "2026-11-28T03:54:28.725Z",
+          "priceEgp": 607.75,
+          "source": "worker",
+          "lane": "worker"
+        }
+      ],
+      "baselineEgp": 607.75,
+      "baselineSetAt": "2026-11-28T03:54:28.725Z",
+      "baselineSetFrom": "first-pull-actual-selling-price",
+      "currentEgp": 607.75,
+      "lastCheckedAt": "2026-11-28T03:54:28.725Z",
+      "id": "shave--b0hcqlhq27",
+      "name": "ماكينة حلاقة شعر احترافية مزودة بشاشة LCD، قابلة لإعادة الشحن عبر منفذ USB",
+      "burners": null,
+      "type": "shaver",
+      "categoryId": "electronics",
+      "amazonUrl": "https://www.amazon.eg/dp/B0HCQLHQ27"
     }
   },
   "alerts": []
