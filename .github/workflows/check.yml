@@ -30,6 +30,16 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY_PREVIOUS: ${{ secrets.PRODUCTS_ENCRYPTION_KEY_PREVIOUS }}
         run: |
           set -euo pipefail
+          # Sanitize the secret: a pasted value often carries a trailing
+          # newline/space or the "NAME=" prefix — none of those can occur
+          # in a base64 key, so stripping them fixes a bad paste and can
+          # never change a correct key.
+          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -d '[:space:]')"
+          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTS_ENCRYPTION_KEY=}"
+          export PRODUCTS_ENCRYPTION_KEY
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -d '[:space:]')"
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTS_ENCRYPTION_KEY_PREVIOUS=}"
+          export PRODUCTS_ENCRYPTION_KEY_PREVIOUS
           decrypt_one() { # $1 = .enc in, $2 = plaintext out
             if openssl enc -d -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
                  -pass env:PRODUCTS_ENCRYPTION_KEY -in "$1" -out "$2" 2>/dev/null; then
@@ -80,6 +90,11 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY: ${{ secrets.PRODUCTS_ENCRYPTION_KEY }}
         run: |
           set -euo pipefail
+          # Sanitize the secret (see Decrypt step): a pasted value often
+          # carries a trailing newline/space or the "NAME=" prefix.
+          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -d '[:space:]')"
+          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTS_ENCRYPTION_KEY=}"
+          export PRODUCTS_ENCRYPTION_KEY
           openssl enc -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
             -pass env:PRODUCTS_ENCRYPTION_KEY \
             -in data/store.json -out data/store.json.enc
@@ -133,6 +148,14 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY_PREVIOUS: ${{ secrets.PRODUCTS_ENCRYPTION_KEY_PREVIOUS }}
         run: |
           set -euo pipefail
+          # Sanitize the secret (see Decrypt step): a pasted value often
+          # carries a trailing newline/space or the "NAME=" prefix.
+          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -d '[:space:]')"
+          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTS_ENCRYPTION_KEY=}"
+          export PRODUCTS_ENCRYPTION_KEY
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -d '[:space:]')"
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTS_ENCRYPTION_KEY_PREVIOUS=}"
+          export PRODUCTS_ENCRYPTION_KEY_PREVIOUS
           decrypt_one() { # $1 = .enc in, $2 = plaintext out
             if openssl enc -d -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
                  -pass env:PRODUCTS_ENCRYPTION_KEY -in "$1" -out "$2" 2>/dev/null; then
