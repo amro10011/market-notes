@@ -30,15 +30,16 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY_PREVIOUS: ${{ secrets.PRODUCTS_ENCRYPTION_KEY_PREVIOUS }}
         run: |
           set -euo pipefail
-          # Sanitize the secret: a pasted value often carries a trailing
-          # newline/space or the "NAME=" prefix — none of those can occur
-          # in a base64 key, so stripping them fixes a bad paste and can
-          # never change a correct key.
-          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -d '[:space:]')"
-          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTS_ENCRYPTION_KEY=}"
+          # Sanitize the secret: a pasted value often carries invisible
+          # junk (trailing newline/space, the "NAME=" prefix, direction
+          # marks, zero-width chars). A base64 key uses ONLY A-Za-z0-9+/=
+          # so keep exactly those chars, then strip a NAME= prefix —
+          # this fixes any bad paste and can never change a correct key.
+          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -cd 'A-Za-z0-9+/=')"
+          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTSENCRYPTIONKEY=}"
           export PRODUCTS_ENCRYPTION_KEY
-          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -d '[:space:]')"
-          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTS_ENCRYPTION_KEY_PREVIOUS=}"
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -cd 'A-Za-z0-9+/=')"
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTSENCRYPTIONKEYPREVIOUS=}"
           export PRODUCTS_ENCRYPTION_KEY_PREVIOUS
           decrypt_one() { # $1 = .enc in, $2 = plaintext out
             if openssl enc -d -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
@@ -90,10 +91,9 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY: ${{ secrets.PRODUCTS_ENCRYPTION_KEY }}
         run: |
           set -euo pipefail
-          # Sanitize the secret (see Decrypt step): a pasted value often
-          # carries a trailing newline/space or the "NAME=" prefix.
-          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -d '[:space:]')"
-          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTS_ENCRYPTION_KEY=}"
+          # Sanitize the secret (see Decrypt step): keep only base64 chars.
+          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -cd 'A-Za-z0-9+/=')"
+          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTSENCRYPTIONKEY=}"
           export PRODUCTS_ENCRYPTION_KEY
           openssl enc -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
             -pass env:PRODUCTS_ENCRYPTION_KEY \
@@ -148,13 +148,12 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY_PREVIOUS: ${{ secrets.PRODUCTS_ENCRYPTION_KEY_PREVIOUS }}
         run: |
           set -euo pipefail
-          # Sanitize the secret (see Decrypt step): a pasted value often
-          # carries a trailing newline/space or the "NAME=" prefix.
-          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -d '[:space:]')"
-          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTS_ENCRYPTION_KEY=}"
+          # Sanitize the secret (see Decrypt step): keep only base64 chars.
+          PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -cd 'A-Za-z0-9+/=')"
+          PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTSENCRYPTIONKEY=}"
           export PRODUCTS_ENCRYPTION_KEY
-          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -d '[:space:]')"
-          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTS_ENCRYPTION_KEY_PREVIOUS=}"
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -cd 'A-Za-z0-9+/=')"
+          PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTSENCRYPTIONKEYPREVIOUS=}"
           export PRODUCTS_ENCRYPTION_KEY_PREVIOUS
           decrypt_one() { # $1 = .enc in, $2 = plaintext out
             if openssl enc -d -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
