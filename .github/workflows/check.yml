@@ -41,6 +41,13 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY_PREVIOUS="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY_PREVIOUS:-}" | tr -cd 'A-Za-z0-9+/=')"
           PRODUCTS_ENCRYPTION_KEY_PREVIOUS="${PRODUCTS_ENCRYPTION_KEY_PREVIOUS#PRODUCTSENCRYPTIONKEYPREVIOUS=}"
           export PRODUCTS_ENCRYPTION_KEY_PREVIOUS
+          # DIAGNOSTIC (temporary): print only the LENGTH and the SHA-256
+          # fingerprint of the sanitized key — never the key itself — so a
+          # mismatch with the expected key can be proven without exposing it.
+          # Expected: len=44 sha256=6adad2ff20447ff564b363abe275783ecb8d6b36dd02d2f9d88ba31d2ecd9823
+          _KEY_LEN="${#PRODUCTS_ENCRYPTION_KEY}"
+          _KEY_FP="$(printf '%s' "$PRODUCTS_ENCRYPTION_KEY" | sha256sum | cut -d' ' -f1)"
+          echo "key fingerprint: len=$_KEY_LEN sha256=$_KEY_FP"
           decrypt_one() { # $1 = .enc in, $2 = plaintext out
             if openssl enc -d -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
                  -pass env:PRODUCTS_ENCRYPTION_KEY -in "$1" -out "$2" 2>/dev/null; then
