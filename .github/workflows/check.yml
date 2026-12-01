@@ -1,9 +1,9 @@
-# schedule re-registered 2026-12-01 15:35 EET — no-op, forces GitHub to re-read the schedule
+# schedule re-registered 2026-12-01 15:45 EET — cron moved to off-peak minute 7 (same 2h cadence, dodges top-of-hour load)
 name: Amazon Egypt price check (4000)
 
 on:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '7 */2 * * *'
   workflow_dispatch:
 
 permissions:
