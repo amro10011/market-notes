@@ -21,8 +21,8 @@
 //       it per product would burn credits for nothing. Still listed in
 //       verifyDrop (rare drop candidates only).
 //   (d) Bright Data Web Unlocker (src/brightdata.js) — 5,000 req/mo,
-//       residential IPs. Capped at 20 calls per run (conservation,
-//       3-hourly cadence: 240 runs/mo × 20 = 4,800).
+//       residential IPs. Capped at 5 calls per run (conservation,
+//       cut 20 → 5 on 2026-12-02 by Amr to stretch the balance).
 //   (e) Rayobyte Scraping API, ex-ScrapingRobot (src/scrapingrobot.js)
 //       — 5,000 scrapes/mo trial ($9.00). VERIFIED 2026-11-27: token
 //       valid (balance $9.00, 4,993 left), Bing fetch works, but
@@ -56,9 +56,10 @@
 // fails the candidate is kept and the 15-min sweeper re-verifies live
 // before anything reaches Amr). SerpApi (f) verifies drops the same
 // way and is tried first because its answer is structured, not scraped.
-// CONSERVATION (Amr, 2026-11-27): metered lanes are capped per run
-// (Bright Data 20, Rayobyte 20 — see meteredBudget below) and SerpApi
-// Extract is verify-only, so the limited budgets last the month.
+// CONSERVATION (Amr, 2026-11-27; Bright Data 20 → 5 on 2026-12-02):
+// metered lanes are capped per run (Bright Data 5, Rayobyte 20 — see
+// meteredBudget below) and SerpApi Extract is verify-only, so the
+// limited budgets last the month.
 // Union across the datacenter lanes measured 84/100 at peak (vs 36 for
 // the best single lane). curl_cffi is deliberately NOT used: it scored
 // 33/100 on the VM and 32/100 on GitHub Actions — no better than plain
@@ -185,13 +186,20 @@ const laneStats = {
 // SerpApi Extract is verify-only (100/month shared budget cannot
 // survive bulk use — one peak sweep could eat it all, leaving nothing
 // to verify real drops). Bright Data (5,000/mo) and the Rayobyte proxy
-// (bandwidth metered, total unknown) are capped per run — 20 each at
-// the 3-hourly cadence (240 runs/mo: 240 × 20 = 4,800 ≤ 5,000).
+// (bandwidth metered, total unknown) are capped per run. Bright Data
+// was 20/run at the 3-hourly cadence (240 runs/mo: 240 × 20 = 4,800
+// ≤ 5,000) — but the cadence is now 2-hourly AND GitHub runs 4 shards,
+// so one cycle burned up to 100 (VM 20 + GitHub 4 × 20), ~1,200/day;
+// December used 2,250 by Dec 2, leaving 2,750. Amr cut the Bright Data
+// cap to 5 on 2026-12-02: max ~25/cycle, ~300/day, ~9 days to ~Dec 11;
+// renewal Jan 1. (Rayobyte stays 20 — its limit is bandwidth, not a
+// counted credit balance.)
 // ScrapingAnt is out of the sweep entirely: its free plan 422s
 // amazon.eg on every call, so it can never price. The caps count real
 // calls only — a lane with no key/creds is skipped before the budget
 // is touched.
-const meteredBudget = createMeteredBudget({ brightdata: 20, rayobyte: 20 });
+const BRIGHTDATA_RUN_CAP = 5;
+const meteredBudget = createMeteredBudget({ brightdata: BRIGHTDATA_RUN_CAP, rayobyte: 20 });
 const meteredReady = { brightdata: hasBrightDataKey(), rayobyte: hasProxyCreds() };
 
 function countLaneResult(lane, result) {
@@ -384,7 +392,7 @@ console.log(
   `\nCycle done (${sliceDesc}; LIVE — multi-lane: direct + Worker + Bright Data + ScrapingRobot + Rayobyte; SerpApi + Extract verify drops only). ` +
   `Checked ${checked}, baselines set ${baselinesSet}, alerts ${alerts}, ` +
   `errors ${errors}, unavailable ${unavailableCount}. ` +
-  `Metered used this run: Bright Data ${meteredBudget.used('brightdata')}/20; Rayobyte ${meteredBudget.used('rayobyte')}/20. ` +
+  `Metered used this run: Bright Data ${meteredBudget.used('brightdata')}/${BRIGHTDATA_RUN_CAP}; Rayobyte ${meteredBudget.used('rayobyte')}/20. ` +
   `Direct [${fmt(laneStats.direct)}]; Worker [${fmt(laneStats.worker)}]; ` +
   `ScrapingAnt [${fmt(laneStats.scrapingant)}]; Bright Data [${fmt(laneStats.brightdata)}]; ` +
   `ScrapingRobot [${fmt(laneStats.scrapingrobot)}]; Rayobyte [${fmt(laneStats.rayobyte)}]; SerpApi verifier [${fmt(laneStats.serpapi)}]; SerpApi Extract [${fmt(laneStats['serpapi-extract'])}]. ` +
