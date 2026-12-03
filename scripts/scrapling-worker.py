@@ -48,12 +48,13 @@ PRICE_RES = [
     ('priceToPay.displayPrice', re.compile(r'"priceToPay"\s*:\s*\{[^}]{0,400}?"displayPrice"\s*:\s*"[^0-9]*([\d,]+\.?\d*)')),
     ('priceToPay.loose', re.compile(r'priceToPay[^0-9]{0,200}([\d,]+\.?\d*)')),
     ('corePriceDisplayString', re.compile(r'"corePriceDisplayString"\s*:\s*"[^0-9]*([\d,]+\.?\d*)')),
-    # Last resort (verified 2026-12-03 on a full page): the VISIBLE price
-    # span. The JSON price block can change shape; the rendered price
-    # (<span class="a-offscreen">EGP184.99</span>) survives it. The
-    # light page has ZERO a-price spans, so this can never fire on a
-    # light page — it only rescues full pages whose JSON moved.
-    ('a-offscreen', re.compile(r'class="a-offscreen">[^<]{0,40}?EGP\s*([\d,]+\.?\d*)')),
+    # NO a-offscreen last resort (removed 2026-12-03): the first visible
+    # price span on the page is often a RELATED product's price, not the
+    # buy box. When the buy-box block is missing it grabbed related-item
+    # prices and created false 30%+ drops (verified live via ProxyArab:
+    # Tourister 4,675 = single piece, Midea 18,850 = smaller model,
+    # Ocean 25,991 = Bosch alternative). A blank buy box must return NO
+    # price (retried next round), never a guess.
 ]
 PACE_SECONDS = 1.5
 FETCH_TIMEOUT = 30
