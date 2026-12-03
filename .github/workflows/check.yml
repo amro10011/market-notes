@@ -40,10 +40,16 @@ jobs:
           if ! ssh-keygen -y -f ~/.ssh/tunnel-github > /dev/null 2>&1; then echo "SSH key secret invalid"; exit 0; fi
           if ssh -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
             -i ~/.ssh/tunnel-github \
-            -L 8888:127.0.0.1:8888 -N -f manager@130.110.124.236; then
+            -L 18888:127.0.0.1:8888 -N -f manager@130.110.124.236; then
             sleep 3
-            CODE=$(curl -s -m 20 -o /dev/null -w "%{http_code}" \
-              -x "$MONITOR_PROXY_URL" https://api.github.com || echo "000")
+            CODE="000"
+            for i in 1 2 3; do
+              CODE=$(curl -s -m 20 -o /dev/null -w "%{http_code}" \
+                -x "$MONITOR_PROXY_URL" https://api.github.com || echo "000")
+            CODE="${CODE:0:3}"
+            if [ "$CODE" = "200" ]; then break; fi
+            sleep 2
+            done
             echo "tunnel egress check: $CODE"
             if [ "$CODE" = "200" ]; then
               echo "proxy tunnel up"
