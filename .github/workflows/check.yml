@@ -35,8 +35,9 @@ jobs:
           MONITOR_PROXY_URL: ${{ secrets.MONITOR_PROXY_URL }}
         run: |
           mkdir -p ~/.ssh && chmod 700 ~/.ssh
-          printf '%s' "$MONITOR_SSH_KEY" > ~/.ssh/tunnel-github
+          printf '%s\n' "$MONITOR_SSH_KEY" > ~/.ssh/tunnel-github
           chmod 600 ~/.ssh/tunnel-github
+          if ! ssh-keygen -y -f ~/.ssh/tunnel-github > /dev/null 2>&1; then echo "SSH key secret invalid"; exit 0; fi
           if ssh -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
             -i ~/.ssh/tunnel-github \
             -L 8888:127.0.0.1:8888 -N -f manager@130.110.124.236; then
