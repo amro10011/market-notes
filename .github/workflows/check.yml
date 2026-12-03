@@ -25,6 +25,36 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v4
 
+      # GitHub tunnel — route checker traffic through the server's
+      # backup-IP egress (81.208.165.85) via tinyproxy. Tunnel-only
+      # SSH key (no shell) + BasicAuth. Server side verified
+      # 2026-12-03: proxy egress 81.208.165.85, GitHub API 200.
+      - name: Open backup-IP tunnel to tracker-vps
+        env:
+          MONITOR_SSH_KEY: ${{ secrets.MONITOR_SSH_KEY }}
+          MONITOR_PROXY_URL: ${{ secrets.MONITOR_PROXY_URL }}
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s' "$MONITOR_SSH_KEY" > ~/.ssh/tunnel-github
+          chmod 600 ~/.ssh/tunnel-github
+          if ssh -o StrictHostKeyChecking=accept-new -o BatchMode=yes \
+            -i ~/.ssh/tunnel-github \
+            -L 8888:127.0.0.1:8888 -N -f manager@130.110.124.236; then
+            sleep 3
+            CODE=$(curl -s -m 20 -o /dev/null -w "%{http_code}" \
+              -x "$MONITOR_PROXY_URL" https://api.github.com || echo "000")
+            echo "tunnel egress check: $CODE"
+            if [ "$CODE" = "200" ]; then
+              echo "proxy tunnel up"
+              echo "https_proxy=$MONITOR_PROXY_URL" >> "$GITHUB_ENV"
+              echo "HTTPS_PROXY=$MONITOR_PROXY_URL" >> "$GITHUB_ENV"
+            else
+              echo "tunnel curl not 200, continuing direct"
+            fi
+          else
+            echo "tunnel open FAILED, continuing direct"
+          fi
+
       - name: Decrypt committed data (boundary — plaintext on runner only)
         env:
           PRODUCTS_ENCRYPTION_KEY: ${{ secrets.PRODUCTS_ENCRYPTION_KEY }}
