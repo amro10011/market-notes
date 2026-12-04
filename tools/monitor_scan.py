@@ -145,6 +145,30 @@ def _price_in_slice(html):
     return None
 
 
+def extract_selected_variant(html):
+    """Selected size/variant as Amazon displays it on the loaded page.
+
+    Returns the size text (e.g. 'XXL') or None when the page has no
+    size selector or it cannot be read. Conservative: only the native
+    size dropdown's selected option is trusted; anything else -> None
+    (and the comparison falls back to today's price-only behaviour).
+
+    NOTE: the redirect guard in classify() does NOT catch this case —
+    Amazon keeps the parent /dp/<ASIN> URL while showing the DEFAULT
+    variant's price (the polo case: page B0DCVJL8N1 showed the 3XL
+    price on the parent URL, baseline was XXL). Only the selected
+    size on the page tells which variant the price belongs to."""
+    m = re.search(
+        r'id="native_dropdown_selected_size_name"[^>]*>'
+        r'(?:(?!</select>).)*?<option[^>]*selected[^>]*>([^<]+)</option>',
+        html, re.S)
+    if m:
+        v = m.group(1).strip()
+        if v:
+            return v
+    return None
+
+
 def extract_price(html):
     """Buy-box-scoped extraction only (Layers 1-2 of the local pre-scan)."""
     if _buybox_is_used_only(html):
@@ -181,7 +205,8 @@ def classify(html, status_code, final_url, asin):
         return {"status": "no_price", "price": None, "detail": "redirect"}
     price = extract_price(html)
     if price:
-        return {"status": "priced", "price": price}
+        return {"status": "priced", "price": price,
+                "variant": extract_selected_variant(html)}
     if any(mk in html for mk in OOS_MARKERS):
         return {"status": "out_of_stock", "price": None}
     # light page: full-size 200 response but NO buy-box container at all
@@ -271,7 +296,9 @@ def load_baselines():
             baseline = float(baseline)
         except (TypeError, ValueError):
             continue
-        items[asin] = {"name": prod.get("name") or asin, "baseline": baseline}
+        items[asin] = {"name": prod.get("name") or asin,
+                       "baseline": baseline,
+                       "variant": prod.get("variant")}
     return items
 
 
@@ -315,7 +342,17 @@ def _summarize(baselines, results, run_at, duration):
         base = baselines[asin]["baseline"]
         entry = {"status": res["status"], "price": res["price"],
                  "baseline": base, "route": res.get("route", "direct")}
-        if res["status"] == "priced" and res["price"] <= base * (1 - DROP_THRESHOLD):
+        entry["variant"] = res.get("variant")
+        base_variant = baselines[asin].get("variant")
+        # Same-size comparison only: if both sides record a variant and
+        # they differ, the price belongs to another variant — count the
+        # item as priced but NEVER make it a candidate (polo rule).
+        variant_mismatch = bool(
+            res.get("variant") and base_variant
+            and res["variant"].strip().lower() != base_variant.strip().lower())
+        entry["variant_mismatch"] = variant_mismatch
+        if (res["status"] == "priced" and not variant_mismatch
+                and res["price"] <= base * (1 - DROP_THRESHOLD)):
             drop = (base - res["price"]) / base
             entry["drop_pct"] = round(drop * 100, 1)
             candidates.append({"asin": asin, "name": baselines[asin]["name"],
