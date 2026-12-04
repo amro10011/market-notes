@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-04T22:51:51.068599+00:00",
+  "run_at": "2026-12-04T23:51:42.286865+00:00",
   "total": 4998,
-  "priced": 4235,
-  "blocked": 303,
-  "no_price": 229,
-  "out_of_stock": 231,
-  "priced_rate": 84.7,
+  "priced": 3851,
+  "blocked": 728,
+  "no_price": 220,
+  "out_of_stock": 199,
+  "priced_rate": 77.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2515,
-    "proxy": 2483
+    "direct": 3527,
+    "proxy": 1471
   },
   "duration_secs": null,
   "candidates": [
@@ -36,11 +36,11 @@
       "drop_pct": 48.1
     },
     {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2236.26,
-      "drop_pct": 39.8
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 13999.0,
+      "drop_pct": 41.3
     },
     {
       "asin": "B0DCVJL8N1",
@@ -78,32 +78,11 @@
       "drop_pct": 33.8
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B0FMRJQZV3",
       "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
       "baseline": 3564.42,
       "price": 2453.85,
       "drop_pct": 31.2
-    },
-    {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 688.21,
-      "drop_pct": 30.3
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
