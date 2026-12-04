@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-04T20:43:57.845145+00:00",
-  "total": 4063,
-  "priced": 3158,
-  "blocked": 551,
-  "no_price": 150,
-  "out_of_stock": 204,
-  "priced_rate": 77.7,
+  "run_at": "2026-12-04T22:51:51.068599+00:00",
+  "total": 4998,
+  "priced": 4235,
+  "blocked": 303,
+  "no_price": 229,
+  "out_of_stock": 231,
+  "priced_rate": 84.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1701,
-    "proxy": 2362
+    "direct": 2515,
+    "proxy": 2483
   },
   "duration_secs": null,
   "candidates": [
@@ -34,6 +34,13 @@
       "baseline": 415.0,
       "price": 215.41,
       "drop_pct": 48.1
+    },
+    {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
     },
     {
       "asin": "B0DCVJL8N1",
@@ -85,39 +92,42 @@
       "drop_pct": 31.2
     },
     {
-      "asin": "B0CG26X7SX",
-      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
-      "baseline": 4990.0,
-      "price": 3455.04,
-      "drop_pct": 30.8
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 688.21,
+      "drop_pct": 30.3
     },
     {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
+  "gate_flips_7d": 0,
+  "gate_flips": [],
+  "gate_pinned": [],
   "light_by_shard": {
     "0": {
       "light": 0,
-      "total": 1016,
+      "total": 1250,
       "rate": 0.0
     },
     "1": {
       "light": 0,
-      "total": 1016,
+      "total": 1250,
       "rate": 0.0
     },
     "2": {
       "light": 0,
-      "total": 1016,
+      "total": 1249,
       "rate": 0.0
     },
     "3": {
       "light": 0,
-      "total": 1015,
+      "total": 1249,
       "rate": 0.0
     }
   }
