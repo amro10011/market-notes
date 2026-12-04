@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-04T13:51:16.246703+00:00",
+  "run_at": "2026-12-04T14:59:43.785655+00:00",
   "total": 4063,
-  "priced": 2711,
-  "blocked": 1050,
-  "no_price": 135,
-  "out_of_stock": 167,
-  "priced_rate": 66.7,
+  "priced": 2952,
+  "blocked": 784,
+  "no_price": 142,
+  "out_of_stock": 185,
+  "priced_rate": 72.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1419,
-    "proxy": 2644
+    "direct": 1610,
+    "proxy": 2453
   },
   "duration_secs": null,
   "candidates": [
@@ -22,6 +22,13 @@
       "drop_pct": 55.0
     },
     {
+      "asin": "B00F4XYCRU",
+      "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
+      "baseline": 1750.0,
+      "price": 905.4,
+      "drop_pct": 48.3
+    },
+    {
       "asin": "B08NVQ93NG",
       "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
       "baseline": 415.0,
@@ -29,18 +36,18 @@
       "drop_pct": 48.1
     },
     {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
+    },
+    {
       "asin": "B0DCVJL8N1",
       "name": "تيشيرت بولو رجالي بشعار نسر محبوك من ليفيز",
       "baseline": 1421.0,
       "price": 871.74,
       "drop_pct": 38.7
-    },
-    {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2628.0,
-      "drop_pct": 38.4
     },
     {
       "asin": "B0DMG8NV94",
@@ -69,13 +76,6 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
-    },
-    {
-      "asin": "B0FMRJQZV3",
-      "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
-      "baseline": 3564.42,
-      "price": 2453.85,
-      "drop_pct": 31.2
     },
     {
       "asin": "B0CG26X7SX",
