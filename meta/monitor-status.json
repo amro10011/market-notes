@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-04T14:59:43.785655+00:00",
+  "run_at": "2026-12-04T16:32:43.800072+00:00",
   "total": 4063,
-  "priced": 2952,
-  "blocked": 784,
-  "no_price": 142,
-  "out_of_stock": 185,
-  "priced_rate": 72.7,
+  "priced": 3660,
+  "blocked": 15,
+  "no_price": 159,
+  "out_of_stock": 229,
+  "priced_rate": 90.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1610,
-    "proxy": 2453
+    "direct": 1619,
+    "proxy": 2444
   },
   "duration_secs": null,
   "candidates": [
@@ -20,6 +20,13 @@
       "baseline": 6712.32,
       "price": 3020.54,
       "drop_pct": 55.0
+    },
+    {
+      "asin": "B0GC2H96CY",
+      "name": "Burbay Automatic Folding Baby Stroller - Travel Stroller with Trolley Handle, Mosquito Net and Waterproof Fabric",
+      "baseline": 5990.0,
+      "price": 2951.77,
+      "drop_pct": 50.7
     },
     {
       "asin": "B00F4XYCRU",
@@ -50,6 +57,13 @@
       "drop_pct": 38.7
     },
     {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2628.0,
+      "drop_pct": 38.4
+    },
+    {
       "asin": "B0DMG8NV94",
       "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
       "baseline": 5658.26,
@@ -78,11 +92,32 @@
       "drop_pct": 32.7
     },
     {
+      "asin": "B0FMRJQZV3",
+      "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
+      "baseline": 3564.42,
+      "price": 2453.85,
+      "drop_pct": 31.2
+    },
+    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
       "price": 3455.04,
       "drop_pct": 30.8
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 688.21,
+      "drop_pct": 30.3
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "light_by_shard": {
