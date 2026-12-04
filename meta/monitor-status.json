@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-04T11:58:20.049330+00:00",
+  "run_at": "2026-12-04T13:51:16.246703+00:00",
   "total": 4063,
-  "priced": 2792,
-  "blocked": 974,
-  "no_price": 129,
-  "out_of_stock": 168,
-  "priced_rate": 68.7,
+  "priced": 2711,
+  "blocked": 1050,
+  "no_price": 135,
+  "out_of_stock": 167,
+  "priced_rate": 66.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1722,
-    "proxy": 2341
+    "direct": 1419,
+    "proxy": 2644
   },
   "duration_secs": null,
   "candidates": [
@@ -64,18 +64,25 @@
       "drop_pct": 33.8
     },
     {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0FMRJQZV3",
+      "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
+      "baseline": 3564.42,
+      "price": 2453.85,
+      "drop_pct": 31.2
+    },
+    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
       "price": 3455.04,
       "drop_pct": 30.8
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
     }
   ],
   "light_by_shard": {
