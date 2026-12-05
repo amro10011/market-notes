@@ -1,26 +1,19 @@
 {
-  "run_at": "2026-12-05T13:40:37.238976+00:00",
+  "run_at": "2026-12-05T14:43:48.507007+00:00",
   "total": 4999,
-  "priced": 3551,
-  "blocked": 1038,
-  "no_price": 203,
-  "out_of_stock": 207,
-  "priced_rate": 71.0,
+  "priced": 3905,
+  "blocked": 660,
+  "no_price": 213,
+  "out_of_stock": 221,
+  "priced_rate": 78.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1928,
-    "proxy": 3071
+    "direct": 3446,
+    "proxy": 1553
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 3020.54,
-      "drop_pct": 55.0
-    },
     {
       "asin": "B00F4XYCRU",
       "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
@@ -43,6 +36,13 @@
       "drop_pct": 41.3
     },
     {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
+    },
+    {
       "asin": "B0DCVJL8N1",
       "name": "تيشيرت بولو رجالي بشعار نسر محبوك من ليفيز",
       "baseline": 1421.0,
@@ -57,6 +57,13 @@
       "drop_pct": 38.4
     },
     {
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 3527.68,
+      "drop_pct": 37.7
+    },
+    {
       "asin": "B0F5X1N2JM",
       "name": "Kidilo Topia عربة أطفال مزدوجة، سهلة الطي، كرسي قابل للإمالة، مظلة قابلة للتعديل، حزام أمان 5 نقاط، حتى 36 كجم، Black",
       "baseline": 11787.6,
@@ -69,6 +76,27 @@
       "baseline": 210.0,
       "price": 139.05,
       "drop_pct": 33.8
+    },
+    {
+      "asin": "B0FMRJQZV3",
+      "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
+      "baseline": 3564.42,
+      "price": 2453.85,
+      "drop_pct": 31.2
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 688.21,
+      "drop_pct": 30.3
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
