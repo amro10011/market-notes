@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-05T19:29:32.267105+00:00",
+  "run_at": "2026-12-05T20:42:57.747053+00:00",
   "total": 4999,
-  "priced": 4461,
-  "blocked": 35,
-  "no_price": 234,
-  "out_of_stock": 269,
-  "priced_rate": 89.2,
+  "priced": 4450,
+  "blocked": 33,
+  "no_price": 232,
+  "out_of_stock": 284,
+  "priced_rate": 89.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1760,
-    "proxy": 3239
+    "direct": 1590,
+    "proxy": 3409
   },
   "duration_secs": null,
   "candidates": [
@@ -29,18 +29,25 @@
       "drop_pct": 48.3
     },
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 674.25,
-      "drop_pct": 41.6
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 747.5,
+      "drop_pct": 48.0
     },
     {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
       "baseline": 23850.0,
-      "price": 13999.0,
-      "drop_pct": 41.3
+      "price": 12999.0,
+      "drop_pct": 45.5
+    },
+    {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
     },
     {
       "asin": "B0HCZ1SZ54",
