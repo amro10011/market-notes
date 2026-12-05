@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-05T02:57:08.924842+00:00",
+  "run_at": "2026-12-05T04:36:12.811109+00:00",
   "total": 4998,
-  "priced": 3616,
-  "blocked": 974,
-  "no_price": 204,
-  "out_of_stock": 204,
-  "priced_rate": 72.3,
+  "priced": 4461,
+  "blocked": 52,
+  "no_price": 233,
+  "out_of_stock": 252,
+  "priced_rate": 89.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3646,
-    "proxy": 1352
+    "direct": 2213,
+    "proxy": 2785
   },
   "duration_secs": null,
   "candidates": [
@@ -97,6 +97,13 @@
       "baseline": 3564.42,
       "price": 2453.85,
       "drop_pct": 31.2
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 688.21,
+      "drop_pct": 30.3
     },
     {
       "asin": "B0GQNZ9SJF",
