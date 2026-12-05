@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-04T23:51:42.286865+00:00",
+  "run_at": "2026-12-05T02:00:50.196687+00:00",
   "total": 4998,
-  "priced": 3851,
-  "blocked": 728,
-  "no_price": 220,
-  "out_of_stock": 199,
-  "priced_rate": 77.1,
+  "priced": 4494,
+  "blocked": 16,
+  "no_price": 232,
+  "out_of_stock": 256,
+  "priced_rate": 89.9,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3527,
-    "proxy": 1471
+    "direct": 1866,
+    "proxy": 3132
   },
   "duration_secs": null,
   "candidates": [
@@ -41,6 +41,13 @@
       "baseline": 23850.0,
       "price": 13999.0,
       "drop_pct": 41.3
+    },
+    {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
     },
     {
       "asin": "B0DCVJL8N1",
@@ -78,11 +85,32 @@
       "drop_pct": 33.8
     },
     {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
       "asin": "B0FMRJQZV3",
       "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
       "baseline": 3564.42,
       "price": 2453.85,
       "drop_pct": 31.2
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 688.21,
+      "drop_pct": 30.3
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
