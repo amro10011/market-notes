@@ -1,19 +1,26 @@
 {
-  "run_at": "2026-12-05T17:44:05.776176+00:00",
+  "run_at": "2026-12-05T19:29:32.267105+00:00",
   "total": 4999,
-  "priced": 3943,
-  "blocked": 599,
-  "no_price": 217,
-  "out_of_stock": 240,
-  "priced_rate": 78.9,
+  "priced": 4461,
+  "blocked": 35,
+  "no_price": 234,
+  "out_of_stock": 269,
+  "priced_rate": 89.2,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3148,
-    "proxy": 1851
+    "direct": 1760,
+    "proxy": 3239
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 3020.54,
+      "drop_pct": 55.0
+    },
     {
       "asin": "B00F4XYCRU",
       "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
@@ -34,6 +41,13 @@
       "baseline": 23850.0,
       "price": 13999.0,
       "drop_pct": 41.3
+    },
+    {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
     },
     {
       "asin": "B0DTJNT7H7",
@@ -62,6 +76,13 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
