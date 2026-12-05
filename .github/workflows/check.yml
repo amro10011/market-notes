@@ -88,7 +88,6 @@ jobs:
               PRODUCTS_ENCRYPTION_KEY="$PRODUCTS_ENCRYPTION_KEY_PREVIOUS" \
                 python3 tools/enc2.py decrypt "$1" "$2" 2>/dev/null
             else
-                
               return 1
             fi
           }
