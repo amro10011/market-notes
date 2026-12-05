@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-05T22:16:14.070025+00:00",
+  "run_at": "2026-12-05T23:35:29.241113+00:00",
   "total": 4999,
-  "priced": 4434,
-  "blocked": 42,
+  "priced": 4451,
+  "blocked": 21,
   "no_price": 229,
-  "out_of_stock": 294,
-  "priced_rate": 88.7,
+  "out_of_stock": 298,
+  "priced_rate": 89.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1908,
-    "proxy": 3091
+    "direct": 1752,
+    "proxy": 3247
   },
   "duration_secs": null,
   "candidates": [
@@ -69,6 +69,13 @@
       "baseline": 5658.26,
       "price": 3527.68,
       "drop_pct": 37.7
+    },
+    {
+      "asin": "B0GMS27M6Q",
+      "name": "TOYS LAND 1:24 Scale RC Car Toy for Kids, All-Terrain Remote Control Pickup Truck with LED Lights, 2 Rechargeable Batteries Futuristic Car, Birthday Gifts for Boys and Girls Aged 3-8",
+      "baseline": 865.8,
+      "price": 543.87,
+      "drop_pct": 37.2
     },
     {
       "asin": "B0BRG448N8",
