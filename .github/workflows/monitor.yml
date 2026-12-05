@@ -86,9 +86,7 @@ jobs:
         env:
           PRODUCTS_ENCRYPTION_KEY: ${{ secrets.PRODUCTS_ENCRYPTION_KEY }}
         run: |
-          openssl enc -d -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
-            -pass env:PRODUCTS_ENCRYPTION_KEY \
-            -in data/store.json.enc -out data/store.json
+          python3 tools/enc2.py decrypt data/store.json.enc data/store.json
 
       - name: Monitor scan shard
         run: >
