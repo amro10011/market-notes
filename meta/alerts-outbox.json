@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:30:03.864833+00:00",
+  "updated_at": "2026-12-05T18:00:03.823127+00:00",
   "items": [
     {
       "asin": "B00F4XYCRU",
@@ -7,7 +7,7 @@
       "baseline": 1750.0,
       "price": 905.4,
       "drop_pct": 48.3,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     },
     {
@@ -16,7 +16,7 @@
       "baseline": 1153.95,
       "price": 674.25,
       "drop_pct": 41.6,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,25 +25,7 @@
       "baseline": 23850.0,
       "price": 13999.0,
       "drop_pct": 41.3,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2236.26,
-      "drop_pct": 39.8,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0DCVJL8N1",
-      "name": "تيشيرت بولو رجالي بشعار نسر محبوك من ليفيز",
-      "baseline": 1421.0,
-      "price": 871.74,
-      "drop_pct": 38.7,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,7 +34,7 @@
       "baseline": 4269.0,
       "price": 2628.0,
       "drop_pct": 38.4,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     },
     {
@@ -61,25 +43,16 @@
       "baseline": 5658.26,
       "price": 3527.68,
       "drop_pct": 37.7,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0F5X1N2JM",
-      "name": "Kidilo Topia عربة أطفال مزدوجة، سهلة الطي، كرسي قابل للإمالة، مظلة قابلة للتعديل، حزام أمان 5 نقاط، حتى 36 كجم، Black",
-      "baseline": 11787.6,
-      "price": 7661.94,
-      "drop_pct": 35.0,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B07NP4TVV6",
-      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
-      "baseline": 210.0,
-      "price": 139.05,
-      "drop_pct": 33.8,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 4337.79,
+      "drop_pct": 33.3,
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     },
     {
@@ -88,34 +61,7 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0FMRJQZV3",
-      "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
-      "baseline": 3564.42,
-      "price": 2453.85,
-      "drop_pct": 31.2,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 688.21,
-      "drop_pct": 30.3,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2,
-      "run_at": "2026-12-05T16:17:00.729935+00:00",
+      "run_at": "2026-12-05T17:44:05.776176+00:00",
       "status": "pending_verify"
     }
   ]
