@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-05T08:49:48.927259+00:00",
+  "run_at": "2026-12-05T10:28:36.362865+00:00",
   "total": 4999,
-  "priced": 3721,
-  "blocked": 861,
-  "no_price": 215,
-  "out_of_stock": 202,
-  "priced_rate": 74.4,
+  "priced": 3741,
+  "blocked": 845,
+  "no_price": 214,
+  "out_of_stock": 199,
+  "priced_rate": 74.8,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 4023,
-    "proxy": 976
+    "direct": 3567,
+    "proxy": 1432
   },
   "duration_secs": null,
   "candidates": [
@@ -83,6 +83,13 @@
       "baseline": 210.0,
       "price": 139.05,
       "drop_pct": 33.8
+    },
+    {
+      "asin": "B0FMRJQZV3",
+      "name": "PUMA Unisex Smash 3.0 Leather Sneaker, White-Black-Gold, 42 EU",
+      "baseline": 3564.42,
+      "price": 2453.85,
+      "drop_pct": 31.2
     },
     {
       "asin": "B0G5Q646CF",
