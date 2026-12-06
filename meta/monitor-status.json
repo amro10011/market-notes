@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-06T20:26:21.702883+00:00",
+  "run_at": "2026-12-06T21:21:24.386134+00:00",
   "total": 4999,
-  "priced": 3649,
-  "blocked": 872,
-  "no_price": 208,
-  "out_of_stock": 270,
-  "priced_rate": 73.0,
+  "priced": 3930,
+  "blocked": 533,
+  "no_price": 224,
+  "out_of_stock": 312,
+  "priced_rate": 78.6,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3602,
-    "proxy": 1397
+    "direct": 3436,
+    "proxy": 1563
   },
   "duration_secs": null,
   "candidates": [
@@ -50,13 +50,6 @@
       "drop_pct": 43.9
     },
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 674.25,
-      "drop_pct": 41.6
-    },
-    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -90,6 +83,13 @@
       "baseline": 1999.0,
       "price": 1349.0,
       "drop_pct": 32.5
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
