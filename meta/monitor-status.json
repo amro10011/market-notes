@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-06T19:29:20.851265+00:00",
+  "run_at": "2026-12-06T20:26:21.702883+00:00",
   "total": 4999,
-  "priced": 4349,
-  "blocked": 60,
-  "no_price": 230,
-  "out_of_stock": 360,
-  "priced_rate": 87.0,
+  "priced": 3649,
+  "blocked": 872,
+  "no_price": 208,
+  "out_of_stock": 270,
+  "priced_rate": 73.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1803,
-    "proxy": 3196
+    "direct": 3602,
+    "proxy": 1397
   },
   "duration_secs": null,
   "candidates": [
@@ -57,13 +57,6 @@
       "drop_pct": 41.6
     },
     {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2236.26,
-      "drop_pct": 39.8
-    },
-    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -78,6 +71,13 @@
       "drop_pct": 37.2
     },
     {
+      "asin": "B0D9V6K8QQ",
+      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
+      "baseline": 5192.7,
+      "price": 3367.96,
+      "drop_pct": 35.1
+    },
+    {
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
@@ -85,32 +85,11 @@
       "drop_pct": 33.3
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B081X39BWT",
       "name": "FreeBuds SE 2 In-ear Earphones, Wireless Bluetooth 5.3, 40-Hour Battery Life, 3 Hours of Music Playback on a 10-Minute Charge, Compact and Comfortable, IP54 Dust and Splash-Resistance Purple",
       "baseline": 1999.0,
       "price": 1349.0,
       "drop_pct": 32.5
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
