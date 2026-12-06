@@ -82,6 +82,11 @@ jobs:
           fi
           echo "proxy unavailable — this shard scans direct only"
 
+      - name: Assemble store parts (no-op until manifest exists)
+        run: |
+          if [ -f data/store.json.enc.manifest.json ]; then
+            python3 tools/split.py assemble data/store.json.enc.manifest.json data/store.json.enc
+          fi
       - name: Decrypt store (boundary — plaintext on runner only)
         env:
           PRODUCTS_ENCRYPTION_KEY: ${{ secrets.PRODUCTS_ENCRYPTION_KEY }}
