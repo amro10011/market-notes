@@ -25,3 +25,4 @@ jobs:
           now=$(date -u +%s); last=$(date -u -d "$latest" +%s); age=$(( (now-last)/60 ))
           echo "latest monitor run: $latest (${age}m ago)"
           if [ "$age" -ge 75 ]; then echo "overdue - dispatching"; gh workflow run monitor.yml --ref main; else echo "not overdue - skip"; fi
+# touch 2026-12-06 21:35 EET - re-register the */15 schedule (never registered at install)
