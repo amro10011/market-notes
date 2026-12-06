@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-06T08:47:36.237508+00:00",
+  "run_at": "2026-12-06T10:23:59.049089+00:00",
   "total": 4999,
-  "priced": 3629,
-  "blocked": 922,
-  "no_price": 204,
-  "out_of_stock": 244,
-  "priced_rate": 72.6,
+  "priced": 4319,
+  "blocked": 113,
+  "no_price": 227,
+  "out_of_stock": 340,
+  "priced_rate": 86.4,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3621,
-    "proxy": 1378
+    "direct": 2567,
+    "proxy": 2432
   },
   "duration_secs": null,
   "candidates": [
@@ -41,6 +41,13 @@
       "baseline": 23850.0,
       "price": 12999.0,
       "drop_pct": 45.5
+    },
+    {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
     },
     {
       "asin": "B0HCZ1SZ54",
