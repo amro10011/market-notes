@@ -91,6 +91,14 @@ jobs:
               return 1
             fi
           }
+          # Assemble split store when the flip has landed (guarded: the
+          # manifest does not exist yet, so this is a no-op until then —
+          # without the guard the step would fail the round).
+          if [ -f data/store.json.enc.manifest.json ]; then
+            python3 tools/split.py assemble data/store.json.enc.manifest.json data/store.json.enc
+          else
+            echo "no split manifest yet — single-file store, skipping assemble"
+          fi
           test -f config/products.json.enc || { echo "ERROR: products.json.enc missing from repo"; exit 1; }
           test -f data/store.json.enc     || { echo "ERROR: store.json.enc missing from repo"; exit 1; }
           decrypt_one config/products.json.enc config/products.json
@@ -132,14 +140,10 @@ jobs:
           PRODUCTS_ENCRYPTION_KEY="$(printf '%s' "${PRODUCTS_ENCRYPTION_KEY:-}" | tr -cd 'A-Za-z0-9+/=')"
           PRODUCTS_ENCRYPTION_KEY="${PRODUCTS_ENCRYPTION_KEY#PRODUCTSENCRYPTIONKEY=}"
           export PRODUCTS_ENCRYPTION_KEY
-          openssl enc -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
-            -pass env:PRODUCTS_ENCRYPTION_KEY \
-            -in data/store.json -out data/store.json.enc
+          python3 tools/enc2.py encrypt --armor data/store.json data/store.json.enc
           rm -f data/store.json
           if [ -f data/alerts-outbox.json ]; then
-            openssl enc -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
-              -pass env:PRODUCTS_ENCRYPTION_KEY \
-              -in data/alerts-outbox.json -out data/alerts-outbox.json.enc
+            python3 tools/enc2.py encrypt --armor data/alerts-outbox.json data/alerts-outbox.json.enc
             rm -f data/alerts-outbox.json
           fi
 
@@ -213,6 +217,14 @@ jobs:
               return 1
             fi
           }
+          # Assemble split store when the flip has landed (guarded: the
+          # manifest does not exist yet, so this is a no-op until then —
+          # without the guard the step would fail the round).
+          if [ -f data/store.json.enc.manifest.json ]; then
+            python3 tools/split.py assemble data/store.json.enc.manifest.json data/store.json.enc
+          else
+            echo "no split manifest yet — single-file store, skipping assemble"
+          fi
           test -f data/store.json.enc || { echo "ERROR: base store.json.enc missing"; exit 1; }
           decrypt_one data/store.json.enc data/store.json
             for f in shards/store-shard-*/store.json.enc; do
@@ -227,14 +239,10 @@ jobs:
           else
             echo "No shard outbox files — no alerts this sweep"
           fi
-          openssl enc -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
-            -pass env:PRODUCTS_ENCRYPTION_KEY \
-            -in data/store.json -out data/store.json.enc
+          python3 tools/enc2.py encrypt --armor data/store.json data/store.json.enc
           rm -f data/store.json
           if [ -f data/alerts-outbox.json ]; then
-            openssl enc -aes-256-cbc -salt -pbkdf2 -iter 100000 -a \
-              -pass env:PRODUCTS_ENCRYPTION_KEY \
-              -in data/alerts-outbox.json -out data/alerts-outbox.json.enc
+            python3 tools/enc2.py encrypt --armor data/alerts-outbox.json data/alerts-outbox.json.enc
             rm -f data/alerts-outbox.json
           fi
 
