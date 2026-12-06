@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-06T17:39:28.339339+00:00",
+  "run_at": "2026-12-06T19:29:20.851265+00:00",
   "total": 4999,
-  "priced": 4246,
-  "blocked": 193,
-  "no_price": 231,
-  "out_of_stock": 329,
-  "priced_rate": 84.9,
+  "priced": 4349,
+  "blocked": 60,
+  "no_price": 230,
+  "out_of_stock": 360,
+  "priced_rate": 87.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2621,
-    "proxy": 2378
+    "direct": 1803,
+    "proxy": 3196
   },
   "duration_secs": null,
   "candidates": [
@@ -25,8 +25,8 @@
       "asin": "B00F4XYCRU",
       "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
       "baseline": 1750.0,
-      "price": 905.4,
-      "drop_pct": 48.3
+      "price": 814.86,
+      "drop_pct": 53.4
     },
     {
       "asin": "B0DT6FLT94",
@@ -41,6 +41,13 @@
       "baseline": 23850.0,
       "price": 12999.0,
       "drop_pct": 45.5
+    },
+    {
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 3174.91,
+      "drop_pct": 43.9
     },
     {
       "asin": "B0HJW7G1LF",
@@ -62,13 +69,6 @@
       "baseline": 4269.0,
       "price": 2628.0,
       "drop_pct": 38.4
-    },
-    {
-      "asin": "B0DMG8NV94",
-      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
-      "baseline": 5658.26,
-      "price": 3527.68,
-      "drop_pct": 37.7
     },
     {
       "asin": "B0GMS27M6Q",
