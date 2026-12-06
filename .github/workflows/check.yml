@@ -245,12 +245,17 @@ jobs:
             python3 tools/enc2.py encrypt --armor data/alerts-outbox.json data/alerts-outbox.json.enc
             rm -f data/alerts-outbox.json
           fi
+          # Split the re-encrypted store (manager msg 2845): parts
+          # manifest land in data/ beside store.json.enc, so the next
+          # round's guarded assemble step finds them.
+          python3 tools/split.py split data/store.json.enc data/
 
       - name: Commit merged store and alerts back to the repo
         run: |
           git config user.name "amro10011"
           git config user.email "mohamed.mohmamed78@gmail.com"
           git add -f data/store.json.enc || true
+          git add -f data/store.json.enc.part* data/store.json.enc.manifest.json || true
           git add -f data/alerts-outbox.json.enc || true
           if git diff --cached --quiet; then
             echo "No changes to commit"
