@@ -254,7 +254,6 @@ jobs:
         run: |
           git config user.name "amro10011"
           git config user.email "mohamed.mohmamed78@gmail.com"
-          git add -f data/store.json.enc || true
           git add -f data/store.json.enc.part* data/store.json.enc.manifest.json || true
           git add -f data/alerts-outbox.json.enc || true
           if git diff --cached --quiet; then
