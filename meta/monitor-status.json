@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-07T11:52:59.331523+00:00",
+  "run_at": "2026-12-07T13:52:37.577486+00:00",
   "total": 4999,
-  "priced": 3735,
-  "blocked": 819,
-  "no_price": 207,
-  "out_of_stock": 238,
-  "priced_rate": 74.7,
+  "priced": 4430,
+  "blocked": 30,
+  "no_price": 221,
+  "out_of_stock": 318,
+  "priced_rate": 88.6,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3612,
-    "proxy": 1387
+    "direct": 1755,
+    "proxy": 3244
   },
   "duration_secs": null,
   "candidates": [
@@ -57,6 +57,13 @@
       "drop_pct": 41.6
     },
     {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
+    },
+    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -83,13 +90,6 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
-    },
-    {
-      "asin": "B081X39BWT",
-      "name": "FreeBuds SE 2 In-ear Earphones, Wireless Bluetooth 5.3, 40-Hour Battery Life, 3 Hours of Music Playback on a 10-Minute Charge, Compact and Comfortable, IP54 Dust and Splash-Resistance Purple",
-      "baseline": 1999.0,
-      "price": 1349.0,
-      "drop_pct": 32.5
     },
     {
       "asin": "B0HCM4PSBJ",
