@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-07T17:53:25.250572+00:00",
+  "run_at": "2026-12-07T19:59:25.184570+00:00",
   "total": 4999,
-  "priced": 4390,
-  "blocked": 57,
-  "no_price": 228,
-  "out_of_stock": 324,
-  "priced_rate": 87.8,
+  "priced": 4199,
+  "blocked": 277,
+  "no_price": 226,
+  "out_of_stock": 297,
+  "priced_rate": 84.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2180,
-    "proxy": 2819
+    "direct": 2625,
+    "proxy": 2374
   },
   "duration_secs": null,
   "candidates": [
@@ -85,13 +85,6 @@
       "drop_pct": 33.3
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B0HCM4PSBJ",
       "name": "Women&#x27;s Shoulder Bag - Garnet",
       "baseline": 175.0,
@@ -104,6 +97,13 @@
       "baseline": 4800.0,
       "price": 3351.9,
       "drop_pct": 30.2
+    },
+    {
+      "asin": "B0HHZSQ3CQ",
+      "name": "White Rabbit men's cotton regular-fit shirt, beige, L",
+      "baseline": 895.0,
+      "price": 626.0,
+      "drop_pct": 30.1
     }
   ],
   "gate_flips_7d": 0,
