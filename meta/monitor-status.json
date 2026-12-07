@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-07T01:50:51.162778+00:00",
+  "run_at": "2026-12-07T02:55:49.071129+00:00",
   "total": 4999,
-  "priced": 4372,
-  "blocked": 32,
-  "no_price": 230,
-  "out_of_stock": 365,
-  "priced_rate": 87.5,
+  "priced": 3853,
+  "blocked": 636,
+  "no_price": 217,
+  "out_of_stock": 293,
+  "priced_rate": 77.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1539,
-    "proxy": 3460
+    "direct": 3592,
+    "proxy": 1407
   },
   "duration_secs": null,
   "candidates": [
@@ -57,13 +57,6 @@
       "drop_pct": 41.6
     },
     {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2236.26,
-      "drop_pct": 39.8
-    },
-    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -97,13 +90,6 @@
       "baseline": 1999.0,
       "price": 1349.0,
       "drop_pct": 32.5
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
