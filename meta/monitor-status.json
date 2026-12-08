@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T02:54:32.542834+00:00",
+  "run_at": "2026-12-08T04:08:33.387497+00:00",
   "total": 4999,
-  "priced": 3809,
-  "blocked": 712,
-  "no_price": 204,
-  "out_of_stock": 274,
-  "priced_rate": 76.2,
+  "priced": 4420,
+  "blocked": 25,
+  "no_price": 222,
+  "out_of_stock": 332,
+  "priced_rate": 88.4,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3601,
-    "proxy": 1398
+    "direct": 1849,
+    "proxy": 3150
   },
   "duration_secs": null,
   "candidates": [
@@ -57,6 +57,13 @@
       "drop_pct": 41.6
     },
     {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
+    },
+    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -76,6 +83,27 @@
       "baseline": 6499.0,
       "price": 4337.79,
       "drop_pct": 33.3
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
