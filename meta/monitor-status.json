@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T16:38:06.551273+00:00",
+  "run_at": "2026-12-08T17:53:05.258193+00:00",
   "total": 4999,
-  "priced": 3806,
-  "blocked": 721,
-  "no_price": 202,
-  "out_of_stock": 270,
-  "priced_rate": 76.1,
+  "priced": 4339,
+  "blocked": 107,
+  "no_price": 226,
+  "out_of_stock": 327,
+  "priced_rate": 86.8,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3291,
-    "proxy": 1708
+    "direct": 2465,
+    "proxy": 2534
   },
   "duration_secs": null,
   "candidates": [
@@ -76,6 +76,13 @@
       "baseline": 4269.0,
       "price": 2628.0,
       "drop_pct": 38.4
+    },
+    {
+      "asin": "B09DYR26FS",
+      "name": "HWF Mobile TV Stand for 75 65 55 50 Inch TV, Black Rolling Cart With Storage Shelves, Extra Large Stand on Wheels for Bedroom, Height Adjustable",
+      "baseline": 2175.98,
+      "price": 1390.0,
+      "drop_pct": 36.1
     },
     {
       "asin": "B0D9V6K8QQ",
