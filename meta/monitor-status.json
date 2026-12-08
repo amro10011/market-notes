@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T10:34:30.092801+00:00",
+  "run_at": "2026-12-08T11:54:17.488453+00:00",
   "total": 4999,
-  "priced": 4403,
-  "blocked": 45,
-  "no_price": 223,
-  "out_of_stock": 328,
-  "priced_rate": 88.1,
+  "priced": 4080,
+  "blocked": 411,
+  "no_price": 220,
+  "out_of_stock": 288,
+  "priced_rate": 81.6,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2050,
-    "proxy": 2949
+    "direct": 3145,
+    "proxy": 1854
   },
   "duration_secs": null,
   "candidates": [
@@ -50,13 +50,6 @@
       "drop_pct": 43.9
     },
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 674.25,
-      "drop_pct": 41.6
-    },
-    {
       "asin": "B0HCZ1SZ54",
       "name": "Levi's Men's 512 Slim Fit Jeans",
       "baseline": 3716.27,
@@ -83,13 +76,6 @@
       "baseline": 6499.0,
       "price": 4337.79,
       "drop_pct": 33.3
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
     },
     {
       "asin": "B0HCM4PSBJ",
