@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T04:39:22.001072+00:00",
+  "run_at": "2026-12-08T05:51:47.323640+00:00",
   "total": 4999,
-  "priced": 3413,
-  "blocked": 1154,
-  "no_price": 199,
-  "out_of_stock": 233,
-  "priced_rate": 68.3,
+  "priced": 4371,
+  "blocked": 81,
+  "no_price": 221,
+  "out_of_stock": 326,
+  "priced_rate": 87.4,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3734,
-    "proxy": 1265
+    "direct": 2065,
+    "proxy": 2934
   },
   "duration_secs": null,
   "candidates": [
@@ -50,6 +50,20 @@
       "drop_pct": 43.9
     },
     {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
+    },
+    {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2236.26,
+      "drop_pct": 39.8
+    },
+    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -83,6 +97,13 @@
       "baseline": 175.0,
       "price": 120.0,
       "drop_pct": 31.4
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
