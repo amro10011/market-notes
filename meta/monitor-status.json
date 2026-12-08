@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T11:54:17.488453+00:00",
+  "run_at": "2026-12-08T13:26:20.760595+00:00",
   "total": 4999,
-  "priced": 4080,
-  "blocked": 411,
-  "no_price": 220,
-  "out_of_stock": 288,
-  "priced_rate": 81.6,
+  "priced": 3706,
+  "blocked": 830,
+  "no_price": 202,
+  "out_of_stock": 261,
+  "priced_rate": 74.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3145,
-    "proxy": 1854
+    "direct": 3444,
+    "proxy": 1555
   },
   "duration_secs": null,
   "candidates": [
@@ -50,11 +50,25 @@
       "drop_pct": 43.9
     },
     {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
+    },
+    {
       "asin": "B0HCZ1SZ54",
       "name": "Levi's Men's 512 Slim Fit Jeans",
       "baseline": 3716.27,
       "price": 2236.26,
       "drop_pct": 39.8
+    },
+    {
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 3999.0,
+      "drop_pct": 38.5
     },
     {
       "asin": "B0DTJNT7H7",
@@ -71,11 +85,11 @@
       "drop_pct": 35.1
     },
     {
-      "asin": "B0BRG448N8",
-      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
-      "baseline": 6499.0,
-      "price": 4337.79,
-      "drop_pct": 33.3
+      "asin": "B09CTV6W8L",
+      "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
+      "baseline": 190.0,
+      "price": 123.75,
+      "drop_pct": 34.9
     },
     {
       "asin": "B0HCM4PSBJ",
