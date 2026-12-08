@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T20:45:33.376861+00:00",
+  "run_at": "2026-12-08T22:25:26.662230+00:00",
   "total": 4999,
-  "priced": 4304,
-  "blocked": 141,
-  "no_price": 229,
-  "out_of_stock": 325,
-  "priced_rate": 86.1,
+  "priced": 4177,
+  "blocked": 277,
+  "no_price": 227,
+  "out_of_stock": 318,
+  "priced_rate": 83.6,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2396,
-    "proxy": 2603
+    "direct": 3016,
+    "proxy": 1983
   },
   "duration_secs": null,
   "candidates": [
@@ -97,6 +97,13 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
+    },
+    {
+      "asin": "B0CG26X7SX",
+      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
+      "baseline": 4990.0,
+      "price": 3399.95,
+      "drop_pct": 31.9
     },
     {
       "asin": "B0B6HV8G94",
