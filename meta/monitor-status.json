@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T07:27:06.362993+00:00",
+  "run_at": "2026-12-08T07:55:19.624137+00:00",
   "total": 4999,
-  "priced": 4410,
-  "blocked": 33,
-  "no_price": 223,
-  "out_of_stock": 333,
-  "priced_rate": 88.2,
+  "priced": 3633,
+  "blocked": 924,
+  "no_price": 194,
+  "out_of_stock": 248,
+  "priced_rate": 72.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2012,
-    "proxy": 2987
+    "direct": 3653,
+    "proxy": 1346
   },
   "duration_secs": null,
   "candidates": [
@@ -90,13 +90,6 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
