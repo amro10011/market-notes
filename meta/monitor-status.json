@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T19:35:16.822601+00:00",
+  "run_at": "2026-12-08T20:45:33.376861+00:00",
   "total": 4999,
-  "priced": 4087,
-  "blocked": 391,
-  "no_price": 224,
-  "out_of_stock": 297,
-  "priced_rate": 81.8,
+  "priced": 4304,
+  "blocked": 141,
+  "no_price": 229,
+  "out_of_stock": 325,
+  "priced_rate": 86.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2976,
-    "proxy": 2023
+    "direct": 2396,
+    "proxy": 2603
   },
   "duration_secs": null,
   "candidates": [
@@ -50,6 +50,20 @@
       "drop_pct": 45.5
     },
     {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
+    },
+    {
+      "asin": "B0D9V6K8QQ",
+      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
+      "baseline": 5192.7,
+      "price": 3031.16,
+      "drop_pct": 41.6
+    },
+    {
       "asin": "B0HCZ1SZ54",
       "name": "Levi's Men's 512 Slim Fit Jeans",
       "baseline": 3716.27,
@@ -71,13 +85,6 @@
       "drop_pct": 38.4
     },
     {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 3367.96,
-      "drop_pct": 35.1
-    },
-    {
       "asin": "B09CTV6W8L",
       "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
       "baseline": 190.0,
@@ -90,6 +97,13 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
+    },
+    {
+      "asin": "B0B6HV8G94",
+      "name": "Fogg Realman Scent Pure Spicy Perfume , 100 Ml",
+      "baseline": 374.0,
+      "price": 255.0,
+      "drop_pct": 31.8
     },
     {
       "asin": "B0HCM4PSBJ",
