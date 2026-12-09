@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T05:05:04.098728+00:00",
+  "run_at": "2026-12-09T06:32:54.387282+00:00",
   "total": 4999,
-  "priced": 3765,
-  "blocked": 754,
-  "no_price": 217,
-  "out_of_stock": 263,
-  "priced_rate": 75.3,
+  "priced": 4335,
+  "blocked": 126,
+  "no_price": 236,
+  "out_of_stock": 302,
+  "priced_rate": 86.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3352,
-    "proxy": 1647
+    "direct": 1917,
+    "proxy": 3082
   },
   "duration_secs": null,
   "candidates": [
@@ -36,17 +36,17 @@
       "drop_pct": 56.5
     },
     {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 672.75,
+      "drop_pct": 53.2
+    },
+    {
       "asin": "B0DMG8NV94",
       "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
       "baseline": 5658.26,
       "price": 2942.3,
-      "drop_pct": 48.0
-    },
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 747.5,
       "drop_pct": 48.0
     },
     {
@@ -118,6 +118,13 @@
       "baseline": 374.0,
       "price": 255.0,
       "drop_pct": 31.8
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
