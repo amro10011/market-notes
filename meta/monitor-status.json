@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-08T23:50:40.189110+00:00",
+  "run_at": "2026-12-09T01:51:00.605874+00:00",
   "total": 4999,
-  "priced": 4363,
-  "blocked": 71,
-  "no_price": 232,
-  "out_of_stock": 333,
-  "priced_rate": 87.3,
+  "priced": 4398,
+  "blocked": 41,
+  "no_price": 228,
+  "out_of_stock": 332,
+  "priced_rate": 88.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1826,
-    "proxy": 3173
+    "direct": 1963,
+    "proxy": 3036
   },
   "duration_secs": null,
   "candidates": [
