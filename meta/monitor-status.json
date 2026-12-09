@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T14:16:44.576245+00:00",
+  "run_at": "2026-12-09T15:32:38.955634+00:00",
   "total": 4999,
-  "priced": 3258,
-  "blocked": 1317,
-  "no_price": 194,
-  "out_of_stock": 230,
-  "priced_rate": 65.2,
+  "priced": 4351,
+  "blocked": 85,
+  "no_price": 235,
+  "out_of_stock": 328,
+  "priced_rate": 87.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2080,
-    "proxy": 2919
+    "direct": 1768,
+    "proxy": 3231
   },
   "duration_secs": null,
   "candidates": [
@@ -34,6 +34,13 @@
       "baseline": 1437.5,
       "price": 672.75,
       "drop_pct": 53.2
+    },
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 299.25,
+      "drop_pct": 50.0
     },
     {
       "asin": "B0DMG8NV94",
@@ -74,8 +81,8 @@
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
-      "price": 4116.65,
-      "drop_pct": 36.7
+      "price": 3999.0,
+      "drop_pct": 38.5
     },
     {
       "asin": "B0CKL6FZZR",
@@ -111,6 +118,13 @@
       "baseline": 175.0,
       "price": 120.0,
       "drop_pct": 31.4
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
