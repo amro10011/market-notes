@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T22:37:39.085642+00:00",
+  "run_at": "2026-12-09T23:55:27.229655+00:00",
   "total": 4999,
-  "priced": 3913,
-  "blocked": 551,
-  "no_price": 228,
-  "out_of_stock": 307,
-  "priced_rate": 78.3,
+  "priced": 3365,
+  "blocked": 1190,
+  "no_price": 210,
+  "out_of_stock": 234,
+  "priced_rate": 67.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3339,
-    "proxy": 1660
+    "direct": 4305,
+    "proxy": 694
   },
   "duration_secs": null,
   "candidates": [
@@ -57,6 +57,13 @@
       "drop_pct": 41.9
     },
     {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
+    },
+    {
       "asin": "B0D9V6K8QQ",
       "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
       "baseline": 5192.7,
@@ -85,25 +92,18 @@
       "drop_pct": 34.9
     },
     {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
       "price": 3399.95,
       "drop_pct": 31.9
-    },
-    {
-      "asin": "B0B6HV8G94",
-      "name": "Fogg Realman Scent Pure Spicy Perfume , 100 Ml",
-      "baseline": 374.0,
-      "price": 255.0,
-      "drop_pct": 31.8
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
@@ -113,8 +113,18 @@
       "drop_pct": 30.2
     }
   ],
-  "gate_flips_7d": 0,
-  "gate_flips": [],
+  "gate_flips_7d": 1,
+  "gate_flips": [
+    {
+      "asin": "B0DTG93673",
+      "price": 33999.0,
+      "date": "2026-12-09",
+      "runs": [
+        "48369792315",
+        "48420834690"
+      ]
+    }
+  ],
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
