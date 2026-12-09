@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T19:36:29.668506+00:00",
+  "run_at": "2026-12-09T21:03:29.901777+00:00",
   "total": 4999,
-  "priced": 4248,
-  "blocked": 189,
-  "no_price": 240,
-  "out_of_stock": 322,
-  "priced_rate": 85.0,
+  "priced": 4015,
+  "blocked": 461,
+  "no_price": 225,
+  "out_of_stock": 298,
+  "priced_rate": 80.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1856,
-    "proxy": 3143
+    "direct": 3096,
+    "proxy": 1903
   },
   "duration_secs": null,
   "candidates": [
@@ -36,11 +36,11 @@
       "drop_pct": 53.2
     },
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 299.25,
-      "drop_pct": 50.0
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7
     },
     {
       "asin": "B0DMG8NV94",
@@ -50,18 +50,18 @@
       "drop_pct": 48.0
     },
     {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 12999.0,
-      "drop_pct": 45.5
-    },
-    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
       "price": 2478.21,
       "drop_pct": 41.9
+    },
+    {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
     },
     {
       "asin": "B0D9V6K8QQ",
@@ -90,6 +90,13 @@
       "baseline": 190.0,
       "price": 123.75,
       "drop_pct": 34.9
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
     },
     {
       "asin": "B0CG26X7SX",
