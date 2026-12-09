@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T12:26:13.897876+00:00",
+  "run_at": "2026-12-09T14:16:44.576245+00:00",
   "total": 4999,
-  "priced": 4392,
-  "blocked": 47,
-  "no_price": 237,
-  "out_of_stock": 323,
-  "priced_rate": 87.9,
+  "priced": 3258,
+  "blocked": 1317,
+  "no_price": 194,
+  "out_of_stock": 230,
+  "priced_rate": 65.2,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1859,
-    "proxy": 3140
+    "direct": 2080,
+    "proxy": 2919
   },
   "duration_secs": null,
   "candidates": [
@@ -92,13 +92,6 @@
       "drop_pct": 34.9
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
@@ -118,13 +111,6 @@
       "baseline": 175.0,
       "price": 120.0,
       "drop_pct": 31.4
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
