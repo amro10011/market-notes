@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T01:51:00.605874+00:00",
+  "run_at": "2026-12-09T03:01:20.402879+00:00",
   "total": 4999,
-  "priced": 4398,
-  "blocked": 41,
-  "no_price": 228,
-  "out_of_stock": 332,
-  "priced_rate": 88.0,
+  "priced": 4308,
+  "blocked": 145,
+  "no_price": 230,
+  "out_of_stock": 316,
+  "priced_rate": 86.2,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1963,
-    "proxy": 3036
+    "direct": 2495,
+    "proxy": 2504
   },
   "duration_secs": null,
   "candidates": [
@@ -62,13 +62,6 @@
       "baseline": 5192.7,
       "price": 3031.16,
       "drop_pct": 41.6
-    },
-    {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2236.26,
-      "drop_pct": 39.8
     },
     {
       "asin": "B0BRG448N8",
