@@ -1,19 +1,26 @@
 {
-  "run_at": "2026-12-09T03:01:20.402879+00:00",
+  "run_at": "2026-12-09T05:05:04.098728+00:00",
   "total": 4999,
-  "priced": 4308,
-  "blocked": 145,
-  "no_price": 230,
-  "out_of_stock": 316,
-  "priced_rate": 86.2,
+  "priced": 3765,
+  "blocked": 754,
+  "no_price": 217,
+  "out_of_stock": 263,
+  "priced_rate": 75.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2495,
-    "proxy": 2504
+    "direct": 3352,
+    "proxy": 1647
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 2718.49,
+      "drop_pct": 59.5
+    },
     {
       "asin": "B00F4XYCRU",
       "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
@@ -22,11 +29,11 @@
       "drop_pct": 56.7
     },
     {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 3020.54,
-      "drop_pct": 55.0
+      "asin": "B0CHW9NXLV",
+      "name": "Graco DuoRider Lightweight Double Pushchair, Suitable from Birth to Approx. 3 Years, Steeple Gray Fashion",
+      "baseline": 16406.25,
+      "price": 7137.96,
+      "drop_pct": 56.5
     },
     {
       "asin": "B0DMG8NV94",
@@ -50,6 +57,13 @@
       "drop_pct": 45.5
     },
     {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
+    },
+    {
       "asin": "B0HJW7G1LF",
       "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
       "baseline": 1153.95,
@@ -71,11 +85,11 @@
       "drop_pct": 38.5
     },
     {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2628.0,
-      "drop_pct": 38.4
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5896.34,
+      "drop_pct": 35.2
     },
     {
       "asin": "B09CTV6W8L",
@@ -104,13 +118,6 @@
       "baseline": 374.0,
       "price": 255.0,
       "drop_pct": 31.8
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
