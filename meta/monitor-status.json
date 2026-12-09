@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T11:12:06.683870+00:00",
+  "run_at": "2026-12-09T12:26:13.897876+00:00",
   "total": 4999,
-  "priced": 4391,
-  "blocked": 53,
+  "priced": 4392,
+  "blocked": 47,
   "no_price": 237,
-  "out_of_stock": 318,
-  "priced_rate": 87.8,
+  "out_of_stock": 323,
+  "priced_rate": 87.9,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 1822,
-    "proxy": 3177
+    "direct": 1859,
+    "proxy": 3140
   },
   "duration_secs": null,
   "candidates": [
@@ -27,13 +27,6 @@
       "baseline": 1750.0,
       "price": 757.51,
       "drop_pct": 56.7
-    },
-    {
-      "asin": "B0CHW9NXLV",
-      "name": "Graco DuoRider Lightweight Double Pushchair, Suitable from Birth to Approx. 3 Years, Steeple Gray Fashion",
-      "baseline": 16406.25,
-      "price": 7137.96,
-      "drop_pct": 56.5
     },
     {
       "asin": "B0DT6FLT94",
