@@ -1,32 +1,32 @@
 {
-  "run_at": "2026-12-10T18:23:44.844022+00:00",
+  "run_at": "2026-12-10T20:00:09.043911+00:00",
   "total": 5000,
-  "priced": 2685,
-  "blocked": 1153,
-  "no_price": 946,
-  "out_of_stock": 216,
-  "priced_rate": 53.7,
-  "light_pages": 793,
-  "light_rate": 15.9,
+  "priced": 3240,
+  "blocked": 38,
+  "no_price": 1427,
+  "out_of_stock": 295,
+  "priced_rate": 64.8,
+  "light_pages": 1266,
+  "light_rate": 25.3,
   "routes": {
-    "direct": 1736,
-    "proxy": 3264
+    "direct": 1975,
+    "proxy": 3025
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
     {
       "asin": "B00F4XYCRU",
       "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
       "baseline": 1750.0,
       "price": 757.51,
       "drop_pct": 56.7
-    },
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 672.75,
-      "drop_pct": 53.2
     },
     {
       "asin": "B0CBKQZXT7",
@@ -57,6 +57,13 @@
       "drop_pct": 41.6
     },
     {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
       "asin": "B0HJWCH544",
       "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
       "baseline": 299.25,
@@ -78,11 +85,18 @@
       "drop_pct": 35.2
     },
     {
-      "asin": "B09CTV6W8L",
-      "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
-      "baseline": 190.0,
-      "price": 123.75,
-      "drop_pct": 34.9
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
@@ -107,24 +121,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 24,
+      "light": 201,
       "total": 1250,
-      "rate": 1.9
+      "rate": 16.1
     },
     "1": {
-      "light": 229,
+      "light": 577,
       "total": 1250,
-      "rate": 18.3
+      "rate": 46.2
     },
     "2": {
-      "light": 8,
+      "light": 300,
       "total": 1250,
-      "rate": 0.6
+      "rate": 24.0
     },
     "3": {
-      "light": 532,
+      "light": 188,
       "total": 1250,
-      "rate": 42.6
+      "rate": 15.0
     }
   }
 }
