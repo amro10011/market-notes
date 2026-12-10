@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T18:30:12.357880+00:00",
+  "updated_at": "2026-12-10T19:00:04.076883+00:00",
   "items": [
     {
       "asin": "B00F4XYCRU",
@@ -7,7 +7,7 @@
       "baseline": 1750.0,
       "price": 757.51,
       "drop_pct": 56.7,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
@@ -16,7 +16,7 @@
       "baseline": 1437.5,
       "price": 672.75,
       "drop_pct": 53.2,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,7 +25,25 @@
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 2942.3,
+      "drop_pct": 48.0,
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9,
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
@@ -34,7 +52,7 @@
       "baseline": 5192.7,
       "price": 3031.16,
       "drop_pct": 41.6,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
@@ -43,7 +61,7 @@
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,25 +70,34 @@
       "baseline": 6499.0,
       "price": 3999.0,
       "drop_pct": 38.5,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5896.34,
+      "drop_pct": 35.2,
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4,
-      "run_at": "2026-12-10T15:39:05.138153+00:00",
+      "asin": "B09CTV6W8L",
+      "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
+      "baseline": 190.0,
+      "price": 123.75,
+      "drop_pct": 34.9,
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2,
+      "run_at": "2026-12-10T18:23:44.844022+00:00",
       "status": "pending_verify"
     }
   ]
