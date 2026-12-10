@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T03:34:01.077791+00:00",
+  "run_at": "2026-12-10T04:58:14.728139+00:00",
   "total": 4999,
-  "priced": 4330,
-  "blocked": 103,
-  "no_price": 240,
-  "out_of_stock": 326,
-  "priced_rate": 86.6,
+  "priced": 2486,
+  "blocked": 2197,
+  "no_price": 143,
+  "out_of_stock": 173,
+  "priced_rate": 49.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2195,
-    "proxy": 2804
+    "direct": 3157,
+    "proxy": 1842
   },
   "duration_secs": null,
   "candidates": [
@@ -36,25 +36,11 @@
       "drop_pct": 53.2
     },
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 299.25,
-      "drop_pct": 50.0
-    },
-    {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7
-    },
-    {
-      "asin": "B0DMG8NV94",
-      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
-      "baseline": 5658.26,
-      "price": 2942.3,
-      "drop_pct": 48.0
     },
     {
       "asin": "B0DTJNT7H7",
@@ -68,13 +54,6 @@
       "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
       "baseline": 1153.95,
       "price": 674.25,
-      "drop_pct": 41.6
-    },
-    {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 3031.16,
       "drop_pct": 41.6
     },
     {
@@ -106,13 +85,6 @@
       "drop_pct": 34.9
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
@@ -125,13 +97,6 @@
       "baseline": 175.0,
       "price": 120.0,
       "drop_pct": 31.4
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 1,
