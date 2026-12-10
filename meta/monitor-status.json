@@ -1,39 +1,32 @@
 {
-  "run_at": "2026-12-10T21:08:31.317397+00:00",
+  "run_at": "2026-12-10T22:49:01.620844+00:00",
   "total": 5000,
-  "priced": 2104,
-  "blocked": 2482,
-  "no_price": 232,
-  "out_of_stock": 182,
-  "priced_rate": 42.1,
-  "light_pages": 103,
-  "light_rate": 2.1,
+  "priced": 1623,
+  "blocked": 2461,
+  "no_price": 771,
+  "out_of_stock": 145,
+  "priced_rate": 32.5,
+  "light_pages": 677,
+  "light_rate": 13.5,
   "routes": {
-    "direct": 3818,
-    "proxy": 1182
+    "direct": 3111,
+    "proxy": 1889
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 2718.49,
+      "drop_pct": 59.5
     },
     {
-      "asin": "B00F4XYCRU",
-      "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
-      "baseline": 1750.0,
-      "price": 757.51,
-      "drop_pct": 56.7
-    },
-    {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2478.21,
-      "drop_pct": 41.9
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 2942.3,
+      "drop_pct": 48.0
     },
     {
       "asin": "B0D9V6K8QQ",
@@ -43,13 +36,6 @@
       "drop_pct": 41.6
     },
     {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
       "asin": "B0HJWCH544",
       "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
       "baseline": 299.25,
@@ -57,25 +43,11 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5896.34,
-      "drop_pct": 35.2
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
+      "asin": "B0CG26X7SX",
+      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
+      "baseline": 4990.0,
+      "price": 3399.95,
+      "drop_pct": 31.9
     },
     {
       "asin": "B0GQNZ9SJF",
@@ -115,9 +87,9 @@
       "rate": 0.0
     },
     "3": {
-      "light": 103,
+      "light": 677,
       "total": 1250,
-      "rate": 8.2
+      "rate": 54.2
     }
   }
 }
