@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T06:40:48.914622+00:00",
+  "run_at": "2026-12-10T08:39:29.676173+00:00",
   "total": 4999,
-  "priced": 4388,
-  "blocked": 38,
-  "no_price": 239,
-  "out_of_stock": 334,
-  "priced_rate": 87.8,
+  "priced": 4147,
+  "blocked": 314,
+  "no_price": 232,
+  "out_of_stock": 306,
+  "priced_rate": 83.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2127,
-    "proxy": 2872
+    "direct": 2140,
+    "proxy": 2859
   },
   "duration_secs": null,
   "candidates": [
@@ -97,13 +97,6 @@
       "baseline": 190.0,
       "price": 123.75,
       "drop_pct": 34.9
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
     },
     {
       "asin": "B0CG26X7SX",
