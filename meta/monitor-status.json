@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T10:00:42.295195+00:00",
+  "run_at": "2026-12-10T11:09:03.304786+00:00",
   "total": 4999,
-  "priced": 2772,
-  "blocked": 1862,
-  "no_price": 152,
-  "out_of_stock": 213,
-  "priced_rate": 55.5,
+  "priced": 3913,
+  "blocked": 586,
+  "no_price": 219,
+  "out_of_stock": 281,
+  "priced_rate": 78.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3077,
-    "proxy": 1922
+    "direct": 3089,
+    "proxy": 1910
   },
   "duration_secs": null,
   "candidates": [
@@ -36,6 +36,20 @@
       "drop_pct": 53.2
     },
     {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 299.25,
+      "drop_pct": 50.0
+    },
+    {
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7
+    },
+    {
       "asin": "B0DMG8NV94",
       "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
       "baseline": 5658.26,
@@ -48,13 +62,6 @@
       "baseline": 4269.0,
       "price": 2478.21,
       "drop_pct": 41.9
-    },
-    {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 674.25,
-      "drop_pct": 41.6
     },
     {
       "asin": "B0D9V6K8QQ",
@@ -85,6 +92,13 @@
       "drop_pct": 34.9
     },
     {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
@@ -99,25 +113,11 @@
       "drop_pct": 31.8
     },
     {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
-    },
-    {
       "asin": "B0GQNZ9SJF",
       "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
       "baseline": 4800.0,
       "price": 3351.9,
       "drop_pct": 30.2
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1731.59,
-      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 1,
