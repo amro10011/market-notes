@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T04:58:14.728139+00:00",
+  "run_at": "2026-12-10T05:18:01.422851+00:00",
   "total": 4999,
-  "priced": 2486,
-  "blocked": 2197,
-  "no_price": 143,
-  "out_of_stock": 173,
-  "priced_rate": 49.7,
+  "priced": 2697,
+  "blocked": 1941,
+  "no_price": 170,
+  "out_of_stock": 191,
+  "priced_rate": 54.0,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3157,
-    "proxy": 1842
+    "direct": 3588,
+    "proxy": 1411
   },
   "duration_secs": null,
   "candidates": [
@@ -36,6 +36,13 @@
       "drop_pct": 53.2
     },
     {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 299.25,
+      "drop_pct": 50.0
+    },
+    {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
       "baseline": 23850.0,
@@ -43,11 +50,11 @@
       "drop_pct": 49.7
     },
     {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2478.21,
-      "drop_pct": 41.9
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 2942.3,
+      "drop_pct": 48.0
     },
     {
       "asin": "B0HJW7G1LF",
@@ -57,18 +64,18 @@
       "drop_pct": 41.6
     },
     {
+      "asin": "B0D9V6K8QQ",
+      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
+      "baseline": 5192.7,
+      "price": 3031.16,
+      "drop_pct": 41.6
+    },
+    {
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
       "price": 4116.65,
       "drop_pct": 36.7
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
     },
     {
       "asin": "B0CKL6FZZR",
@@ -92,11 +99,18 @@
       "drop_pct": 31.9
     },
     {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1731.59,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 1,
