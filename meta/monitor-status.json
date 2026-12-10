@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T11:09:03.304786+00:00",
+  "run_at": "2026-12-10T12:28:58.530919+00:00",
   "total": 4999,
-  "priced": 3913,
-  "blocked": 586,
-  "no_price": 219,
-  "out_of_stock": 281,
-  "priced_rate": 78.3,
+  "priced": 4352,
+  "blocked": 60,
+  "no_price": 232,
+  "out_of_stock": 355,
+  "priced_rate": 87.1,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3089,
-    "proxy": 1910
+    "direct": 1955,
+    "proxy": 3044
   },
   "duration_secs": null,
   "candidates": [
@@ -64,6 +64,13 @@
       "drop_pct": 41.9
     },
     {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 674.25,
+      "drop_pct": 41.6
+    },
+    {
       "asin": "B0D9V6K8QQ",
       "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
       "baseline": 5192.7,
@@ -111,6 +118,13 @@
       "baseline": 374.0,
       "price": 255.0,
       "drop_pct": 31.8
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
