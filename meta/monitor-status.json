@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-09T23:55:27.229655+00:00",
+  "run_at": "2026-12-10T02:17:19.926086+00:00",
   "total": 4999,
-  "priced": 3365,
-  "blocked": 1190,
-  "no_price": 210,
-  "out_of_stock": 234,
-  "priced_rate": 67.3,
+  "priced": 4365,
+  "blocked": 56,
+  "no_price": 239,
+  "out_of_stock": 339,
+  "priced_rate": 87.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 4305,
-    "proxy": 694
+    "direct": 1828,
+    "proxy": 3171
   },
   "duration_secs": null,
   "candidates": [
@@ -34,6 +34,13 @@
       "baseline": 1437.5,
       "price": 672.75,
       "drop_pct": 53.2
+    },
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 299.25,
+      "drop_pct": 50.0
     },
     {
       "asin": "B0CBKQZXT7",
@@ -74,8 +81,15 @@
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
-      "price": 3999.0,
-      "drop_pct": 38.5
+      "price": 4116.65,
+      "drop_pct": 36.7
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
     },
     {
       "asin": "B0CKL6FZZR",
@@ -104,6 +118,13 @@
       "baseline": 4990.0,
       "price": 3399.95,
       "drop_pct": 31.9
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
