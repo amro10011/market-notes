@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T05:18:01.422851+00:00",
+  "run_at": "2026-12-10T06:40:48.914622+00:00",
   "total": 4999,
-  "priced": 2697,
-  "blocked": 1941,
-  "no_price": 170,
-  "out_of_stock": 191,
-  "priced_rate": 54.0,
+  "priced": 4388,
+  "blocked": 38,
+  "no_price": 239,
+  "out_of_stock": 334,
+  "priced_rate": 87.8,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3588,
-    "proxy": 1411
+    "direct": 2127,
+    "proxy": 2872
   },
   "duration_secs": null,
   "candidates": [
@@ -57,6 +57,13 @@
       "drop_pct": 48.0
     },
     {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
+    },
+    {
       "asin": "B0HJW7G1LF",
       "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
       "baseline": 1153.95,
@@ -92,11 +99,25 @@
       "drop_pct": 34.9
     },
     {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
       "asin": "B0CG26X7SX",
       "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
       "baseline": 4990.0,
       "price": 3399.95,
       "drop_pct": 31.9
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
     },
     {
       "asin": "B0GQNZ9SJF",
