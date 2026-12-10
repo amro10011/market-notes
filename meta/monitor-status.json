@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T15:39:05.138153+00:00",
-  "total": 4999,
-  "priced": 1648,
-  "blocked": 3121,
-  "no_price": 87,
-  "out_of_stock": 143,
-  "priced_rate": 33.0,
-  "light_pages": 0,
-  "light_rate": 0.0,
+  "run_at": "2026-12-10T18:23:44.844022+00:00",
+  "total": 5000,
+  "priced": 2685,
+  "blocked": 1153,
+  "no_price": 946,
+  "out_of_stock": 216,
+  "priced_rate": 53.7,
+  "light_pages": 793,
+  "light_rate": 15.9,
   "routes": {
-    "direct": 3985,
-    "proxy": 1014
+    "direct": 1736,
+    "proxy": 3264
   },
   "duration_secs": null,
   "candidates": [
@@ -36,6 +36,20 @@
       "drop_pct": 49.7
     },
     {
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 2942.3,
+      "drop_pct": 48.0
+    },
+    {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
+    },
+    {
       "asin": "B0D9V6K8QQ",
       "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
       "baseline": 5192.7,
@@ -57,18 +71,25 @@
       "drop_pct": 38.5
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5896.34,
+      "drop_pct": 35.2
     },
     {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
+      "asin": "B09CTV6W8L",
+      "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
+      "baseline": 190.0,
+      "price": 123.75,
+      "drop_pct": 34.9
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 1,
@@ -86,24 +107,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 0,
+      "light": 24,
       "total": 1250,
-      "rate": 0.0
+      "rate": 1.9
     },
     "1": {
-      "light": 0,
+      "light": 229,
       "total": 1250,
-      "rate": 0.0
+      "rate": 18.3
     },
     "2": {
-      "light": 0,
+      "light": 8,
       "total": 1250,
-      "rate": 0.0
+      "rate": 0.6
     },
     "3": {
-      "light": 0,
-      "total": 1249,
-      "rate": 0.0
+      "light": 532,
+      "total": 1250,
+      "rate": 42.6
     }
   }
 }
