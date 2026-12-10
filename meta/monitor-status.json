@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-10T20:00:09.043911+00:00",
+  "run_at": "2026-12-10T21:08:31.317397+00:00",
   "total": 5000,
-  "priced": 3240,
-  "blocked": 38,
-  "no_price": 1427,
-  "out_of_stock": 295,
-  "priced_rate": 64.8,
-  "light_pages": 1266,
-  "light_rate": 25.3,
+  "priced": 2104,
+  "blocked": 2482,
+  "no_price": 232,
+  "out_of_stock": 182,
+  "priced_rate": 42.1,
+  "light_pages": 103,
+  "light_rate": 2.1,
   "routes": {
-    "direct": 1975,
-    "proxy": 3025
+    "direct": 3818,
+    "proxy": 1182
   },
   "duration_secs": null,
   "candidates": [
@@ -27,20 +27,6 @@
       "baseline": 1750.0,
       "price": 757.51,
       "drop_pct": 56.7
-    },
-    {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 11999.0,
-      "drop_pct": 49.7
-    },
-    {
-      "asin": "B0DMG8NV94",
-      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
-      "baseline": 5658.26,
-      "price": 2942.3,
-      "drop_pct": 48.0
     },
     {
       "asin": "B0DTJNT7H7",
@@ -69,13 +55,6 @@
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
-    },
-    {
-      "asin": "B0BRG448N8",
-      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
-      "baseline": 6499.0,
-      "price": 3999.0,
-      "drop_pct": 38.5
     },
     {
       "asin": "B0CKL6FZZR",
@@ -121,24 +100,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 201,
+      "light": 0,
       "total": 1250,
-      "rate": 16.1
+      "rate": 0.0
     },
     "1": {
-      "light": 577,
+      "light": 0,
       "total": 1250,
-      "rate": 46.2
+      "rate": 0.0
     },
     "2": {
-      "light": 300,
+      "light": 0,
       "total": 1250,
-      "rate": 24.0
+      "rate": 0.0
     },
     "3": {
-      "light": 188,
+      "light": 103,
       "total": 1250,
-      "rate": 15.0
+      "rate": 8.2
     }
   }
 }
