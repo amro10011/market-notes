@@ -1,26 +1,19 @@
 {
-  "run_at": "2026-12-11T09:39:14.040029+00:00",
+  "run_at": "2026-12-11T14:14:35.043211+00:00",
   "total": 5000,
-  "priced": 1471,
-  "blocked": 660,
-  "no_price": 2737,
-  "out_of_stock": 132,
-  "priced_rate": 29.4,
-  "light_pages": 2660,
-  "light_rate": 53.2,
+  "priced": 1563,
+  "blocked": 3232,
+  "no_price": 82,
+  "out_of_stock": 123,
+  "priced_rate": 31.3,
+  "light_pages": 0,
+  "light_rate": 0.0,
   "routes": {
-    "direct": 1222,
-    "proxy": 3778
+    "direct": 4065,
+    "proxy": 935
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
     {
       "asin": "B0B7QMV8PQ",
       "name": "Umbrella Baby Stroller X5 Black",
@@ -29,11 +22,32 @@
       "drop_pct": 63.6
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 605.48,
+      "drop_pct": 57.9
+    },
+    {
+      "asin": "B0D9V6K8QQ",
+      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
+      "baseline": 5192.7,
+      "price": 2728.04,
+      "drop_pct": 47.5
+    },
+    {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5306.71,
+      "drop_pct": 41.7
     },
     {
       "asin": "B0BRG448N8",
@@ -43,13 +57,6 @@
       "drop_pct": 36.7
     },
     {
-      "asin": "B0DXN8174Y",
-      "name": "GB stroller Pockit+",
-      "baseline": 14242.5,
-      "price": 9113.77,
-      "drop_pct": 36.0
-    },
-    {
       "asin": "B0DF71MFX5",
       "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
       "baseline": 2475.0,
@@ -57,18 +64,11 @@
       "drop_pct": 35.4
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 2210.86,
+      "drop_pct": 32.4
     },
     {
       "asin": "B0F89CSXJD",
@@ -93,24 +93,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 504,
+      "light": 0,
       "total": 1250,
-      "rate": 40.3
+      "rate": 0.0
     },
     "1": {
-      "light": 728,
+      "light": 0,
       "total": 1250,
-      "rate": 58.2
+      "rate": 0.0
     },
     "2": {
-      "light": 969,
+      "light": 0,
       "total": 1250,
-      "rate": 77.5
+      "rate": 0.0
     },
     "3": {
-      "light": 459,
+      "light": 0,
       "total": 1250,
-      "rate": 36.7
+      "rate": 0.0
     }
   }
 }
