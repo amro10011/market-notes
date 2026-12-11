@@ -1,49 +1,76 @@
 {
-  "updated_at": "2026-12-11T08:00:03.821746+00:00",
+  "updated_at": "2026-12-11T09:00:01.791707+00:00",
   "items": [
     {
-      "asin": "B00F4XYCRU",
-      "name": "Dolu: My First Trike: Red, Blue, Yellow - Pedal Operated 3 Wheeled Bike, 2 Baskets, Indoor &amp; Outdoor Tricycle, Ride-On Toy, Kids &amp; Toddlers Ages 2+",
-      "baseline": 1750.0,
-      "price": 757.51,
-      "drop_pct": 56.7,
-      "run_at": "2026-12-11T02:16:16.740398+00:00",
+      "asin": "B0DMG8NV94",
+      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
+      "baseline": 5658.26,
+      "price": 2663.72,
+      "drop_pct": 52.9,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 3031.16,
-      "drop_pct": 41.6,
-      "run_at": "2026-12-11T02:16:16.740398+00:00",
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5896.34,
-      "drop_pct": 35.2,
-      "run_at": "2026-12-11T02:16:16.740398+00:00",
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4999.0,
+      "drop_pct": 37.5,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0CG26X7SX",
-      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
-      "baseline": 4990.0,
-      "price": 3399.95,
-      "drop_pct": 31.9,
-      "run_at": "2026-12-11T02:16:16.740398+00:00",
+      "asin": "B0DXN8174Y",
+      "name": "GB stroller Pockit+",
+      "baseline": 14242.5,
+      "price": 9113.77,
+      "drop_pct": 36.0,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2,
-      "run_at": "2026-12-11T02:16:16.740398+00:00",
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 653.52,
+      "drop_pct": 33.8,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0F89CSXJD",
+      "name": "PUMA Men's Court Classic Lux Sports Shoe, White-Mauve Mist-Gold, 42 EU",
+      "baseline": 4415.0,
+      "price": 3086.59,
+      "drop_pct": 30.1,
+      "run_at": "2026-12-11T08:26:18.004903+00:00",
       "status": "pending_verify"
     }
   ]
