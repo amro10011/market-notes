@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-11T17:04:22.304081+00:00",
+  "run_at": "2026-12-11T18:22:42.863347+00:00",
   "total": 5000,
-  "priced": 1604,
-  "blocked": 3165,
-  "no_price": 94,
-  "out_of_stock": 137,
-  "priced_rate": 32.1,
-  "light_pages": 0,
-  "light_rate": 0.0,
+  "priced": 1435,
+  "blocked": 2007,
+  "no_price": 1412,
+  "out_of_stock": 146,
+  "priced_rate": 28.7,
+  "light_pages": 1339,
+  "light_rate": 26.8,
   "routes": {
-    "direct": 3988,
-    "proxy": 1012
+    "direct": 3047,
+    "proxy": 1953
   },
   "duration_secs": null,
   "candidates": [
@@ -20,48 +20,6 @@
       "baseline": 5658.26,
       "price": 2663.72,
       "drop_pct": 52.9
-    },
-    {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 2728.04,
-      "drop_pct": 47.5
-    },
-    {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5306.71,
-      "drop_pct": 41.7
-    },
-    {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0DXN8174Y",
-      "name": "GB stroller Pockit+",
-      "baseline": 14242.5,
-      "price": 9113.77,
-      "drop_pct": 36.0
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
-    },
-    {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 999.06,
-      "drop_pct": 34.3
     },
     {
       "asin": "B0G5Q646CF",
@@ -76,13 +34,6 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
-    },
-    {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 2210.86,
-      "drop_pct": 32.4
     },
     {
       "asin": "B0HCM4PSBJ",
@@ -119,14 +70,14 @@
       "rate": 0.0
     },
     "1": {
-      "light": 0,
+      "light": 784,
       "total": 1250,
-      "rate": 0.0
+      "rate": 62.7
     },
     "2": {
-      "light": 0,
+      "light": 555,
       "total": 1250,
-      "rate": 0.0
+      "rate": 44.4
     },
     "3": {
       "light": 0,
