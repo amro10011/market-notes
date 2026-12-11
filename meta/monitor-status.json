@@ -1,46 +1,46 @@
 {
-  "run_at": "2026-12-11T21:04:54.366299+00:00",
+  "run_at": "2026-12-11T22:22:22.641895+00:00",
   "total": 5000,
-  "priced": 1597,
-  "blocked": 2696,
-  "no_price": 569,
-  "out_of_stock": 138,
-  "priced_rate": 31.9,
-  "light_pages": 500,
-  "light_rate": 10.0,
+  "priced": 1241,
+  "blocked": 2386,
+  "no_price": 1265,
+  "out_of_stock": 108,
+  "priced_rate": 24.8,
+  "light_pages": 1210,
+  "light_rate": 24.2,
   "routes": {
-    "direct": 3812,
-    "proxy": 1188
+    "direct": 2955,
+    "proxy": 2045
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0DMG8NV94",
-      "name": "Baby Stroller With Double Stick,baby foldable stroller for travel, light weight k10",
-      "baseline": 5658.26,
-      "price": 2663.72,
-      "drop_pct": 52.9
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
     },
     {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 2728.04,
-      "drop_pct": 47.5
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 605.48,
+      "drop_pct": 57.9
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
     },
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 331.81,
-      "drop_pct": 34.4
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 2210.86,
+      "drop_pct": 32.4
     },
     {
       "asin": "B0HCM4PSBJ",
@@ -50,11 +50,11 @@
       "drop_pct": 31.4
     },
     {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
+      "asin": "B0F89CSXJD",
+      "name": "PUMA Men's Court Classic Lux Sports Shoe, White-Mauve Mist-Gold, 42 EU",
+      "baseline": 4415.0,
+      "price": 3086.59,
+      "drop_pct": 30.1
     }
   ],
   "gate_flips_7d": 1,
@@ -72,24 +72,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 105,
+      "light": 682,
       "total": 1250,
-      "rate": 8.4
+      "rate": 54.6
     },
     "1": {
-      "light": 105,
+      "light": 528,
       "total": 1250,
-      "rate": 8.4
+      "rate": 42.2
     },
     "2": {
-      "light": 121,
+      "light": 0,
       "total": 1250,
-      "rate": 9.7
+      "rate": 0.0
     },
     "3": {
-      "light": 169,
+      "light": 0,
       "total": 1250,
-      "rate": 13.5
+      "rate": 0.0
     }
   }
 }
