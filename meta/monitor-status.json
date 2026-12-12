@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-12T09:12:16.950215+00:00",
+  "run_at": "2026-12-12T10:42:46.624320+00:00",
   "total": 5000,
-  "priced": 243,
-  "blocked": 68,
-  "no_price": 4655,
-  "out_of_stock": 34,
+  "priced": 244,
+  "blocked": 26,
+  "no_price": 4702,
+  "out_of_stock": 28,
   "priced_rate": 4.9,
-  "light_pages": 4643,
-  "light_rate": 92.9,
+  "light_pages": 4694,
+  "light_rate": 93.9,
   "routes": {
-    "direct": 656,
-    "proxy": 4344
+    "direct": 485,
+    "proxy": 4515
   },
   "duration_secs": null,
   "candidates": [],
@@ -29,24 +29,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1158,
+      "light": 1131,
       "total": 1250,
-      "rate": 92.6
+      "rate": 90.5
     },
     "1": {
-      "light": 1206,
+      "light": 1200,
       "total": 1250,
-      "rate": 96.5
+      "rate": 96.0
     },
     "2": {
-      "light": 1124,
+      "light": 1180,
       "total": 1250,
-      "rate": 89.9
+      "rate": 94.4
     },
     "3": {
-      "light": 1155,
+      "light": 1183,
       "total": 1250,
-      "rate": 92.4
+      "rate": 94.6
     }
   }
 }
