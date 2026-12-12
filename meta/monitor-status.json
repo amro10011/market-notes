@@ -1,25 +1,25 @@
 {
-  "run_at": "2026-12-12T13:47:40.401511+00:00",
+  "run_at": "2026-12-12T22:36:08.192039+00:00",
   "total": 5000,
-  "priced": 182,
-  "blocked": 27,
-  "no_price": 4768,
-  "out_of_stock": 23,
-  "priced_rate": 3.6,
-  "light_pages": 4765,
-  "light_rate": 95.3,
+  "priced": 381,
+  "blocked": 74,
+  "no_price": 4502,
+  "out_of_stock": 43,
+  "priced_rate": 7.6,
+  "light_pages": 4485,
+  "light_rate": 89.7,
   "routes": {
-    "direct": 398,
-    "proxy": 4602
+    "direct": 874,
+    "proxy": 4126
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0H3FLB963",
-      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
-      "baseline": 539.1,
-      "price": 299.0,
-      "drop_pct": 44.5
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
     },
     {
       "asin": "B0HCM4PSBJ",
@@ -27,6 +27,13 @@
       "baseline": 175.0,
       "price": 120.0,
       "drop_pct": 31.4
+    },
+    {
+      "asin": "B00LIQCEE0",
+      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
+      "baseline": 1999.0,
+      "price": 1399.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 1,
@@ -44,24 +51,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1156,
+      "light": 1148,
       "total": 1250,
-      "rate": 92.5
+      "rate": 91.8
     },
     "1": {
-      "light": 1189,
+      "light": 1179,
       "total": 1250,
-      "rate": 95.1
+      "rate": 94.3
     },
     "2": {
-      "light": 1205,
+      "light": 1053,
       "total": 1250,
-      "rate": 96.4
+      "rate": 84.2
     },
     "3": {
-      "light": 1215,
+      "light": 1105,
       "total": 1250,
-      "rate": 97.2
+      "rate": 88.4
     }
   }
 }
