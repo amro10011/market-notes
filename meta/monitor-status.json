@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-11T22:22:22.641895+00:00",
+  "run_at": "2026-12-12T00:00:49.849262+00:00",
   "total": 5000,
-  "priced": 1241,
-  "blocked": 2386,
-  "no_price": 1265,
-  "out_of_stock": 108,
-  "priced_rate": 24.8,
-  "light_pages": 1210,
-  "light_rate": 24.2,
+  "priced": 1474,
+  "blocked": 2595,
+  "no_price": 801,
+  "out_of_stock": 130,
+  "priced_rate": 29.5,
+  "light_pages": 721,
+  "light_rate": 14.4,
   "routes": {
-    "direct": 2955,
-    "proxy": 2045
+    "direct": 3864,
+    "proxy": 1136
   },
   "duration_secs": null,
   "candidates": [
@@ -20,6 +20,13 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9
+    },
+    {
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 2446.64,
+      "drop_pct": 63.6
     },
     {
       "asin": "B0DT6FLT94",
@@ -36,25 +43,53 @@
       "drop_pct": 41.9
     },
     {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5306.71,
+      "drop_pct": 41.7
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4999.0,
+      "drop_pct": 37.5
+    },
+    {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 331.81,
+      "drop_pct": 34.4
+    },
+    {
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 653.52,
+      "drop_pct": 33.8
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
       "asin": "B0FK3PTT6T",
       "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
       "baseline": 3270.28,
       "price": 2210.86,
       "drop_pct": 32.4
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
-    },
-    {
-      "asin": "B0F89CSXJD",
-      "name": "PUMA Men's Court Classic Lux Sports Shoe, White-Mauve Mist-Gold, 42 EU",
-      "baseline": 4415.0,
-      "price": 3086.59,
-      "drop_pct": 30.1
     }
   ],
   "gate_flips_7d": 1,
@@ -72,19 +107,19 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 682,
+      "light": 422,
       "total": 1250,
-      "rate": 54.6
+      "rate": 33.8
     },
     "1": {
-      "light": 528,
-      "total": 1250,
-      "rate": 42.2
-    },
-    "2": {
       "light": 0,
       "total": 1250,
       "rate": 0.0
+    },
+    "2": {
+      "light": 299,
+      "total": 1250,
+      "rate": 23.9
     },
     "3": {
       "light": 0,
