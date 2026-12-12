@@ -1,19 +1,34 @@
 {
-  "run_at": "2026-12-12T10:42:46.624320+00:00",
+  "run_at": "2026-12-12T13:47:40.401511+00:00",
   "total": 5000,
-  "priced": 244,
-  "blocked": 26,
-  "no_price": 4702,
-  "out_of_stock": 28,
-  "priced_rate": 4.9,
-  "light_pages": 4694,
-  "light_rate": 93.9,
+  "priced": 182,
+  "blocked": 27,
+  "no_price": 4768,
+  "out_of_stock": 23,
+  "priced_rate": 3.6,
+  "light_pages": 4765,
+  "light_rate": 95.3,
   "routes": {
-    "direct": 485,
-    "proxy": 4515
+    "direct": 398,
+    "proxy": 4602
   },
   "duration_secs": null,
-  "candidates": [],
+  "candidates": [
+    {
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5
+    },
+    {
+      "asin": "B0HCM4PSBJ",
+      "name": "Women&#x27;s Shoulder Bag - Garnet",
+      "baseline": 175.0,
+      "price": 120.0,
+      "drop_pct": 31.4
+    }
+  ],
   "gate_flips_7d": 1,
   "gate_flips": [
     {
@@ -29,24 +44,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1131,
+      "light": 1156,
       "total": 1250,
-      "rate": 90.5
+      "rate": 92.5
     },
     "1": {
-      "light": 1200,
+      "light": 1189,
       "total": 1250,
-      "rate": 96.0
+      "rate": 95.1
     },
     "2": {
-      "light": 1180,
+      "light": 1205,
       "total": 1250,
-      "rate": 94.4
+      "rate": 96.4
     },
     "3": {
-      "light": 1183,
+      "light": 1215,
       "total": 1250,
-      "rate": 94.6
+      "rate": 97.2
     }
   }
 }
