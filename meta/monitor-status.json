@@ -1,25 +1,32 @@
 {
-  "run_at": "2026-12-13T09:31:33.642510+00:00",
+  "run_at": "2026-12-13T13:24:04.980293+00:00",
   "total": 5000,
-  "priced": 289,
-  "blocked": 114,
-  "no_price": 4554,
-  "out_of_stock": 43,
-  "priced_rate": 5.8,
-  "light_pages": 4540,
-  "light_rate": 90.8,
+  "priced": 294,
+  "blocked": 97,
+  "no_price": 4576,
+  "out_of_stock": 33,
+  "priced_rate": 5.9,
+  "light_pages": 4560,
+  "light_rate": 91.2,
   "routes": {
-    "direct": 664,
-    "proxy": 4336
+    "direct": 179,
+    "proxy": 4821
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 679.9,
+      "drop_pct": 41.1
+    },
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 2210.86,
+      "drop_pct": 32.4
     }
   ],
   "gate_flips_7d": 1,
@@ -37,24 +44,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1132,
+      "light": 1089,
       "total": 1250,
-      "rate": 90.6
+      "rate": 87.1
     },
     "1": {
-      "light": 1209,
+      "light": 1142,
       "total": 1250,
-      "rate": 96.7
+      "rate": 91.4
     },
     "2": {
-      "light": 1085,
+      "light": 1188,
       "total": 1250,
-      "rate": 86.8
+      "rate": 95.0
     },
     "3": {
-      "light": 1114,
+      "light": 1141,
       "total": 1250,
-      "rate": 89.1
+      "rate": 91.3
     }
   }
 }
