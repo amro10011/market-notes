@@ -1,19 +1,90 @@
 {
-  "run_at": "2026-12-13T19:39:31.593264+00:00",
+  "run_at": "2026-12-13T22:13:33.197208+00:00",
   "total": 5000,
-  "priced": 134,
-  "blocked": 30,
-  "no_price": 4827,
-  "out_of_stock": 9,
-  "priced_rate": 2.7,
-  "light_pages": 4824,
-  "light_rate": 96.5,
+  "priced": 1392,
+  "blocked": 2497,
+  "no_price": 979,
+  "out_of_stock": 132,
+  "priced_rate": 27.8,
+  "light_pages": 894,
+  "light_rate": 17.9,
   "routes": {
-    "direct": 112,
-    "proxy": 4888
+    "direct": 3439,
+    "proxy": 1561
   },
   "duration_secs": null,
-  "candidates": [],
+  "candidates": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
+    {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 550.0,
+      "drop_pct": 45.8
+    },
+    {
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5
+    },
+    {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 679.9,
+      "drop_pct": 41.1
+    },
+    {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 3999.0,
+      "drop_pct": 38.5
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4999.0,
+      "drop_pct": 37.5
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B00LIQCEE0",
+      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
+      "baseline": 1999.0,
+      "price": 1399.0,
+      "drop_pct": 30.0
+    }
+  ],
   "gate_flips_7d": 1,
   "gate_flips": [
     {
@@ -29,24 +100,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1189,
+      "light": 0,
       "total": 1250,
-      "rate": 95.1
+      "rate": 0.0
     },
     "1": {
-      "light": 1185,
+      "light": 0,
       "total": 1250,
-      "rate": 94.8
+      "rate": 0.0
     },
     "2": {
-      "light": 1220,
+      "light": 894,
       "total": 1250,
-      "rate": 97.6
+      "rate": 71.5
     },
     "3": {
-      "light": 1230,
+      "light": 0,
       "total": 1250,
-      "rate": 98.4
+      "rate": 0.0
     }
   }
 }
