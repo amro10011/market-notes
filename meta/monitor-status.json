@@ -1,32 +1,60 @@
 {
-  "run_at": "2026-12-13T13:24:04.980293+00:00",
+  "run_at": "2026-12-13T13:59:19.071730+00:00",
   "total": 5000,
-  "priced": 294,
-  "blocked": 97,
-  "no_price": 4576,
-  "out_of_stock": 33,
-  "priced_rate": 5.9,
-  "light_pages": 4560,
-  "light_rate": 91.2,
+  "priced": 967,
+  "blocked": 1242,
+  "no_price": 2705,
+  "out_of_stock": 86,
+  "priced_rate": 19.3,
+  "light_pages": 2652,
+  "light_rate": 53.0,
   "routes": {
-    "direct": 179,
-    "proxy": 4821
+    "direct": 4172,
+    "proxy": 828
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 679.9,
-      "drop_pct": 41.1
+      "asin": "B0D9V6K8QQ",
+      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
+      "baseline": 5192.7,
+      "price": 2728.04,
+      "drop_pct": 47.5
     },
     {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 2210.86,
-      "drop_pct": 32.4
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5306.71,
+      "drop_pct": 41.7
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 1,
@@ -44,24 +72,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1089,
+      "light": 726,
       "total": 1250,
-      "rate": 87.1
+      "rate": 58.1
     },
     "1": {
-      "light": 1142,
+      "light": 649,
       "total": 1250,
-      "rate": 91.4
+      "rate": 51.9
     },
     "2": {
-      "light": 1188,
+      "light": 680,
       "total": 1250,
-      "rate": 95.0
+      "rate": 54.4
     },
     "3": {
-      "light": 1141,
+      "light": 597,
       "total": 1250,
-      "rate": 91.3
+      "rate": 47.8
     }
   }
 }
