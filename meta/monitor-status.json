@@ -1,62 +1,19 @@
 {
-  "run_at": "2026-12-13T13:59:19.071730+00:00",
+  "run_at": "2026-12-13T19:39:31.593264+00:00",
   "total": 5000,
-  "priced": 967,
-  "blocked": 1242,
-  "no_price": 2705,
-  "out_of_stock": 86,
-  "priced_rate": 19.3,
-  "light_pages": 2652,
-  "light_rate": 53.0,
+  "priced": 134,
+  "blocked": 30,
+  "no_price": 4827,
+  "out_of_stock": 9,
+  "priced_rate": 2.7,
+  "light_pages": 4824,
+  "light_rate": 96.5,
   "routes": {
-    "direct": 4172,
-    "proxy": 828
+    "direct": 112,
+    "proxy": 4888
   },
   "duration_secs": null,
-  "candidates": [
-    {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 2728.04,
-      "drop_pct": 47.5
-    },
-    {
-      "asin": "B0H3FLB963",
-      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
-      "baseline": 539.1,
-      "price": 299.0,
-      "drop_pct": 44.5
-    },
-    {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5306.71,
-      "drop_pct": 41.7
-    },
-    {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
-    }
-  ],
+  "candidates": [],
   "gate_flips_7d": 1,
   "gate_flips": [
     {
@@ -72,24 +29,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 726,
+      "light": 1189,
       "total": 1250,
-      "rate": 58.1
+      "rate": 95.1
     },
     "1": {
-      "light": 649,
+      "light": 1185,
       "total": 1250,
-      "rate": 51.9
+      "rate": 94.8
     },
     "2": {
-      "light": 680,
+      "light": 1220,
       "total": 1250,
-      "rate": 54.4
+      "rate": 97.6
     },
     "3": {
-      "light": 597,
+      "light": 1230,
       "total": 1250,
-      "rate": 47.8
+      "rate": 98.4
     }
   }
 }
