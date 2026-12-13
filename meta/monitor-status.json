@@ -1,41 +1,19 @@
 {
-  "run_at": "2026-12-12T22:36:08.192039+00:00",
+  "run_at": "2026-12-13T02:10:28.634351+00:00",
   "total": 5000,
-  "priced": 381,
-  "blocked": 74,
-  "no_price": 4502,
-  "out_of_stock": 43,
-  "priced_rate": 7.6,
-  "light_pages": 4485,
-  "light_rate": 89.7,
+  "priced": 92,
+  "blocked": 101,
+  "no_price": 4796,
+  "out_of_stock": 11,
+  "priced_rate": 1.8,
+  "light_pages": 4788,
+  "light_rate": 95.8,
   "routes": {
-    "direct": 874,
-    "proxy": 4126
+    "direct": 362,
+    "proxy": 4638
   },
   "duration_secs": null,
-  "candidates": [
-    {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
-    {
-      "asin": "B0HCM4PSBJ",
-      "name": "Women&#x27;s Shoulder Bag - Garnet",
-      "baseline": 175.0,
-      "price": 120.0,
-      "drop_pct": 31.4
-    },
-    {
-      "asin": "B00LIQCEE0",
-      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
-      "baseline": 1999.0,
-      "price": 1399.0,
-      "drop_pct": 30.0
-    }
-  ],
+  "candidates": [],
   "gate_flips_7d": 1,
   "gate_flips": [
     {
@@ -51,24 +29,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1148,
+      "light": 1198,
       "total": 1250,
-      "rate": 91.8
+      "rate": 95.8
     },
     "1": {
-      "light": 1179,
+      "light": 1185,
       "total": 1250,
-      "rate": 94.3
+      "rate": 94.8
     },
     "2": {
-      "light": 1053,
+      "light": 1194,
       "total": 1250,
-      "rate": 84.2
+      "rate": 95.5
     },
     "3": {
-      "light": 1105,
+      "light": 1211,
       "total": 1250,
-      "rate": 88.4
+      "rate": 96.9
     }
   }
 }
