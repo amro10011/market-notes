@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T04:00:01.481594+00:00",
+  "updated_at": "2026-12-14T04:30:01.183521+00:00",
   "items": [
     {
-      "asin": "B0D9V6K8QQ",
-      "name": "G Baby (G22) stroller baby/Kids Travel Stroller Reversible Handle, LIGHTWEIGHT, COMPACT DESIGN,Mosquito Net,Advanced Stroller with Rocker_Navy",
-      "baseline": 5192.7,
-      "price": 2728.04,
-      "drop_pct": 47.5,
-      "run_at": "2026-12-13T13:59:19.071730+00:00",
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 605.48,
+      "drop_pct": 57.9,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
       "status": "pending_verify"
     },
     {
@@ -16,34 +16,52 @@
       "baseline": 539.1,
       "price": 299.0,
       "drop_pct": 44.5,
-      "run_at": "2026-12-13T13:59:19.071730+00:00",
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5306.71,
-      "drop_pct": 41.7,
-      "run_at": "2026-12-13T13:59:19.071730+00:00",
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 679.9,
+      "drop_pct": 41.1,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9,
-      "run_at": "2026-12-13T13:59:19.071730+00:00",
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4999.0,
+      "drop_pct": 37.5,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9,
-      "run_at": "2026-12-13T13:59:19.071730+00:00",
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CL58P56Q",
+      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
+      "baseline": 1060.53,
+      "price": 717.66,
+      "drop_pct": 32.3,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,7 +70,16 @@
       "baseline": 4800.0,
       "price": 3351.9,
       "drop_pct": 30.2,
-      "run_at": "2026-12-13T13:59:19.071730+00:00",
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B00LIQCEE0",
+      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
+      "baseline": 1999.0,
+      "price": 1399.0,
+      "drop_pct": 30.0,
+      "run_at": "2026-12-14T02:20:52.253877+00:00",
       "status": "pending_verify"
     }
   ]
