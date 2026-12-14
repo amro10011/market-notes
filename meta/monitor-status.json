@@ -1,32 +1,32 @@
 {
-  "run_at": "2026-12-14T07:03:29.669013+00:00",
+  "run_at": "2026-12-14T09:08:33.481628+00:00",
   "total": 5000,
-  "priced": 915,
-  "blocked": 3561,
-  "no_price": 440,
-  "out_of_stock": 84,
-  "priced_rate": 18.3,
-  "light_pages": 389,
-  "light_rate": 7.8,
+  "priced": 1251,
+  "blocked": 3457,
+  "no_price": 161,
+  "out_of_stock": 131,
+  "priced_rate": 25.0,
+  "light_pages": 87,
+  "light_rate": 1.7,
   "routes": {
-    "direct": 4041,
-    "proxy": 959
+    "direct": 4094,
+    "proxy": 906
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
       "price": 179.9,
-      "drop_pct": 66.3
+      "drop_pct": 69.9
     },
     {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2478.21,
-      "drop_pct": 41.9
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 550.0,
+      "drop_pct": 45.8
     },
     {
       "asin": "B0HJVPH391",
@@ -36,11 +36,18 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 612.5,
-      "drop_pct": 37.9
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4999.0,
+      "drop_pct": 37.5
     },
     {
       "asin": "B0HCZ1SZ54",
@@ -57,11 +64,25 @@
       "drop_pct": 36.3
     },
     {
-      "asin": "B0GZNXG9GF",
-      "name": "Rexona Men Thermocool 72H+ Antiperspirant Deodorant Spray, Cooling Menthol &amp; Blue Lavender, Advanced Protection, 150ml",
-      "baseline": 169.99,
-      "price": 111.53,
-      "drop_pct": 34.4
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3
+    },
+    {
+      "asin": "B0GG7KZVV7",
+      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
+      "baseline": 4242.05,
+      "price": 2891.38,
+      "drop_pct": 31.8
+    },
+    {
+      "asin": "B0B6HV8G94",
+      "name": "Fogg Realman Scent Pure Spicy Perfume , 100 Ml",
+      "baseline": 374.0,
+      "price": 255.0,
+      "drop_pct": 31.8
     },
     {
       "asin": "B00LIQCEE0",
@@ -86,9 +107,9 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 389,
+      "light": 87,
       "total": 1250,
-      "rate": 31.1
+      "rate": 7.0
     },
     "1": {
       "light": 0,
