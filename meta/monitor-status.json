@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-14T09:08:33.481628+00:00",
+  "run_at": "2026-12-14T17:05:06.889187+00:00",
   "total": 5000,
-  "priced": 1251,
-  "blocked": 3457,
-  "no_price": 161,
-  "out_of_stock": 131,
-  "priced_rate": 25.0,
-  "light_pages": 87,
-  "light_rate": 1.7,
+  "priced": 1092,
+  "blocked": 1182,
+  "no_price": 2615,
+  "out_of_stock": 111,
+  "priced_rate": 21.8,
+  "light_pages": 2557,
+  "light_rate": 51.1,
   "routes": {
-    "direct": 4094,
-    "proxy": 906
+    "direct": 1469,
+    "proxy": 3531
   },
   "duration_secs": null,
   "candidates": [
@@ -22,22 +22,15 @@
       "drop_pct": 69.9
     },
     {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 550.0,
-      "drop_pct": 45.8
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 298.63,
+      "drop_pct": 40.9
     },
     {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
@@ -50,13 +43,6 @@
       "drop_pct": 37.5
     },
     {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2355.21,
-      "drop_pct": 36.6
-    },
-    {
       "asin": "B0FK3PTT6T",
       "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
       "baseline": 3270.28,
@@ -64,25 +50,11 @@
       "drop_pct": 36.3
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 999.06,
-      "drop_pct": 34.3
-    },
-    {
-      "asin": "B0GG7KZVV7",
-      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
-      "baseline": 4242.05,
-      "price": 2891.38,
-      "drop_pct": 31.8
-    },
-    {
-      "asin": "B0B6HV8G94",
-      "name": "Fogg Realman Scent Pure Spicy Perfume , 100 Ml",
-      "baseline": 374.0,
-      "price": 255.0,
-      "drop_pct": 31.8
+      "asin": "B0CL58P56Q",
+      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
+      "baseline": 1060.53,
+      "price": 717.66,
+      "drop_pct": 32.3
     },
     {
       "asin": "B00LIQCEE0",
@@ -107,24 +79,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 87,
+      "light": 653,
       "total": 1250,
-      "rate": 7.0
+      "rate": 52.2
     },
     "1": {
-      "light": 0,
+      "light": 490,
       "total": 1250,
-      "rate": 0.0
+      "rate": 39.2
     },
     "2": {
-      "light": 0,
+      "light": 895,
       "total": 1250,
-      "rate": 0.0
+      "rate": 71.6
     },
     "3": {
-      "light": 0,
+      "light": 519,
       "total": 1250,
-      "rate": 0.0
+      "rate": 41.5
     }
   }
 }
