@@ -1,74 +1,67 @@
 {
-  "run_at": "2026-12-14T02:20:52.253877+00:00",
+  "run_at": "2026-12-14T07:03:29.669013+00:00",
   "total": 5000,
-  "priced": 1072,
-  "blocked": 2429,
-  "no_price": 1410,
-  "out_of_stock": 89,
-  "priced_rate": 21.4,
-  "light_pages": 1346,
-  "light_rate": 26.9,
+  "priced": 915,
+  "blocked": 3561,
+  "no_price": 440,
+  "out_of_stock": 84,
+  "priced_rate": 18.3,
+  "light_pages": 389,
+  "light_rate": 7.8,
   "routes": {
-    "direct": 3313,
-    "proxy": 1687
+    "direct": 4041,
+    "proxy": 959
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 605.48,
-      "drop_pct": 57.9
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
-      "asin": "B0H3FLB963",
-      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
-      "baseline": 539.1,
-      "price": 299.0,
-      "drop_pct": 44.5
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
     },
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 679.9,
-      "drop_pct": 41.1
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
     },
     {
-      "asin": "B0B3JBYXG8",
-      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
-      "baseline": 7999.0,
-      "price": 4999.0,
-      "drop_pct": 37.5
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 612.5,
+      "drop_pct": 37.9
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 999.06,
-      "drop_pct": 34.3
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2355.21,
+      "drop_pct": 36.6
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 2084.78,
+      "drop_pct": 36.3
     },
     {
-      "asin": "B0CL58P56Q",
-      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
-      "baseline": 1060.53,
-      "price": 717.66,
-      "drop_pct": 32.3
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
+      "asin": "B0GZNXG9GF",
+      "name": "Rexona Men Thermocool 72H+ Antiperspirant Deodorant Spray, Cooling Menthol &amp; Blue Lavender, Advanced Protection, 150ml",
+      "baseline": 169.99,
+      "price": 111.53,
+      "drop_pct": 34.4
     },
     {
       "asin": "B00LIQCEE0",
@@ -93,14 +86,14 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1100,
+      "light": 389,
       "total": 1250,
-      "rate": 88.0
+      "rate": 31.1
     },
     "1": {
-      "light": 246,
+      "light": 0,
       "total": 1250,
-      "rate": 19.7
+      "rate": 0.0
     },
     "2": {
       "light": 0,
