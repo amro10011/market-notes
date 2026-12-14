@@ -1,32 +1,25 @@
 {
-  "run_at": "2026-12-13T22:13:33.197208+00:00",
+  "run_at": "2026-12-14T02:20:52.253877+00:00",
   "total": 5000,
-  "priced": 1392,
-  "blocked": 2497,
-  "no_price": 979,
-  "out_of_stock": 132,
-  "priced_rate": 27.8,
-  "light_pages": 894,
-  "light_rate": 17.9,
+  "priced": 1072,
+  "blocked": 2429,
+  "no_price": 1410,
+  "out_of_stock": 89,
+  "priced_rate": 21.4,
+  "light_pages": 1346,
+  "light_rate": 26.9,
   "routes": {
-    "direct": 3439,
-    "proxy": 1561
+    "direct": 3313,
+    "proxy": 1687
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 550.0,
-      "drop_pct": 45.8
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 605.48,
+      "drop_pct": 57.9
     },
     {
       "asin": "B0H3FLB963",
@@ -43,27 +36,6 @@
       "drop_pct": 41.1
     },
     {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0BRG448N8",
-      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
-      "baseline": 6499.0,
-      "price": 3999.0,
-      "drop_pct": 38.5
-    },
-    {
       "asin": "B0B3JBYXG8",
       "name": "BRAUN SHAVER 51-B1000s BLU EURO",
       "baseline": 7999.0,
@@ -71,11 +43,32 @@
       "drop_pct": 37.5
     },
     {
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3
+    },
+    {
       "asin": "B0HR9FNP12",
       "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
+    },
+    {
+      "asin": "B0CL58P56Q",
+      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
+      "baseline": 1060.53,
+      "price": 717.66,
+      "drop_pct": 32.3
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     },
     {
       "asin": "B00LIQCEE0",
@@ -100,19 +93,19 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 0,
+      "light": 1100,
       "total": 1250,
-      "rate": 0.0
+      "rate": 88.0
     },
     "1": {
+      "light": 246,
+      "total": 1250,
+      "rate": 19.7
+    },
+    "2": {
       "light": 0,
       "total": 1250,
       "rate": 0.0
-    },
-    "2": {
-      "light": 894,
-      "total": 1250,
-      "rate": 71.5
     },
     "3": {
       "light": 0,
