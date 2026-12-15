@@ -1,19 +1,40 @@
 {
-  "run_at": "2026-12-15T18:17:15.488918+00:00",
+  "run_at": "2026-12-15T19:32:31.718128+00:00",
   "total": 5000,
-  "priced": 2099,
-  "blocked": 2281,
-  "no_price": 424,
-  "out_of_stock": 196,
-  "priced_rate": 42.0,
-  "light_pages": 270,
-  "light_rate": 5.4,
+  "priced": 3497,
+  "blocked": 119,
+  "no_price": 999,
+  "out_of_stock": 385,
+  "priced_rate": 69.9,
+  "light_pages": 805,
+  "light_rate": 16.1,
   "routes": {
-    "direct": 3449,
-    "proxy": 1551
+    "direct": 1942,
+    "proxy": 3058
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
+    },
+    {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 544.93,
+      "drop_pct": 62.1
+    },
     {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
@@ -43,6 +64,34 @@
       "drop_pct": 45.8
     },
     {
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0
+    },
+    {
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5
+    },
+    {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2478.21,
+      "drop_pct": 41.9
+    },
+    {
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 679.9,
+      "drop_pct": 41.1
+    },
+    {
       "asin": "B0C4Z5XC5Z",
       "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
       "baseline": 505.72,
@@ -52,6 +101,13 @@
     {
       "asin": "B0HJVPH391",
       "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
@@ -71,11 +127,25 @@
       "drop_pct": 37.9
     },
     {
+      "asin": "B0HCZ1SZ54",
+      "name": "Levi's Men's 512 Slim Fit Jeans",
+      "baseline": 3716.27,
+      "price": 2355.21,
+      "drop_pct": 36.6
+    },
+    {
       "asin": "B0FK3PTT6T",
       "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
       "baseline": 3270.28,
       "price": 2084.78,
       "drop_pct": 36.3
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
     },
     {
       "asin": "B0BTZ8F768",
@@ -85,11 +155,11 @@
       "drop_pct": 34.4
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 999.06,
-      "drop_pct": 34.3
+      "asin": "B0F4YCP185",
+      "name": "Koton Men's Slim T-shirt SS Polo Jersey, Ecru, M",
+      "baseline": 774.92,
+      "price": 508.43,
+      "drop_pct": 34.4
     },
     {
       "asin": "B0H1N8LLLS",
@@ -106,13 +176,6 @@
       "drop_pct": 32.7
     },
     {
-      "asin": "B0CL58P56Q",
-      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
-      "baseline": 1060.53,
-      "price": 717.66,
-      "drop_pct": 32.3
-    },
-    {
       "asin": "B0GG7KZVV7",
       "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
       "baseline": 4242.05,
@@ -125,6 +188,13 @@
       "baseline": 170.0,
       "price": 118.0,
       "drop_pct": 30.6
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     },
     {
       "asin": "B0B5VHWMQ1",
@@ -149,24 +219,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 41,
+      "light": 187,
       "total": 1250,
-      "rate": 3.3
+      "rate": 15.0
     },
     "1": {
-      "light": 86,
+      "light": 236,
       "total": 1250,
-      "rate": 6.9
+      "rate": 18.9
     },
     "2": {
-      "light": 40,
+      "light": 241,
       "total": 1250,
-      "rate": 3.2
+      "rate": 19.3
     },
     "3": {
-      "light": 103,
+      "light": 141,
       "total": 1250,
-      "rate": 8.2
+      "rate": 11.3
     }
   }
 }
