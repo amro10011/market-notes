@@ -1,13 +1,67 @@
 {
-  "updated_at": "2026-12-15T10:00:01.893544+00:00",
+  "updated_at": "2026-12-15T10:30:01.903106+00:00",
   "items": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
     {
       "asin": "B0HJW4ZQP4",
       "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
       "baseline": 534.0,
       "price": 179.9,
       "drop_pct": 66.3,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 544.93,
+      "drop_pct": 62.1,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 4879.81,
+      "drop_pct": 46.4,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 550.0,
+      "drop_pct": 45.8,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
@@ -16,7 +70,25 @@
       "baseline": 4269.0,
       "price": 2478.21,
       "drop_pct": 41.9,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 298.63,
+      "drop_pct": 40.9,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,7 +97,16 @@
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
@@ -34,7 +115,16 @@
       "baseline": 987.0,
       "price": 612.5,
       "drop_pct": 37.9,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4999.0,
+      "drop_pct": 37.5,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
@@ -43,7 +133,7 @@
       "baseline": 3716.27,
       "price": 2355.21,
       "drop_pct": 36.6,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,25 +142,97 @@
       "baseline": 3270.28,
       "price": 2084.78,
       "drop_pct": 36.3,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0GZNXG9GF",
-      "name": "Rexona Men Thermocool 72H+ Antiperspirant Deodorant Spray, Cooling Menthol &amp; Blue Lavender, Advanced Protection, 150ml",
-      "baseline": 169.99,
-      "price": 111.53,
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0BTZ8F768",
+      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
+      "baseline": 6608.48,
+      "price": 4335.82,
       "drop_pct": 34.4,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B00LIQCEE0",
-      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
-      "baseline": 1999.0,
-      "price": 1399.0,
-      "drop_pct": 30.0,
-      "run_at": "2026-12-14T07:03:29.669013+00:00",
+      "asin": "B0F4YCP185",
+      "name": "Koton Men's Slim T-shirt SS Polo Jersey, Ecru, M",
+      "baseline": 774.92,
+      "price": 508.43,
+      "drop_pct": 34.4,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
+      "drop_pct": 33.7,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CL58P56Q",
+      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
+      "baseline": 1060.53,
+      "price": 717.66,
+      "drop_pct": 32.3,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0GG7KZVV7",
+      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
+      "baseline": 4242.05,
+      "price": 2891.38,
+      "drop_pct": 31.8,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 287.22,
+      "drop_pct": 30.1,
+      "run_at": "2026-12-15T08:00:05.881704+00:00",
       "status": "pending_verify"
     }
   ]
