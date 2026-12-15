@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-15T05:08:47.403643+00:00",
+  "run_at": "2026-12-15T08:00:05.881704+00:00",
   "total": 5000,
-  "priced": 2351,
-  "blocked": 916,
-  "no_price": 1511,
-  "out_of_stock": 222,
-  "priced_rate": 47.0,
-  "light_pages": 1355,
-  "light_rate": 27.1,
+  "priced": 3804,
+  "blocked": 172,
+  "no_price": 636,
+  "out_of_stock": 388,
+  "priced_rate": 76.1,
+  "light_pages": 398,
+  "light_rate": 8.0,
   "routes": {
-    "direct": 2242,
-    "proxy": 2758
+    "direct": 2349,
+    "proxy": 2651
   },
   "duration_secs": null,
   "candidates": [
@@ -20,6 +20,13 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
       "asin": "B0DT6FLT94",
@@ -36,6 +43,27 @@
       "drop_pct": 49.7
     },
     {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 4879.81,
+      "drop_pct": 46.4
+    },
+    {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 550.0,
+      "drop_pct": 45.8
+    },
+    {
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5
+    },
+    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -43,11 +71,39 @@
       "drop_pct": 41.9
     },
     {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 298.63,
+      "drop_pct": 40.9
+    },
+    {
       "asin": "B0HJW9KVM9",
       "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 612.5,
+      "drop_pct": 37.9
     },
     {
       "asin": "B0B3JBYXG8",
@@ -71,10 +127,24 @@
       "drop_pct": 36.3
     },
     {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
+    },
+    {
       "asin": "B0BTZ8F768",
       "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
       "baseline": 6608.48,
       "price": 4335.82,
+      "drop_pct": 34.4
+    },
+    {
+      "asin": "B0F4YCP185",
+      "name": "Koton Men's Slim T-shirt SS Polo Jersey, Ecru, M",
+      "baseline": 774.92,
+      "price": 508.43,
       "drop_pct": 34.4
     },
     {
@@ -99,6 +169,13 @@
       "drop_pct": 32.7
     },
     {
+      "asin": "B0CL58P56Q",
+      "name": "New Balance mens Sport Essentials French Terry Logo Hoodie Sweatshirt",
+      "baseline": 1060.53,
+      "price": 717.66,
+      "drop_pct": 32.3
+    },
+    {
       "asin": "B0GG7KZVV7",
       "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
       "baseline": 4242.05,
@@ -106,11 +183,18 @@
       "drop_pct": 31.8
     },
     {
-      "asin": "B00LIQCEE0",
-      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
-      "baseline": 1999.0,
-      "price": 1399.0,
-      "drop_pct": 30.0
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
+    },
+    {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 287.22,
+      "drop_pct": 30.1
     }
   ],
   "gate_flips_7d": 1,
@@ -128,24 +212,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 432,
+      "light": 186,
       "total": 1250,
-      "rate": 34.6
+      "rate": 14.9
     },
     "1": {
-      "light": 362,
+      "light": 0,
       "total": 1250,
-      "rate": 29.0
+      "rate": 0.0
     },
     "2": {
-      "light": 175,
+      "light": 86,
       "total": 1250,
-      "rate": 14.0
+      "rate": 6.9
     },
     "3": {
-      "light": 386,
+      "light": 126,
       "total": 1250,
-      "rate": 30.9
+      "rate": 10.1
     }
   }
 }
