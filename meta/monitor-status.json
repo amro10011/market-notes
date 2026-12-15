@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-14T22:37:17.317052+00:00",
+  "run_at": "2026-12-15T00:06:30.909779+00:00",
   "total": 5000,
-  "priced": 1348,
-  "blocked": 814,
-  "no_price": 2718,
-  "out_of_stock": 120,
-  "priced_rate": 27.0,
-  "light_pages": 2641,
-  "light_rate": 52.8,
+  "priced": 1690,
+  "blocked": 2920,
+  "no_price": 237,
+  "out_of_stock": 153,
+  "priced_rate": 33.8,
+  "light_pages": 125,
+  "light_rate": 2.5,
   "routes": {
-    "direct": 1338,
-    "proxy": 3662
+    "direct": 3783,
+    "proxy": 1217
   },
   "duration_secs": null,
   "candidates": [
@@ -22,18 +22,11 @@
       "drop_pct": 69.9
     },
     {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 11999.0,
-      "drop_pct": 49.7
-    },
-    {
-      "asin": "B0H3FLB963",
-      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
-      "baseline": 539.1,
-      "price": 299.0,
-      "drop_pct": 44.5
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 4879.81,
+      "drop_pct": 46.4
     },
     {
       "asin": "B0HJW9KVM9",
@@ -43,32 +36,32 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 612.5,
+      "drop_pct": 37.9
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3
     },
     {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
+      "asin": "B0GG7KZVV7",
+      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
+      "baseline": 4242.05,
+      "price": 2891.38,
+      "drop_pct": 31.8
     },
     {
-      "asin": "B00LIQCEE0",
-      "name": "Braun MobileShave M-90 Shaver with Twist Cap, Battery Operated - Dark Blue/Silver",
-      "baseline": 1999.0,
-      "price": 1399.0,
-      "drop_pct": 30.0
+      "asin": "B09V27DY78",
+      "name": "Large 4-inch board game for children aged 3-8, Blue",
+      "baseline": 170.0,
+      "price": 118.37,
+      "drop_pct": 30.4
     }
   ],
   "gate_flips_7d": 1,
@@ -86,24 +79,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 699,
+      "light": 125,
       "total": 1250,
-      "rate": 55.9
+      "rate": 10.0
     },
     "1": {
-      "light": 824,
+      "light": 0,
       "total": 1250,
-      "rate": 65.9
+      "rate": 0.0
     },
     "2": {
-      "light": 554,
+      "light": 0,
       "total": 1250,
-      "rate": 44.3
+      "rate": 0.0
     },
     "3": {
-      "light": 564,
+      "light": 0,
       "total": 1250,
-      "rate": 45.1
+      "rate": 0.0
     }
   }
 }
