@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-16T07:24:42.409387+00:00",
+  "run_at": "2026-12-16T08:44:20.589603+00:00",
   "total": 5000,
-  "priced": 1692,
-  "blocked": 82,
-  "no_price": 3021,
-  "out_of_stock": 205,
-  "priced_rate": 33.8,
-  "light_pages": 2940,
-  "light_rate": 58.8,
+  "priced": 1150,
+  "blocked": 112,
+  "no_price": 3594,
+  "out_of_stock": 144,
+  "priced_rate": 23.0,
+  "light_pages": 3538,
+  "light_rate": 70.8,
   "routes": {
-    "direct": 1377,
-    "proxy": 3623
+    "direct": 714,
+    "proxy": 4286
   },
   "duration_secs": null,
   "candidates": [
@@ -29,27 +29,6 @@
       "drop_pct": 66.3
     },
     {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 11999.0,
-      "drop_pct": 49.7
-    },
-    {
-      "asin": "B0H3FLB963",
-      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
-      "baseline": 539.1,
-      "price": 299.0,
-      "drop_pct": 44.5
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1450.0,
-      "drop_pct": 41.4
-    },
-    {
       "asin": "B0HJWCH544",
       "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
       "baseline": 299.25,
@@ -57,17 +36,10 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0HCZ1SZ54",
-      "name": "Levi's Men's 512 Slim Fit Jeans",
-      "baseline": 3716.27,
-      "price": 2355.21,
-      "drop_pct": 36.6
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 4335.82,
+      "asin": "B0GCHQHRSY",
+      "name": "Levi's® Men's Graphic Vintage Fit T-Shirt",
+      "baseline": 610.67,
+      "price": 400.66,
       "drop_pct": 34.4
     },
     {
@@ -78,25 +50,25 @@
       "drop_pct": 34.4
     },
     {
-      "asin": "B0G6VGLZBS",
-      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
-      "baseline": 4178.52,
-      "price": 2800.0,
-      "drop_pct": 33.0
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
+      "drop_pct": 33.7
     },
     {
-      "asin": "B09V27DY78",
-      "name": "Large 4-inch board game for children aged 3-8, Blue",
-      "baseline": 170.0,
-      "price": 118.0,
-      "drop_pct": 30.6
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
     },
     {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 287.22,
-      "drop_pct": 30.1
+      "asin": "B0GQNZ9SJF",
+      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
+      "baseline": 4800.0,
+      "price": 3351.9,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 1,
@@ -114,24 +86,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 822,
+      "light": 887,
       "total": 1250,
-      "rate": 65.8
+      "rate": 71.0
     },
     "1": {
-      "light": 829,
+      "light": 950,
       "total": 1250,
-      "rate": 66.3
+      "rate": 76.0
     },
     "2": {
-      "light": 631,
+      "light": 796,
       "total": 1250,
-      "rate": 50.5
+      "rate": 63.7
     },
     "3": {
-      "light": 658,
+      "light": 905,
       "total": 1250,
-      "rate": 52.6
+      "rate": 72.4
     }
   }
 }
