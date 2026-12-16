@@ -1,88 +1,32 @@
 {
-  "run_at": "2026-12-16T16:08:32.274080+00:00",
+  "run_at": "2026-12-16T22:00:05.565238+00:00",
   "total": 5000,
-  "priced": 1569,
-  "blocked": 2651,
-  "no_price": 625,
-  "out_of_stock": 155,
-  "priced_rate": 31.4,
-  "light_pages": 507,
-  "light_rate": 10.1,
+  "priced": 232,
+  "blocked": 35,
+  "no_price": 4705,
+  "out_of_stock": 28,
+  "priced_rate": 4.6,
+  "light_pages": 4693,
+  "light_rate": 93.9,
   "routes": {
-    "direct": 4067,
-    "proxy": 933
+    "direct": 271,
+    "proxy": 4729
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 268.77,
+      "drop_pct": 46.9
     },
     {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
-    },
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 490.44,
-      "drop_pct": 65.9
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 545.0,
-      "drop_pct": 46.3
-    },
-    {
-      "asin": "B0FQ42VBQD",
-      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
-      "baseline": 599.99,
-      "price": 329.99,
-      "drop_pct": 45.0
-    },
-    {
-      "asin": "B0H3FLB963",
-      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
-      "baseline": 539.1,
-      "price": 299.0,
-      "drop_pct": 44.5
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1450.0,
-      "drop_pct": 41.4
-    },
-    {
-      "asin": "B0B3JBYXG8",
-      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
-      "baseline": 7999.0,
-      "price": 4888.0,
-      "drop_pct": 38.9
-    },
-    {
-      "asin": "B09RB8R98M",
-      "name": "Trendyol Man Slim/Slim Cut Basic 100% Cotton 2-Pack Crew Neck Short Sleeve T-Shirt TMNSS19BO0071 T-Shirt",
-      "baseline": 382.59,
-      "price": 251.02,
-      "drop_pct": 34.4
-    },
-    {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 999.06,
-      "drop_pct": 34.3
+      "asin": "B0HJW7G1LF",
+      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
+      "baseline": 1153.95,
+      "price": 679.9,
+      "drop_pct": 41.1
     },
     {
       "asin": "B0GG7KZVV7",
@@ -107,24 +51,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 96,
+      "light": 1139,
       "total": 1250,
-      "rate": 7.7
+      "rate": 91.1
     },
     "1": {
-      "light": 153,
+      "light": 1195,
       "total": 1250,
-      "rate": 12.2
+      "rate": 95.6
     },
     "2": {
-      "light": 116,
+      "light": 1187,
       "total": 1250,
-      "rate": 9.3
+      "rate": 95.0
     },
     "3": {
-      "light": 142,
+      "light": 1172,
       "total": 1250,
-      "rate": 11.4
+      "rate": 93.8
     }
   }
 }
