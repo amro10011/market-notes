@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-16T08:44:20.589603+00:00",
+  "run_at": "2026-12-16T16:08:32.274080+00:00",
   "total": 5000,
-  "priced": 1150,
-  "blocked": 112,
-  "no_price": 3594,
-  "out_of_stock": 144,
-  "priced_rate": 23.0,
-  "light_pages": 3538,
-  "light_rate": 70.8,
+  "priced": 1569,
+  "blocked": 2651,
+  "no_price": 625,
+  "out_of_stock": 155,
+  "priced_rate": 31.4,
+  "light_pages": 507,
+  "light_rate": 10.1,
   "routes": {
-    "direct": 714,
-    "proxy": 4286
+    "direct": 4067,
+    "proxy": 933
   },
   "duration_secs": null,
   "candidates": [
@@ -29,46 +29,67 @@
       "drop_pct": 66.3
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 490.44,
+      "drop_pct": 65.9
     },
     {
-      "asin": "B0GCHQHRSY",
-      "name": "Levi's® Men's Graphic Vintage Fit T-Shirt",
-      "baseline": 610.67,
-      "price": 400.66,
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3
+    },
+    {
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0
+    },
+    {
+      "asin": "B0H3FLB963",
+      "name": "شنطة كروس للنساء، شنطة كتف بتصميم عصري بسيط للاستخدام اليومي والعمل والسفر، شنطة كاجوال من تريندورا",
+      "baseline": 539.1,
+      "price": 299.0,
+      "drop_pct": 44.5
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1450.0,
+      "drop_pct": 41.4
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9
+    },
+    {
+      "asin": "B09RB8R98M",
+      "name": "Trendyol Man Slim/Slim Cut Basic 100% Cotton 2-Pack Crew Neck Short Sleeve T-Shirt TMNSS19BO0071 T-Shirt",
+      "baseline": 382.59,
+      "price": 251.02,
       "drop_pct": 34.4
     },
     {
-      "asin": "B0F4YCP185",
-      "name": "Koton Men's Slim T-shirt SS Polo Jersey, Ecru, M",
-      "baseline": 774.92,
-      "price": 508.43,
-      "drop_pct": 34.4
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 999.06,
+      "drop_pct": 34.3
     },
     {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
-      "drop_pct": 33.7
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
-      "asin": "B0GQNZ9SJF",
-      "name": "burbay, Baby Stroller -DM-X5, Convertible and Foldable, Comfortably One-Handed, Caver, 5-Point Safety Belts, Fits up to 3 years -(BLACK)",
-      "baseline": 4800.0,
-      "price": 3351.9,
-      "drop_pct": 30.2
+      "asin": "B0GG7KZVV7",
+      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
+      "baseline": 4242.05,
+      "price": 2891.38,
+      "drop_pct": 31.8
     }
   ],
   "gate_flips_7d": 1,
@@ -86,24 +107,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 887,
+      "light": 96,
       "total": 1250,
-      "rate": 71.0
+      "rate": 7.7
     },
     "1": {
-      "light": 950,
+      "light": 153,
       "total": 1250,
-      "rate": 76.0
+      "rate": 12.2
     },
     "2": {
-      "light": 796,
+      "light": 116,
       "total": 1250,
-      "rate": 63.7
+      "rate": 9.3
     },
     "3": {
-      "light": 905,
+      "light": 142,
       "total": 1250,
-      "rate": 72.4
+      "rate": 11.4
     }
   }
 }
