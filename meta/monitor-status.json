@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-17T13:24:49.072945+00:00",
+  "run_at": "2026-12-17T19:11:42.315991+00:00",
   "total": 5000,
-  "priced": 550,
-  "blocked": 92,
-  "no_price": 4292,
-  "out_of_stock": 66,
-  "priced_rate": 11.0,
-  "light_pages": 4260,
-  "light_rate": 85.2,
+  "priced": 2001,
+  "blocked": 96,
+  "no_price": 2642,
+  "out_of_stock": 261,
+  "priced_rate": 40.0,
+  "light_pages": 2535,
+  "light_rate": 50.7,
   "routes": {
-    "direct": 528,
-    "proxy": 4472
+    "direct": 1205,
+    "proxy": 3795
   },
   "duration_secs": null,
   "candidates": [
@@ -22,11 +22,53 @@
       "drop_pct": 69.9
     },
     {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 11999.0,
-      "drop_pct": 49.7
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3
+    },
+    {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9
+    },
+    {
+      "asin": "B0CJQ9NGFF",
+      "name": "Trendyol Man Regular Fit Embroidered Detail Easy Iron Smart Shirt TMNAW24GO00089 Shirt (pack of 1)",
+      "baseline": 431.26,
+      "price": 282.95,
+      "drop_pct": 34.4
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 654.27,
+      "drop_pct": 33.7
     },
     {
       "asin": "B0G6VGLZBS",
@@ -36,11 +78,18 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 284.35,
-      "drop_pct": 30.8
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5994.13,
+      "drop_pct": 30.7
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -48,24 +97,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1081,
+      "light": 864,
       "total": 1250,
-      "rate": 86.5
+      "rate": 69.1
     },
     "1": {
-      "light": 1120,
+      "light": 484,
       "total": 1250,
-      "rate": 89.6
+      "rate": 38.7
     },
     "2": {
-      "light": 947,
+      "light": 513,
       "total": 1250,
-      "rate": 75.8
+      "rate": 41.0
     },
     "3": {
-      "light": 1112,
+      "light": 674,
       "total": 1250,
-      "rate": 89.0
+      "rate": 53.9
     }
   }
 }
