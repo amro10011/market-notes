@@ -1,31 +1,103 @@
 {
-  "updated_at": "2026-12-17T21:00:01.190588+00:00",
+  "updated_at": "2026-12-17T21:30:01.162470+00:00",
   "items": [
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 268.77,
-      "drop_pct": 46.9,
-      "run_at": "2026-12-16T22:00:05.565238+00:00",
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 679.9,
-      "drop_pct": 41.1,
-      "run_at": "2026-12-16T22:00:05.565238+00:00",
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0GG7KZVV7",
-      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
-      "baseline": 4242.05,
-      "price": 2891.38,
-      "drop_pct": 31.8,
-      "run_at": "2026-12-16T22:00:05.565238+00:00",
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CJQ9NGFF",
+      "name": "Trendyol Man Regular Fit Embroidered Detail Easy Iron Smart Shirt TMNAW24GO00089 Shirt (pack of 1)",
+      "baseline": 431.26,
+      "price": 282.95,
+      "drop_pct": 34.4,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 654.27,
+      "drop_pct": 33.7,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5994.13,
+      "drop_pct": 30.7,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0,
+      "run_at": "2026-12-17T19:11:42.315991+00:00",
       "status": "pending_verify"
     }
   ]
