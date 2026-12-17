@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-17T21:45:21.319066+00:00",
+  "run_at": "2026-12-17T23:23:24.749228+00:00",
   "total": 5000,
-  "priced": 3438,
-  "blocked": 174,
-  "no_price": 978,
-  "out_of_stock": 410,
-  "priced_rate": 68.8,
-  "light_pages": 785,
-  "light_rate": 15.7,
+  "priced": 3967,
+  "blocked": 329,
+  "no_price": 252,
+  "out_of_stock": 452,
+  "priced_rate": 79.3,
+  "light_pages": 0,
+  "light_rate": 0.0,
   "routes": {
-    "direct": 2219,
-    "proxy": 2781
+    "direct": 2673,
+    "proxy": 2327
   },
   "duration_secs": null,
   "candidates": [
@@ -20,13 +20,6 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9
-    },
-    {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
     },
     {
       "asin": "B0DT6FLT94",
@@ -85,6 +78,13 @@
       "drop_pct": 42.6
     },
     {
+      "asin": "B0BTZ8F768",
+      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
+      "baseline": 6608.48,
+      "price": 3902.24,
+      "drop_pct": 41.0
+    },
+    {
       "asin": "B0HJW9KVM9",
       "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
       "baseline": 299.25,
@@ -111,6 +111,13 @@
       "baseline": 4269.0,
       "price": 2570.48,
       "drop_pct": 39.8
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9
     },
     {
       "asin": "B0DF71MFX5",
@@ -155,13 +162,6 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B0F5P19RJ7",
       "name": "Next Store Building Toy - 80 Levels – Educational &amp; Fun Toy for Kids – Develop Motor Skills &amp; Creative – Ideal Gift for Kids",
       "baseline": 627.03,
@@ -181,6 +181,13 @@
       "baseline": 1520.62,
       "price": 1039.53,
       "drop_pct": 31.6
+    },
+    {
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4480.2,
+      "drop_pct": 31.1
     },
     {
       "asin": "B0B5VHWMQ1",
@@ -209,13 +216,6 @@
       "baseline": 420.0,
       "price": 294.0,
       "drop_pct": 30.0
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
-      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -228,19 +228,19 @@
       "rate": 0.0
     },
     "1": {
-      "light": 305,
+      "light": 0,
       "total": 1250,
-      "rate": 24.4
+      "rate": 0.0
     },
     "2": {
-      "light": 183,
+      "light": 0,
       "total": 1250,
-      "rate": 14.6
+      "rate": 0.0
     },
     "3": {
-      "light": 297,
+      "light": 0,
       "total": 1250,
-      "rate": 23.8
+      "rate": 0.0
     }
   }
 }
