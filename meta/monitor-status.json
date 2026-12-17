@@ -1,74 +1,78 @@
 {
-  "run_at": "2026-12-16T22:00:05.565238+00:00",
+  "run_at": "2026-12-17T07:28:46.106214+00:00",
   "total": 5000,
-  "priced": 232,
-  "blocked": 35,
-  "no_price": 4705,
-  "out_of_stock": 28,
-  "priced_rate": 4.6,
-  "light_pages": 4693,
-  "light_rate": 93.9,
+  "priced": 666,
+  "blocked": 116,
+  "no_price": 4132,
+  "out_of_stock": 86,
+  "priced_rate": 13.3,
+  "light_pages": 4092,
+  "light_rate": 81.8,
   "routes": {
-    "direct": 271,
-    "proxy": 4729
+    "direct": 568,
+    "proxy": 4432
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 268.77,
-      "drop_pct": 46.9
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
-      "asin": "B0HJW7G1LF",
-      "name": "LC WAIKIKI Slim Fit Dobby Men's Shirt",
-      "baseline": 1153.95,
-      "price": 679.9,
-      "drop_pct": 41.1
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5083.14,
+      "drop_pct": 44.1
     },
     {
-      "asin": "B0GG7KZVV7",
-      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
-      "baseline": 4242.05,
-      "price": 2891.38,
-      "drop_pct": 31.8
-    }
-  ],
-  "gate_flips_7d": 1,
-  "gate_flips": [
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
     {
-      "asin": "B0DTG93673",
-      "price": 33999.0,
-      "date": "2026-12-09",
-      "runs": [
-        "48369792315",
-        "48420834690"
-      ]
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5994.13,
+      "drop_pct": 30.7
     }
   ],
+  "gate_flips_7d": 0,
+  "gate_flips": [],
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1139,
+      "light": 902,
       "total": 1250,
-      "rate": 91.1
+      "rate": 72.2
     },
     "1": {
-      "light": 1195,
+      "light": 1181,
       "total": 1250,
-      "rate": 95.6
+      "rate": 94.5
     },
     "2": {
-      "light": 1187,
+      "light": 1052,
       "total": 1250,
-      "rate": 95.0
+      "rate": 84.2
     },
     "3": {
-      "light": 1172,
+      "light": 957,
       "total": 1250,
-      "rate": 93.8
+      "rate": 76.6
     }
   }
 }
