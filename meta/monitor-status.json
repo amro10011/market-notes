@@ -1,53 +1,25 @@
 {
-  "run_at": "2026-12-17T10:08:52.823953+00:00",
+  "run_at": "2026-12-17T11:25:21.372150+00:00",
   "total": 5000,
-  "priced": 474,
-  "blocked": 125,
-  "no_price": 4342,
-  "out_of_stock": 59,
-  "priced_rate": 9.5,
-  "light_pages": 4318,
-  "light_rate": 86.4,
+  "priced": 201,
+  "blocked": 117,
+  "no_price": 4647,
+  "out_of_stock": 35,
+  "priced_rate": 4.0,
+  "light_pages": 4635,
+  "light_rate": 92.7,
   "routes": {
-    "direct": 838,
-    "proxy": 4162
+    "direct": 373,
+    "proxy": 4627
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
       "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0CJQ9NGFF",
-      "name": "Trendyol Man Regular Fit Embroidered Detail Easy Iron Smart Shirt TMNAW24GO00089 Shirt (pack of 1)",
-      "baseline": 431.26,
-      "price": 282.95,
-      "drop_pct": 34.4
-    },
-    {
-      "asin": "B0G6VGLZBS",
-      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
-      "baseline": 4178.52,
-      "price": 2800.0,
-      "drop_pct": 33.0
-    },
-    {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
-      "drop_pct": 30.0
+      "drop_pct": 66.3
     }
   ],
   "gate_flips_7d": 0,
@@ -55,24 +27,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1152,
+      "light": 1177,
       "total": 1250,
-      "rate": 92.2
+      "rate": 94.2
     },
     "1": {
-      "light": 1124,
+      "light": 1194,
       "total": 1250,
-      "rate": 89.9
+      "rate": 95.5
     },
     "2": {
-      "light": 1053,
+      "light": 1158,
       "total": 1250,
-      "rate": 84.2
+      "rate": 92.6
     },
     "3": {
-      "light": 989,
+      "light": 1106,
       "total": 1250,
-      "rate": 79.1
+      "rate": 88.5
     }
   }
 }
