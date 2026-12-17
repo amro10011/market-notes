@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-17T19:11:42.315991+00:00",
+  "run_at": "2026-12-17T21:45:21.319066+00:00",
   "total": 5000,
-  "priced": 2001,
-  "blocked": 96,
-  "no_price": 2642,
-  "out_of_stock": 261,
-  "priced_rate": 40.0,
-  "light_pages": 2535,
-  "light_rate": 50.7,
+  "priced": 3438,
+  "blocked": 174,
+  "no_price": 978,
+  "out_of_stock": 410,
+  "priced_rate": 68.8,
+  "light_pages": 785,
+  "light_rate": 15.7,
   "routes": {
-    "direct": 1205,
-    "proxy": 3795
+    "direct": 2219,
+    "proxy": 2781
   },
   "duration_secs": null,
   "candidates": [
@@ -22,11 +22,67 @@
       "drop_pct": 69.9
     },
     {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
+    },
+    {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 490.44,
+      "drop_pct": 65.9
+    },
+    {
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7
+    },
+    {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 268.77,
+      "drop_pct": 46.9
+    },
+    {
       "asin": "B077PD5W25",
       "name": "Hasbro classic jenga block game - 6 years & above",
       "baseline": 1014.1,
       "price": 545.0,
       "drop_pct": 46.3
+    },
+    {
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 3522.24,
+      "drop_pct": 45.8
+    },
+    {
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5083.14,
+      "drop_pct": 44.1
+    },
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1876.3,
+      "drop_pct": 42.6
     },
     {
       "asin": "B0HJW9KVM9",
@@ -50,17 +106,31 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0B3JBYXG8",
-      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
-      "baseline": 7999.0,
-      "price": 4888.0,
-      "drop_pct": 38.9
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 2570.48,
+      "drop_pct": 39.8
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
     },
     {
       "asin": "B0CJQ9NGFF",
       "name": "Trendyol Man Regular Fit Embroidered Detail Easy Iron Smart Shirt TMNAW24GO00089 Shirt (pack of 1)",
       "baseline": 431.26,
       "price": 282.95,
+      "drop_pct": 34.4
+    },
+    {
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 652.78,
       "drop_pct": 34.4
     },
     {
@@ -71,11 +141,53 @@
       "drop_pct": 33.7
     },
     {
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
+      "drop_pct": 33.7
+    },
+    {
       "asin": "B0G6VGLZBS",
       "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0F5P19RJ7",
+      "name": "Next Store Building Toy - 80 Levels – Educational &amp; Fun Toy for Kids – Develop Motor Skills &amp; Creative – Ideal Gift for Kids",
+      "baseline": 627.03,
+      "price": 422.47,
+      "drop_pct": 32.6
+    },
+    {
+      "asin": "B0GG7KZVV7",
+      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
+      "baseline": 4242.05,
+      "price": 2891.38,
+      "drop_pct": 31.8
+    },
+    {
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 1039.53,
+      "drop_pct": 31.6
+    },
+    {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 284.35,
+      "drop_pct": 30.8
     },
     {
       "asin": "B0C8V1DG8M",
@@ -85,10 +197,24 @@
       "drop_pct": 30.7
     },
     {
+      "asin": "B09V27DY78",
+      "name": "Large 4-inch board game for children aged 3-8, Blue",
+      "baseline": 170.0,
+      "price": 118.17,
+      "drop_pct": 30.5
+    },
+    {
       "asin": "B0HKW9W197",
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "baseline": 420.0,
       "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
@@ -97,24 +223,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 864,
+      "light": 0,
       "total": 1250,
-      "rate": 69.1
+      "rate": 0.0
     },
     "1": {
-      "light": 484,
+      "light": 305,
       "total": 1250,
-      "rate": 38.7
+      "rate": 24.4
     },
     "2": {
-      "light": 513,
+      "light": 183,
       "total": 1250,
-      "rate": 41.0
+      "rate": 14.6
     },
     "3": {
-      "light": 674,
+      "light": 297,
       "total": 1250,
-      "rate": 53.9
+      "rate": 23.8
     }
   }
 }
