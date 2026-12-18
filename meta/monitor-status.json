@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-18T13:24:40.296848+00:00",
+  "run_at": "2026-12-18T17:28:59.042522+00:00",
   "total": 5000,
-  "priced": 4085,
-  "blocked": 175,
-  "no_price": 254,
-  "out_of_stock": 486,
-  "priced_rate": 81.7,
+  "priced": 4129,
+  "blocked": 126,
+  "no_price": 248,
+  "out_of_stock": 497,
+  "priced_rate": 82.6,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2488,
-    "proxy": 2512
+    "direct": 2316,
+    "proxy": 2684
   },
   "duration_secs": null,
   "candidates": [
@@ -113,13 +113,6 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
       "asin": "B0HJWCH544",
       "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
       "baseline": 299.25,
@@ -146,6 +139,13 @@
       "baseline": 627.03,
       "price": 389.36,
       "drop_pct": 37.9
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
     },
     {
       "asin": "B0G5Q646CF",
