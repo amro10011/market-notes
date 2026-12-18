@@ -1,39 +1,25 @@
 {
-  "run_at": "2026-12-18T01:26:28.957312+00:00",
+  "run_at": "2026-12-18T02:41:17.079202+00:00",
   "total": 5000,
-  "priced": 4141,
-  "blocked": 120,
-  "no_price": 255,
-  "out_of_stock": 484,
-  "priced_rate": 82.8,
+  "priced": 2795,
+  "blocked": 1715,
+  "no_price": 210,
+  "out_of_stock": 280,
+  "priced_rate": 55.9,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2381,
-    "proxy": 2619
+    "direct": 4205,
+    "proxy": 795
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
     {
       "asin": "B0HJW4ZQP4",
       "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
       "baseline": 534.0,
       "price": 179.9,
       "drop_pct": 66.3
-    },
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 490.44,
-      "drop_pct": 65.9
     },
     {
       "asin": "B0CBKQZXT7",
@@ -50,18 +36,18 @@
       "drop_pct": 46.9
     },
     {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3
+    },
+    {
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
       "price": 3522.24,
       "drop_pct": 45.8
-    },
-    {
-      "asin": "B0FQ42VBQD",
-      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
-      "baseline": 599.99,
-      "price": 329.99,
-      "drop_pct": 45.0
     },
     {
       "asin": "B0CKL6FZZR",
@@ -71,39 +57,11 @@
       "drop_pct": 44.1
     },
     {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1876.3,
-      "drop_pct": 42.6
-    },
-    {
       "asin": "B0BTZ8F768",
       "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
       "baseline": 6608.48,
       "price": 3902.24,
       "drop_pct": 41.0
-    },
-    {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
     },
     {
       "asin": "B0DTJNT7H7",
@@ -141,32 +99,11 @@
       "drop_pct": 34.4
     },
     {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 654.27,
-      "drop_pct": 33.7
-    },
-    {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
-      "drop_pct": 33.7
-    },
-    {
       "asin": "B0G6VGLZBS",
       "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
     },
     {
       "asin": "B0F5P19RJ7",
@@ -216,20 +153,6 @@
       "baseline": 170.0,
       "price": 118.17,
       "drop_pct": 30.5
-    },
-    {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
-      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
