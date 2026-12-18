@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-18T05:35:32.017720+00:00",
+  "run_at": "2026-12-18T13:24:40.296848+00:00",
   "total": 5000,
-  "priced": 3963,
-  "blocked": 328,
-  "no_price": 252,
-  "out_of_stock": 457,
-  "priced_rate": 79.3,
+  "priced": 4085,
+  "blocked": 175,
+  "no_price": 254,
+  "out_of_stock": 486,
+  "priced_rate": 81.7,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2650,
-    "proxy": 2350
+    "direct": 2488,
+    "proxy": 2512
   },
   "duration_secs": null,
   "candidates": [
@@ -48,13 +48,6 @@
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 545.0,
-      "drop_pct": 46.3
     },
     {
       "asin": "B0BRG448N8",
@@ -115,6 +108,13 @@
     {
       "asin": "B0HJW9KVM9",
       "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
