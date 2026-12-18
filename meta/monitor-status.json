@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-17T23:23:24.749228+00:00",
+  "run_at": "2026-12-18T01:26:28.957312+00:00",
   "total": 5000,
-  "priced": 3967,
-  "blocked": 329,
-  "no_price": 252,
-  "out_of_stock": 452,
-  "priced_rate": 79.3,
+  "priced": 4141,
+  "blocked": 120,
+  "no_price": 255,
+  "out_of_stock": 484,
+  "priced_rate": 82.8,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2673,
-    "proxy": 2327
+    "direct": 2381,
+    "proxy": 2619
   },
   "duration_secs": null,
   "candidates": [
@@ -20,6 +20,13 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
       "asin": "B0DT6FLT94",
@@ -41,13 +48,6 @@
       "baseline": 505.72,
       "price": 268.77,
       "drop_pct": 46.9
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 545.0,
-      "drop_pct": 46.3
     },
     {
       "asin": "B0BRG448N8",
@@ -162,6 +162,13 @@
       "drop_pct": 33.0
     },
     {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
       "asin": "B0F5P19RJ7",
       "name": "Next Store Building Toy - 80 Levels – Educational &amp; Fun Toy for Kids – Develop Motor Skills &amp; Creative – Ideal Gift for Kids",
       "baseline": 627.03,
@@ -183,18 +190,18 @@
       "drop_pct": 31.6
     },
     {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 281.51,
+      "drop_pct": 31.5
+    },
+    {
       "asin": "B0C62KN2LY",
       "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
       "baseline": 6500.0,
       "price": 4480.2,
       "drop_pct": 31.1
-    },
-    {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 284.35,
-      "drop_pct": 30.8
     },
     {
       "asin": "B0C8V1DG8M",
@@ -215,6 +222,13 @@
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "baseline": 420.0,
       "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
