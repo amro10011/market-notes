@@ -1,19 +1,33 @@
 {
-  "run_at": "2026-12-18T02:41:17.079202+00:00",
+  "run_at": "2026-12-18T05:35:32.017720+00:00",
   "total": 5000,
-  "priced": 2795,
-  "blocked": 1715,
-  "no_price": 210,
-  "out_of_stock": 280,
-  "priced_rate": 55.9,
+  "priced": 3963,
+  "blocked": 328,
+  "no_price": 252,
+  "out_of_stock": 457,
+  "priced_rate": 79.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 4205,
-    "proxy": 795
+    "direct": 2650,
+    "proxy": 2350
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
+    {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 441.4,
+      "drop_pct": 69.3
+    },
     {
       "asin": "B0HJW4ZQP4",
       "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
@@ -22,18 +36,18 @@
       "drop_pct": 66.3
     },
     {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 241.89,
+      "drop_pct": 52.2
+    },
+    {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7
-    },
-    {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 268.77,
-      "drop_pct": 46.9
     },
     {
       "asin": "B077PD5W25",
@@ -50,6 +64,13 @@
       "drop_pct": 45.8
     },
     {
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0
+    },
+    {
       "asin": "B0CKL6FZZR",
       "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
       "baseline": 9099.29,
@@ -57,11 +78,53 @@
       "drop_pct": 44.1
     },
     {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1876.3,
+      "drop_pct": 42.6
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1450.0,
+      "drop_pct": 41.4
+    },
+    {
       "asin": "B0BTZ8F768",
       "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
       "baseline": 6608.48,
       "price": 3902.24,
       "drop_pct": 41.0
+    },
+    {
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 587.5,
+      "drop_pct": 41.0
+    },
+    {
+      "asin": "B0CJQ9NGFF",
+      "name": "Trendyol Man Regular Fit Embroidered Detail Easy Iron Smart Shirt TMNAW24GO00089 Shirt (pack of 1)",
+      "baseline": 431.26,
+      "price": 254.66,
+      "drop_pct": 40.9
+    },
+    {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
     },
     {
       "asin": "B0DTJNT7H7",
@@ -78,25 +141,25 @@
       "drop_pct": 38.9
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
+      "asin": "B0F5P19RJ7",
+      "name": "Next Store Building Toy - 80 Levels – Educational &amp; Fun Toy for Kids – Develop Motor Skills &amp; Creative – Ideal Gift for Kids",
+      "baseline": 627.03,
+      "price": 389.36,
+      "drop_pct": 37.9
     },
     {
-      "asin": "B0CJQ9NGFF",
-      "name": "Trendyol Man Regular Fit Embroidered Detail Easy Iron Smart Shirt TMNAW24GO00089 Shirt (pack of 1)",
-      "baseline": 431.26,
-      "price": 282.95,
-      "drop_pct": 34.4
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 654.27,
+      "drop_pct": 33.7
     },
     {
-      "asin": "B0DVT6PQC4",
-      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
-      "baseline": 994.93,
-      "price": 652.78,
-      "drop_pct": 34.4
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
+      "drop_pct": 33.7
     },
     {
       "asin": "B0G6VGLZBS",
@@ -106,18 +169,11 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0F5P19RJ7",
-      "name": "Next Store Building Toy - 80 Levels – Educational &amp; Fun Toy for Kids – Develop Motor Skills &amp; Creative – Ideal Gift for Kids",
-      "baseline": 627.03,
-      "price": 422.47,
-      "drop_pct": 32.6
-    },
-    {
-      "asin": "B0GG7KZVV7",
-      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
-      "baseline": 4242.05,
-      "price": 2891.38,
-      "drop_pct": 31.8
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
     },
     {
       "asin": "B0DF3347G8",
@@ -134,11 +190,25 @@
       "drop_pct": 31.5
     },
     {
+      "asin": "B0GG7KZVV7",
+      "name": "عربة اطفال X6 برو من مبريلا عاليه الجوده ذراع قلاب للالاتجاين وطاولة طى Generic",
+      "baseline": 4242.05,
+      "price": 2918.37,
+      "drop_pct": 31.2
+    },
+    {
       "asin": "B0C62KN2LY",
       "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
       "baseline": 6500.0,
       "price": 4480.2,
       "drop_pct": 31.1
+    },
+    {
+      "asin": "B0FX38XKLD",
+      "name": "Mienta Hand Blender 1000 Watt Capacity Chopper and Bowl 700ml - Stainless - HB111735A",
+      "baseline": 2245.0,
+      "price": 1554.44,
+      "drop_pct": 30.8
     },
     {
       "asin": "B0C8V1DG8M",
@@ -153,6 +223,20 @@
       "baseline": 170.0,
       "price": 118.17,
       "drop_pct": 30.5
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
