@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-18T17:28:59.042522+00:00",
+  "run_at": "2026-12-18T19:12:54.012309+00:00",
   "total": 5000,
-  "priced": 4129,
-  "blocked": 126,
-  "no_price": 248,
-  "out_of_stock": 497,
-  "priced_rate": 82.6,
+  "priced": 4072,
+  "blocked": 192,
+  "no_price": 250,
+  "out_of_stock": 486,
+  "priced_rate": 81.4,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2316,
-    "proxy": 2684
+    "direct": 2568,
+    "proxy": 2432
   },
   "duration_secs": null,
   "candidates": [
@@ -50,11 +50,11 @@
       "drop_pct": 49.7
     },
     {
-      "asin": "B0BRG448N8",
-      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
-      "baseline": 6499.0,
-      "price": 3522.24,
-      "drop_pct": 45.8
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3
     },
     {
       "asin": "B0FQ42VBQD",
@@ -108,6 +108,13 @@
     {
       "asin": "B0HJW9KVM9",
       "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
@@ -169,13 +176,6 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
-    },
-    {
       "asin": "B0DF3347G8",
       "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
       "baseline": 1520.62,
@@ -195,13 +195,6 @@
       "baseline": 4242.05,
       "price": 2918.37,
       "drop_pct": 31.2
-    },
-    {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4480.2,
-      "drop_pct": 31.1
     },
     {
       "asin": "B0FX38XKLD",
