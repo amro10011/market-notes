@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-19T14:24:47.593131+00:00",
+  "run_at": "2026-12-19T17:14:41.809299+00:00",
   "total": 5000,
-  "priced": 3286,
-  "blocked": 1152,
-  "no_price": 214,
-  "out_of_stock": 348,
-  "priced_rate": 65.7,
+  "priced": 4013,
+  "blocked": 237,
+  "no_price": 246,
+  "out_of_stock": 504,
+  "priced_rate": 80.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 3632,
-    "proxy": 1368
+    "direct": 2644,
+    "proxy": 2356
   },
   "duration_secs": null,
   "candidates": [
@@ -20,6 +20,13 @@
       "baseline": 1437.5,
       "price": 441.4,
       "drop_pct": 69.3
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
       "asin": "B0DT1NGTXF",
@@ -120,6 +127,20 @@
       "drop_pct": 39.9
     },
     {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
       "asin": "B0BP2WFCDC",
       "name": "Kidilo baby stroller with handle remover",
       "baseline": 6096.32,
@@ -180,6 +201,13 @@
       "name": "Levi&#x27;s",
       "baseline": 987.0,
       "price": 654.27,
+      "drop_pct": 33.7
+    },
+    {
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
       "drop_pct": 33.7
     },
     {
@@ -244,6 +272,20 @@
       "baseline": 6500.0,
       "price": 4485.21,
       "drop_pct": 31.0
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
