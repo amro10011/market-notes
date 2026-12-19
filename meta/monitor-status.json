@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-19T05:27:26.070137+00:00",
+  "run_at": "2026-12-19T07:23:11.725959+00:00",
   "total": 5000,
-  "priced": 3761,
-  "blocked": 553,
-  "no_price": 241,
-  "out_of_stock": 445,
-  "priced_rate": 75.2,
+  "priced": 3882,
+  "blocked": 415,
+  "no_price": 243,
+  "out_of_stock": 460,
+  "priced_rate": 77.6,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2906,
-    "proxy": 2094
+    "direct": 2827,
+    "proxy": 2173
   },
   "duration_secs": null,
   "candidates": [
@@ -71,6 +71,13 @@
       "drop_pct": 45.8
     },
     {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 550.0,
+      "drop_pct": 45.8
+    },
+    {
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
@@ -83,6 +90,13 @@
       "baseline": 599.99,
       "price": 329.99,
       "drop_pct": 45.0
+    },
+    {
+      "asin": "B0F8X83BFN",
+      "name": "Four Wheels Folding Baby Stroller, Lightweight Easy to Fold High-Design Helper Stroller for 1-5 Years Old Kids Airplane Carry Multicolor BY HAPPY KIDDO",
+      "baseline": 2160.25,
+      "price": 1212.15,
+      "drop_pct": 43.9
     },
     {
       "asin": "B0F85GXN5Q",
@@ -141,6 +155,13 @@
       "drop_pct": 38.9
     },
     {
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5394.72,
+      "drop_pct": 37.6
+    },
+    {
       "asin": "B0DXS893B7",
       "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
       "baseline": 270.0,
@@ -197,13 +218,6 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0G5GWFKZQ",
-      "name": "ZAIN Baby Stroller, Gray, Aluminium Frame, Reversible Seat with 5-Point Harness, PU/EVA Wheels, UV Protection Canopy, 40kg Weight Capacity, 10.3kg",
-      "baseline": 3341.21,
-      "price": 2253.27,
-      "drop_pct": 32.6
-    },
-    {
       "asin": "B09H9HBJWV",
       "name": "Bambio Push and Go Crutch Baby Stroller (multicolor)",
       "baseline": 2302.54,
@@ -253,17 +267,17 @@
       "drop_pct": 31.0
     },
     {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5994.13,
-      "drop_pct": 30.7
-    },
-    {
       "asin": "B0HKW9W197",
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "baseline": 420.0,
       "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
