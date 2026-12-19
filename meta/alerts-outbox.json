@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:30:01.254936+00:00",
+  "updated_at": "2026-12-19T15:00:01.863184+00:00",
   "items": [
     {
       "asin": "B0DT6FLT94",
@@ -7,16 +7,7 @@
       "baseline": 1437.5,
       "price": 441.4,
       "drop_pct": 69.3,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,7 +16,7 @@
       "baseline": 600.0,
       "price": 220.0,
       "drop_pct": 63.3,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -34,7 +25,7 @@
       "baseline": 505.72,
       "price": 241.89,
       "drop_pct": 52.2,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -43,7 +34,7 @@
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,7 +43,7 @@
       "baseline": 3270.28,
       "price": 1688.67,
       "drop_pct": 48.4,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -61,7 +52,16 @@
       "baseline": 6608.48,
       "price": 3512.02,
       "drop_pct": 46.9,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3,
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -70,7 +70,7 @@
       "baseline": 4269.0,
       "price": 2313.43,
       "drop_pct": 45.8,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -79,7 +79,7 @@
       "baseline": 6499.0,
       "price": 3522.24,
       "drop_pct": 45.8,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -88,7 +88,7 @@
       "baseline": 599.99,
       "price": 329.99,
       "drop_pct": 45.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -97,7 +97,7 @@
       "baseline": 2160.25,
       "price": 1212.15,
       "drop_pct": 43.9,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -106,7 +106,7 @@
       "baseline": 9342.07,
       "price": 5429.53,
       "drop_pct": 41.9,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -115,7 +115,7 @@
       "baseline": 2475.0,
       "price": 1450.0,
       "drop_pct": 41.4,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -124,25 +124,16 @@
       "baseline": 994.93,
       "price": 587.5,
       "drop_pct": 41.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
+      "asin": "B08T4BWZKG",
+      "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
+      "baseline": 462.66,
+      "price": 277.83,
       "drop_pct": 39.9,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -151,7 +142,7 @@
       "baseline": 6096.32,
       "price": 3689.2,
       "drop_pct": 39.5,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -160,7 +151,7 @@
       "baseline": 7999.0,
       "price": 4888.0,
       "drop_pct": 38.9,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -169,7 +160,7 @@
       "baseline": 8646.77,
       "price": 5394.72,
       "drop_pct": 37.6,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -178,7 +169,7 @@
       "baseline": 270.0,
       "price": 170.0,
       "drop_pct": 37.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -187,7 +178,7 @@
       "baseline": 5595.0,
       "price": 3580.8,
       "drop_pct": 36.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -196,7 +187,7 @@
       "baseline": 9099.29,
       "price": 5983.56,
       "drop_pct": 34.2,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -205,7 +196,7 @@
       "baseline": 415.0,
       "price": 273.9,
       "drop_pct": 34.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -214,7 +205,7 @@
       "baseline": 5309.55,
       "price": 3516.36,
       "drop_pct": 33.8,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -223,16 +214,7 @@
       "baseline": 987.0,
       "price": 654.27,
       "drop_pct": 33.7,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
-      "drop_pct": 33.7,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -241,7 +223,7 @@
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -250,7 +232,7 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -259,7 +241,7 @@
       "baseline": 2302.54,
       "price": 1553.29,
       "drop_pct": 32.5,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -268,7 +250,7 @@
       "baseline": 411.0,
       "price": 278.69,
       "drop_pct": 32.2,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -277,7 +259,7 @@
       "baseline": 1520.62,
       "price": 1039.53,
       "drop_pct": 31.6,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -286,7 +268,7 @@
       "baseline": 170.0,
       "price": 117.37,
       "drop_pct": 31.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -295,7 +277,7 @@
       "baseline": 37477.0,
       "price": 25859.13,
       "drop_pct": 31.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -304,7 +286,7 @@
       "baseline": 6700.0,
       "price": 4623.0,
       "drop_pct": 31.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     },
     {
@@ -313,25 +295,7 @@
       "baseline": 6500.0,
       "price": 4485.21,
       "drop_pct": 31.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
-      "drop_pct": 30.0,
-      "run_at": "2026-12-19T11:21:47.641469+00:00",
+      "run_at": "2026-12-19T14:24:47.593131+00:00",
       "status": "pending_verify"
     }
   ]
