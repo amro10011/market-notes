@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-19T07:23:11.725959+00:00",
+  "run_at": "2026-12-19T08:34:00.660270+00:00",
   "total": 5000,
-  "priced": 3882,
-  "blocked": 415,
-  "no_price": 243,
-  "out_of_stock": 460,
-  "priced_rate": 77.6,
+  "priced": 3464,
+  "blocked": 935,
+  "no_price": 228,
+  "out_of_stock": 373,
+  "priced_rate": 69.3,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2827,
-    "proxy": 2173
+    "direct": 3451,
+    "proxy": 1549
   },
   "duration_secs": null,
   "candidates": [
@@ -20,13 +20,6 @@
       "baseline": 1437.5,
       "price": 441.4,
       "drop_pct": 69.3
-    },
-    {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
     },
     {
       "asin": "B0DT1NGTXF",
@@ -68,13 +61,6 @@
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
       "price": 2313.43,
-      "drop_pct": 45.8
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 550.0,
       "drop_pct": 45.8
     },
     {
@@ -124,20 +110,6 @@
       "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
       "baseline": 462.66,
       "price": 277.83,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
       "drop_pct": 39.9
     },
     {
@@ -271,13 +243,6 @@
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "baseline": 420.0,
       "price": 294.0,
-      "drop_pct": 30.0
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
