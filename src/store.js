@@ -17,12 +17,26 @@ export function emptyStore() {
 
 export function loadStore() {
   if (!existsSync(STORE_FILE)) return emptyStore();
-  return JSON.parse(readFileSync(STORE_FILE, 'utf8'));
+  const store = JSON.parse(readFileSync(STORE_FILE, 'utf8'));
+  // 2026-12-19 size fix (B.Tech/Jumia-proven): collapse consecutive
+  // same-price history entries already in the store (keep first entry
+  // of each price segment and every actual change). Baselines/current/
+  // alerts untouched. Shrinks the bloated store on the next save.
+  for (const rec of Object.values(store.products || {})) {
+    if (!Array.isArray(rec.history) || rec.history.length < 2) continue;
+    const deduped = [];
+    for (const h of rec.history) {
+      if (!deduped.length || deduped[deduped.length - 1].priceEgp !== h.priceEgp) deduped.push(h);
+    }
+    rec.history = deduped;
+  }
+  return store;
 }
 
 export function saveStore(store) {
   mkdirSync(DATA, { recursive: true });
-  writeFileSync(STORE_FILE, JSON.stringify(store, null, 2) + '\n', 'utf8');
+  // Compact JSON (2026-12-19 size fix): pretty-printing bloated store.json.
+  writeFileSync(STORE_FILE, JSON.stringify(store) + '\n', 'utf8');
   return STORE_FILE;
 }
 
@@ -43,7 +57,13 @@ export function recordPrice(store, productId, priceEgp, source = 'worker') {
   p.lastCheckedAt = new Date().toISOString();
   // `lane` records which lane priced the product (direct / worker /
   // scrapingant) — the union-coverage proof for the multi-lane checker.
-  p.history.push({ at: p.lastCheckedAt, priceEgp, source, lane: source });
+  // History ONLY on actual price change (2026-12-19 size fix): pushing
+  // every reading made history ~93% same-price duplicates.
+  if (!Array.isArray(p.history)) p.history = [];
+  const lastHist = p.history[p.history.length - 1];
+  if (!lastHist || lastHist.priceEgp !== priceEgp) {
+    p.history.push({ at: p.lastCheckedAt, priceEgp, source, lane: source });
+  }
   return p;
 }
 
@@ -56,7 +76,7 @@ export function appendOutbox(alert) {
   const outbox = loadOutbox();
   outbox.push(alert);
   mkdirSync(DATA, { recursive: true });
-  writeFileSync(OUTBOX_FILE, JSON.stringify(outbox, null, 2) + '\n', 'utf8');
+  writeFileSync(OUTBOX_FILE, JSON.stringify(outbox) + '\n', 'utf8');
   return OUTBOX_FILE;
 }
 

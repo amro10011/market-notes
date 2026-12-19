@@ -43,7 +43,14 @@ function mergeHistory(a, b) {
     if (!h || h.at == null) continue;
     seen.set(`${h.at}|${h.priceEgp}`, h);
   }
-  return [...seen.values()].sort((x, y) => (x.at < y.at ? -1 : x.at > y.at ? 1 : 0));
+  const sorted = [...seen.values()].sort((x, y) => (x.at < y.at ? -1 : x.at > y.at ? 1 : 0));
+  // 2026-12-19 size fix: shard union can re-create consecutive
+  // same-price entries; collapse them (keep first of each segment).
+  const deduped = [];
+  for (const h of sorted) {
+    if (!deduped.length || deduped[deduped.length - 1].priceEgp !== h.priceEgp) deduped.push(h);
+  }
+  return deduped;
 }
 
 function mergeProduct(a, b) {
@@ -97,6 +104,16 @@ export function mergeStores(stores) {
     }
     out.alerts = mergeAlerts(out.alerts, s.alerts);
   }
+  // Final dedupe pass (2026-12-19 size fix): also covers products that
+  // came from a single input and never went through mergeHistory.
+  for (const rec of Object.values(out.products)) {
+    if (!Array.isArray(rec.history) || rec.history.length < 2) continue;
+    const deduped = [];
+    for (const h of rec.history) {
+      if (!deduped.length || deduped[deduped.length - 1].priceEgp !== h.priceEgp) deduped.push(h);
+    }
+    rec.history = deduped;
+  }
   return out;
 }
 
@@ -131,7 +148,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const merged = outboxMode ? mergeOutboxes(loaded) : mergeStores(loaded);
   if (outFile) {
     mkdirSync(dirname(outFile) || '.', { recursive: true });
-    writeFileSync(outFile, JSON.stringify(merged, null, 2) + '\n', 'utf8');
+    writeFileSync(outFile, JSON.stringify(merged) + '\n', 'utf8'); // compact (2026-12-19 size fix)
     console.log(`merged ${loaded.length} file(s) -> ${outFile}`);
   } else {
     console.log(JSON.stringify(merged, null, 2));
