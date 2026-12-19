@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-19T04:06:43.186959+00:00",
+  "run_at": "2026-12-19T05:27:26.070137+00:00",
   "total": 5000,
-  "priced": 4020,
-  "blocked": 244,
-  "no_price": 244,
-  "out_of_stock": 492,
-  "priced_rate": 80.4,
+  "priced": 3761,
+  "blocked": 553,
+  "no_price": 241,
+  "out_of_stock": 445,
+  "priced_rate": 75.2,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2665,
-    "proxy": 2335
+    "direct": 2906,
+    "proxy": 2094
   },
   "duration_secs": null,
   "candidates": [
@@ -50,6 +50,20 @@
       "drop_pct": 49.7
     },
     {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1688.67,
+      "drop_pct": 48.4
+    },
+    {
+      "asin": "B0BTZ8F768",
+      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
+      "baseline": 6608.48,
+      "price": 3512.02,
+      "drop_pct": 46.9
+    },
+    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
@@ -71,13 +85,6 @@
       "drop_pct": 45.0
     },
     {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1876.3,
-      "drop_pct": 42.6
-    },
-    {
       "asin": "B0F85GXN5Q",
       "name": "Baby Twins Stroller LB100 Twins black",
       "baseline": 9342.07,
@@ -90,13 +97,6 @@
       "baseline": 2475.0,
       "price": 1450.0,
       "drop_pct": 41.4
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 3902.24,
-      "drop_pct": 41.0
     },
     {
       "asin": "B0DVT6PQC4",
@@ -139,13 +139,6 @@
       "baseline": 7999.0,
       "price": 4888.0,
       "drop_pct": 38.9
-    },
-    {
-      "asin": "B0F5P19RJ7",
-      "name": "Next Store Building Toy - 80 Levels – Educational &amp; Fun Toy for Kids – Develop Motor Skills &amp; Creative – Ideal Gift for Kids",
-      "baseline": 627.03,
-      "price": 389.36,
-      "drop_pct": 37.9
     },
     {
       "asin": "B0DXS893B7",
@@ -204,6 +197,13 @@
       "drop_pct": 33.0
     },
     {
+      "asin": "B0G5GWFKZQ",
+      "name": "ZAIN Baby Stroller, Gray, Aluminium Frame, Reversible Seat with 5-Point Harness, PU/EVA Wheels, UV Protection Canopy, 40kg Weight Capacity, 10.3kg",
+      "baseline": 3341.21,
+      "price": 2253.27,
+      "drop_pct": 32.6
+    },
+    {
       "asin": "B09H9HBJWV",
       "name": "Bambio Push and Go Crutch Baby Stroller (multicolor)",
       "baseline": 2302.54,
@@ -232,6 +232,13 @@
       "drop_pct": 31.0
     },
     {
+      "asin": "B0C8TZNCLG",
+      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
+      "baseline": 37477.0,
+      "price": 25859.13,
+      "drop_pct": 31.0
+    },
+    {
       "asin": "B0FB2CPR89",
       "name": "Kidilo stroller k12g",
       "baseline": 6700.0,
@@ -257,13 +264,6 @@
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "baseline": 420.0,
       "price": 294.0,
-      "drop_pct": 30.0
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
