@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-18T22:01:06.079210+00:00",
+  "run_at": "2026-12-19T01:31:12.750097+00:00",
   "total": 5000,
-  "priced": 4036,
-  "blocked": 240,
-  "no_price": 247,
-  "out_of_stock": 477,
-  "priced_rate": 80.7,
+  "priced": 4038,
+  "blocked": 233,
+  "no_price": 243,
+  "out_of_stock": 486,
+  "priced_rate": 80.8,
   "light_pages": 0,
   "light_rate": 0.0,
   "routes": {
-    "direct": 2566,
-    "proxy": 2434
+    "direct": 2371,
+    "proxy": 2629
   },
   "duration_secs": null,
   "candidates": [
@@ -169,11 +169,11 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 278.69,
+      "drop_pct": 32.2
     },
     {
       "asin": "B0DF3347G8",
@@ -181,13 +181,6 @@
       "baseline": 1520.62,
       "price": 1039.53,
       "drop_pct": 31.6
-    },
-    {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 281.51,
-      "drop_pct": 31.5
     },
     {
       "asin": "B0GG7KZVV7",
@@ -229,6 +222,13 @@
       "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
       "baseline": 420.0,
       "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
