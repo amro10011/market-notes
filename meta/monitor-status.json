@@ -1,26 +1,19 @@
 {
-  "run_at": "2026-12-19T21:55:40.770881+00:00",
+  "run_at": "2026-12-19T23:19:53.471388+00:00",
   "total": 5000,
-  "priced": 2033,
-  "blocked": 1016,
-  "no_price": 1721,
-  "out_of_stock": 230,
-  "priced_rate": 40.7,
-  "light_pages": 1593,
-  "light_rate": 31.9,
+  "priced": 2210,
+  "blocked": 121,
+  "no_price": 2363,
+  "out_of_stock": 306,
+  "priced_rate": 44.2,
+  "light_pages": 2246,
+  "light_rate": 44.9,
   "routes": {
-    "direct": 3635,
-    "proxy": 1365
+    "direct": 1887,
+    "proxy": 3113
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 441.4,
-      "drop_pct": 69.3
-    },
     {
       "asin": "B0HJW4ZQP4",
       "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
@@ -36,18 +29,18 @@
       "drop_pct": 63.3
     },
     {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 241.89,
+      "drop_pct": 52.2
+    },
+    {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7
-    },
-    {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1688.67,
-      "drop_pct": 48.4
     },
     {
       "asin": "B0BTZ8F768",
@@ -78,18 +71,11 @@
       "drop_pct": 45.0
     },
     {
-      "asin": "B0F8X83BFN",
-      "name": "Four Wheels Folding Baby Stroller, Lightweight Easy to Fold High-Design Helper Stroller for 1-5 Years Old Kids Airplane Carry Multicolor BY HAPPY KIDDO",
-      "baseline": 2160.25,
-      "price": 1212.15,
-      "drop_pct": 43.9
-    },
-    {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 587.5,
+      "drop_pct": 41.0
     },
     {
       "asin": "B08T4BWZKG",
@@ -99,31 +85,24 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5394.72,
+      "drop_pct": 37.6
     },
     {
-      "asin": "B0B3JBYXG8",
-      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
-      "baseline": 7999.0,
-      "price": 4888.0,
-      "drop_pct": 38.9
+      "asin": "B0DDJPZS3L",
+      "name": "Kidilo Ultra Premium Slim Folding Baby Stroller_multicolor",
+      "baseline": 5309.55,
+      "price": 3516.36,
+      "drop_pct": 33.8
     },
     {
-      "asin": "B072KPWDJS",
-      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
-      "baseline": 5595.0,
-      "price": 3580.8,
-      "drop_pct": 36.0
-    },
-    {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 654.27,
       "drop_pct": 33.7
     },
     {
@@ -132,6 +111,13 @@
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0
+    },
+    {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 278.69,
+      "drop_pct": 32.2
     },
     {
       "asin": "B0DF3347G8",
@@ -148,11 +134,18 @@
       "drop_pct": 31.0
     },
     {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4485.21,
-      "drop_pct": 31.0
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -160,24 +153,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 449,
+      "light": 331,
       "total": 1250,
-      "rate": 35.9
+      "rate": 26.5
     },
     "1": {
-      "light": 348,
+      "light": 719,
       "total": 1250,
-      "rate": 27.8
+      "rate": 57.5
     },
     "2": {
-      "light": 328,
+      "light": 613,
       "total": 1250,
-      "rate": 26.2
+      "rate": 49.0
     },
     "3": {
-      "light": 468,
+      "light": 583,
       "total": 1250,
-      "rate": 37.4
+      "rate": 46.6
     }
   }
 }
