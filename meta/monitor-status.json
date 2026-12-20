@@ -1,19 +1,40 @@
 {
-  "run_at": "2026-12-20T15:59:12.825882+00:00",
+  "run_at": "2026-12-20T17:25:10.411612+00:00",
   "total": 5000,
-  "priced": 504,
-  "blocked": 114,
-  "no_price": 4297,
-  "out_of_stock": 85,
-  "priced_rate": 10.1,
-  "light_pages": 4274,
-  "light_rate": 85.5,
+  "priced": 617,
+  "blocked": 42,
+  "no_price": 4254,
+  "out_of_stock": 87,
+  "priced_rate": 12.3,
+  "light_pages": 4220,
+  "light_rate": 84.4,
   "routes": {
-    "direct": 1074,
-    "proxy": 3926
+    "direct": 819,
+    "proxy": 4181
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 441.4,
+      "drop_pct": 69.3
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
+    },
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1688.67,
+      "drop_pct": 48.4
+    },
     {
       "asin": "B077PD5W25",
       "name": "Hasbro classic jenga block game - 6 years & above",
@@ -22,18 +43,32 @@
       "drop_pct": 46.3
     },
     {
-      "asin": "B0BP2WFCDC",
-      "name": "Kidilo baby stroller with handle remover",
-      "baseline": 6096.32,
-      "price": 3689.2,
-      "drop_pct": 39.5
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 587.5,
+      "drop_pct": 41.0
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 610.24,
+      "drop_pct": 38.2
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
     },
     {
       "asin": "B08NVQ93NG",
@@ -43,11 +78,18 @@
       "drop_pct": 34.0
     },
     {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4485.21,
+      "drop_pct": 31.0
     }
   ],
   "gate_flips_7d": 0,
@@ -55,24 +97,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1134,
+      "light": 1078,
       "total": 1250,
-      "rate": 90.7
+      "rate": 86.2
     },
     "1": {
-      "light": 1036,
+      "light": 988,
       "total": 1250,
-      "rate": 82.9
+      "rate": 79.0
     },
     "2": {
-      "light": 980,
+      "light": 1180,
       "total": 1250,
-      "rate": 78.4
+      "rate": 94.4
     },
     "3": {
-      "light": 1124,
+      "light": 974,
       "total": 1250,
-      "rate": 89.9
+      "rate": 77.9
     }
   }
 }
