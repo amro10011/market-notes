@@ -1,25 +1,25 @@
 {
-  "run_at": "2026-12-20T05:22:56.397232+00:00",
+  "run_at": "2026-12-20T15:59:12.825882+00:00",
   "total": 5000,
-  "priced": 258,
-  "blocked": 40,
-  "no_price": 4661,
-  "out_of_stock": 41,
-  "priced_rate": 5.2,
-  "light_pages": 4654,
-  "light_rate": 93.1,
+  "priced": 504,
+  "blocked": 114,
+  "no_price": 4297,
+  "out_of_stock": 85,
+  "priced_rate": 10.1,
+  "light_pages": 4274,
+  "light_rate": 85.5,
   "routes": {
-    "direct": 148,
-    "proxy": 4852
+    "direct": 1074,
+    "proxy": 3926
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1450.0,
-      "drop_pct": 41.4
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3
     },
     {
       "asin": "B0BP2WFCDC",
@@ -29,11 +29,25 @@
       "drop_pct": 39.5
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 1039.53,
-      "drop_pct": 31.6
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
+    },
+    {
+      "asin": "B08NVQ93NG",
+      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
+      "baseline": 415.0,
+      "price": 273.9,
+      "drop_pct": 34.0
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -41,24 +55,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1228,
+      "light": 1134,
       "total": 1250,
-      "rate": 98.2
+      "rate": 90.7
     },
     "1": {
-      "light": 1081,
+      "light": 1036,
       "total": 1250,
-      "rate": 86.5
+      "rate": 82.9
     },
     "2": {
-      "light": 1168,
+      "light": 980,
       "total": 1250,
-      "rate": 93.4
+      "rate": 78.4
     },
     "3": {
-      "light": 1177,
+      "light": 1124,
       "total": 1250,
-      "rate": 94.2
+      "rate": 89.9
     }
   }
 }
