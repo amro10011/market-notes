@@ -1,26 +1,19 @@
 {
-  "run_at": "2026-12-20T01:02:13.061899+00:00",
+  "run_at": "2026-12-20T01:29:08.953272+00:00",
   "total": 5000,
-  "priced": 1520,
-  "blocked": 163,
-  "no_price": 3105,
-  "out_of_stock": 212,
-  "priced_rate": 30.4,
-  "light_pages": 3026,
-  "light_rate": 60.5,
+  "priced": 1454,
+  "blocked": 1863,
+  "no_price": 1512,
+  "out_of_stock": 171,
+  "priced_rate": 29.1,
+  "light_pages": 1403,
+  "light_rate": 28.1,
   "routes": {
-    "direct": 1171,
-    "proxy": 3829
+    "direct": 4728,
+    "proxy": 272
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
-    },
     {
       "asin": "B0DT1NGTXF",
       "name": "M28 Wireless Earbuds T.WS Bluetooth 5.1 Gaming Monster Earphones | Touch Control Headphones Microphone Mirror Screen Mini LED Display - Excellent Sound Ensure Fast & Stable Connection",
@@ -29,11 +22,11 @@
       "drop_pct": 63.3
     },
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 241.89,
-      "drop_pct": 52.2
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7
     },
     {
       "asin": "B0DTJNT7H7",
@@ -43,31 +36,45 @@
       "drop_pct": 45.8
     },
     {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9
+      "asin": "B0F8X83BFN",
+      "name": "Four Wheels Folding Baby Stroller, Lightweight Easy to Fold High-Design Helper Stroller for 1-5 Years Old Kids Airplane Carry Multicolor BY HAPPY KIDDO",
+      "baseline": 2160.25,
+      "price": 1212.15,
+      "drop_pct": 43.9
     },
     {
-      "asin": "B08T4BWZKG",
-      "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
-      "baseline": 462.66,
-      "price": 277.83,
-      "drop_pct": 39.9
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1450.0,
+      "drop_pct": 41.4
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5983.56,
+      "drop_pct": 34.2
+    },
+    {
+      "asin": "B0DDJPZS3L",
+      "name": "Kidilo Ultra Premium Slim Folding Baby Stroller_multicolor",
+      "baseline": 5309.55,
+      "price": 3516.36,
+      "drop_pct": 33.8
     },
     {
       "asin": "B0G5Q646CF",
       "name": "Levi&#x27;s",
       "baseline": 987.0,
       "price": 654.27,
-      "drop_pct": 33.7
-    },
-    {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
       "drop_pct": 33.7
     },
     {
@@ -78,24 +85,31 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 275.9,
+      "drop_pct": 32.9
     },
     {
-      "asin": "B0C8TZNCLG",
-      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
-      "baseline": 37477.0,
-      "price": 25859.13,
+      "asin": "B09V27DY78",
+      "name": "Large 4-inch board game for children aged 3-8, Blue",
+      "baseline": 170.0,
+      "price": 117.37,
       "drop_pct": 31.0
     },
     {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
+      "asin": "B0FB2CPR89",
+      "name": "Kidilo stroller k12g",
+      "baseline": 6700.0,
+      "price": 4623.0,
+      "drop_pct": 31.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
@@ -104,24 +118,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 406,
+      "light": 373,
       "total": 1250,
-      "rate": 32.5
+      "rate": 29.8
     },
     "1": {
-      "light": 846,
+      "light": 331,
       "total": 1250,
-      "rate": 67.7
+      "rate": 26.5
     },
     "2": {
-      "light": 936,
+      "light": 367,
       "total": 1250,
-      "rate": 74.9
+      "rate": 29.4
     },
     "3": {
-      "light": 838,
+      "light": 332,
       "total": 1250,
-      "rate": 67.0
+      "rate": 26.6
     }
   }
 }
