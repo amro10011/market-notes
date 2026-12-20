@@ -1,31 +1,103 @@
 {
-  "updated_at": "2026-12-20T17:30:02.089264+00:00",
+  "updated_at": "2026-12-20T18:00:01.780566+00:00",
   "items": [
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1450.0,
-      "drop_pct": 41.4,
-      "run_at": "2026-12-20T05:22:56.397232+00:00",
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 441.4,
+      "drop_pct": 69.3,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0BP2WFCDC",
-      "name": "Kidilo baby stroller with handle remover",
-      "baseline": 6096.32,
-      "price": 3689.2,
-      "drop_pct": 39.5,
-      "run_at": "2026-12-20T05:22:56.397232+00:00",
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 1039.53,
-      "drop_pct": 31.6,
-      "run_at": "2026-12-20T05:22:56.397232+00:00",
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1688.67,
+      "drop_pct": 48.4,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 545.0,
+      "drop_pct": 46.3,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 587.5,
+      "drop_pct": 41.0,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 610.24,
+      "drop_pct": 38.2,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B08NVQ93NG",
+      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
+      "baseline": 415.0,
+      "price": 273.9,
+      "drop_pct": 34.0,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4485.21,
+      "drop_pct": 31.0,
+      "run_at": "2026-12-20T17:25:10.411612+00:00",
       "status": "pending_verify"
     }
   ]
