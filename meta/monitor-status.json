@@ -1,32 +1,53 @@
 {
-  "run_at": "2026-12-20T20:26:22.576505+00:00",
+  "run_at": "2026-12-20T22:07:42.927967+00:00",
   "total": 5000,
-  "priced": 543,
-  "blocked": 70,
-  "no_price": 4307,
-  "out_of_stock": 80,
-  "priced_rate": 10.9,
-  "light_pages": 4272,
-  "light_rate": 85.4,
+  "priced": 552,
+  "blocked": 874,
+  "no_price": 3479,
+  "out_of_stock": 95,
+  "priced_rate": 11.0,
+  "light_pages": 3454,
+  "light_rate": 69.1,
   "routes": {
-    "direct": 332,
-    "proxy": 4668
+    "direct": 1540,
+    "proxy": 3460
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2313.43,
-      "drop_pct": 45.8
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
-      "asin": "B091Q7TL1D",
-      "name": "Argo baby stroller - grey",
-      "baseline": 2502.43,
-      "price": 1641.88,
-      "drop_pct": 34.4
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1688.67,
+      "drop_pct": 48.4
+    },
+    {
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 5429.53,
+      "drop_pct": 41.9
+    },
+    {
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 587.5,
+      "drop_pct": 41.0
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
     },
     {
       "asin": "B0FZDZX35B",
@@ -34,6 +55,20 @@
       "baseline": 1547.0,
       "price": 1014.98,
       "drop_pct": 34.4
+    },
+    {
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4485.21,
+      "drop_pct": 31.0
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -41,24 +76,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1148,
+      "light": 988,
       "total": 1250,
-      "rate": 91.8
+      "rate": 79.0
     },
     "1": {
-      "light": 933,
+      "light": 723,
       "total": 1250,
-      "rate": 74.6
+      "rate": 57.8
     },
     "2": {
-      "light": 1068,
+      "light": 985,
       "total": 1250,
-      "rate": 85.4
+      "rate": 78.8
     },
     "3": {
-      "light": 1123,
+      "light": 758,
       "total": 1250,
-      "rate": 89.8
+      "rate": 60.6
     }
   }
 }
