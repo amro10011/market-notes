@@ -1,74 +1,53 @@
 {
-  "run_at": "2026-12-20T22:07:42.927967+00:00",
+  "run_at": "2026-12-21T01:54:25.604869+00:00",
   "total": 5000,
-  "priced": 552,
-  "blocked": 874,
-  "no_price": 3479,
-  "out_of_stock": 95,
-  "priced_rate": 11.0,
-  "light_pages": 3454,
-  "light_rate": 69.1,
+  "priced": 569,
+  "blocked": 207,
+  "no_price": 4140,
+  "out_of_stock": 84,
+  "priced_rate": 11.4,
+  "light_pages": 4106,
+  "light_rate": 82.1,
   "routes": {
-    "direct": 1540,
-    "proxy": 3460
+    "direct": 1440,
+    "proxy": 3560
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 329.99,
+      "drop_pct": 45.0
     },
     {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1688.67,
-      "drop_pct": 48.4
+      "asin": "B0FPDFWGSG",
+      "name": "Zak For Men Falcon Eau De Toilette 175 Ml",
+      "baseline": 285.04,
+      "price": 165.0,
+      "drop_pct": 42.1
     },
     {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9
     },
     {
-      "asin": "B0DVT6PQC4",
-      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
-      "baseline": 994.93,
-      "price": 587.5,
-      "drop_pct": 41.0
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
-    },
-    {
-      "asin": "B0FZDZX35B",
-      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
-      "baseline": 1547.0,
-      "price": 1014.98,
+      "asin": "B091Q7TL1D",
+      "name": "Argo baby stroller - grey",
+      "baseline": 2502.43,
+      "price": 1641.88,
       "drop_pct": 34.4
     },
     {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4485.21,
-      "drop_pct": 31.0
-    },
-    {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
     }
   ],
   "gate_flips_7d": 0,
@@ -76,24 +55,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 988,
+      "light": 897,
       "total": 1250,
-      "rate": 79.0
+      "rate": 71.8
     },
     "1": {
-      "light": 723,
+      "light": 1065,
       "total": 1250,
-      "rate": 57.8
+      "rate": 85.2
     },
     "2": {
-      "light": 985,
+      "light": 1053,
       "total": 1250,
-      "rate": 78.8
+      "rate": 84.2
     },
     "3": {
-      "light": 758,
+      "light": 1091,
       "total": 1250,
-      "rate": 60.6
+      "rate": 87.3
     }
   }
 }
