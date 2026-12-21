@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-21T13:32:13.196211+00:00",
+  "run_at": "2026-12-21T17:32:33.210391+00:00",
   "total": 5000,
-  "priced": 3693,
-  "blocked": 179,
-  "no_price": 628,
-  "out_of_stock": 500,
-  "priced_rate": 73.9,
-  "light_pages": 402,
-  "light_rate": 8.0,
+  "priced": 4038,
+  "blocked": 129,
+  "no_price": 250,
+  "out_of_stock": 583,
+  "priced_rate": 80.8,
+  "light_pages": 0,
+  "light_rate": 0.0,
   "routes": {
-    "direct": 2409,
-    "proxy": 2591
+    "direct": 2280,
+    "proxy": 2720
   },
   "duration_secs": null,
   "candidates": [
@@ -41,6 +41,20 @@
       "baseline": 600.0,
       "price": 220.0,
       "drop_pct": 63.3
+    },
+    {
+      "asin": "B0D9YZJ3V7",
+      "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
+      "baseline": 12349.0,
+      "price": 5114.17,
+      "drop_pct": 58.6
+    },
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1529.64,
+      "drop_pct": 53.2
     },
     {
       "asin": "B0C4Z5XC5Z",
@@ -106,17 +120,17 @@
       "drop_pct": 44.9
     },
     {
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 5429.53,
+      "drop_pct": 41.9
+    },
+    {
       "asin": "B08T4BWZKG",
       "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
       "baseline": 462.66,
       "price": 277.83,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
       "drop_pct": 39.9
     },
     {
@@ -132,6 +146,13 @@
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
+    },
+    {
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9
     },
     {
       "asin": "B0G5Q646CF",
@@ -153,6 +174,13 @@
       "baseline": 270.0,
       "price": 170.0,
       "drop_pct": 37.0
+    },
+    {
+      "asin": "B0HJVY4MP9",
+      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
+      "baseline": 313.95,
+      "price": 199.0,
+      "drop_pct": 36.6
     },
     {
       "asin": "B072KPWDJS",
@@ -181,6 +209,13 @@
       "baseline": 1547.0,
       "price": 1014.98,
       "drop_pct": 34.4
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5983.56,
+      "drop_pct": 34.2
     },
     {
       "asin": "B08NVQ93NG",
@@ -216,6 +251,20 @@
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0HJWGHCGD",
+      "name": "LC WAIKIKI Brooklyn Printed Crew Neck Men's T-Shirt",
+      "baseline": 336.75,
+      "price": 229.0,
+      "drop_pct": 32.0
     },
     {
       "asin": "B0DF3347G8",
@@ -286,19 +335,19 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 67,
+      "light": 0,
       "total": 1250,
-      "rate": 5.4
+      "rate": 0.0
     },
     "1": {
-      "light": 208,
+      "light": 0,
       "total": 1250,
-      "rate": 16.6
+      "rate": 0.0
     },
     "2": {
-      "light": 127,
+      "light": 0,
       "total": 1250,
-      "rate": 10.2
+      "rate": 0.0
     },
     "3": {
       "light": 0,
