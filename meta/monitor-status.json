@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-21T22:06:22.666493+00:00",
+  "run_at": "2026-12-21T23:25:21.255674+00:00",
   "total": 5000,
-  "priced": 1695,
-  "blocked": 1196,
-  "no_price": 1879,
-  "out_of_stock": 230,
-  "priced_rate": 33.9,
-  "light_pages": 1783,
-  "light_rate": 35.7,
+  "priced": 1205,
+  "blocked": 105,
+  "no_price": 3476,
+  "out_of_stock": 214,
+  "priced_rate": 24.1,
+  "light_pages": 3413,
+  "light_rate": 68.3,
   "routes": {
-    "direct": 3943,
-    "proxy": 1057
+    "direct": 992,
+    "proxy": 4008
   },
   "duration_secs": null,
   "candidates": [
@@ -22,39 +22,11 @@
       "drop_pct": 66.3
     },
     {
-      "asin": "B0D9YZJ3V7",
-      "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
-      "baseline": 12349.0,
-      "price": 5114.17,
-      "drop_pct": 58.6
-    },
-    {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1529.64,
-      "drop_pct": 53.2
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 3160.82,
-      "drop_pct": 52.2
-    },
-    {
-      "asin": "B0DTJNT7H7",
-      "name": "Reebok Viz Court Sneakers, Unisex",
-      "baseline": 4269.0,
-      "price": 2082.09,
-      "drop_pct": 51.2
-    },
-    {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 11999.0,
-      "drop_pct": 49.7
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
     },
     {
       "asin": "B0HJWCH544",
@@ -71,18 +43,11 @@
       "drop_pct": 38.2
     },
     {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5394.72,
-      "drop_pct": 37.6
-    },
-    {
-      "asin": "B072KPWDJS",
-      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
-      "baseline": 5595.0,
-      "price": 3580.8,
-      "drop_pct": 36.0
+      "asin": "B0HJVY4MP9",
+      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
+      "baseline": 313.95,
+      "price": 199.0,
+      "drop_pct": 36.6
     },
     {
       "asin": "B08NVQ93NG",
@@ -92,11 +57,11 @@
       "drop_pct": 34.0
     },
     {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 273.14,
-      "drop_pct": 33.5
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
+      "drop_pct": 33.7
     },
     {
       "asin": "B0HJWGHCGD",
@@ -106,17 +71,10 @@
       "drop_pct": 32.0
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 1039.53,
-      "drop_pct": 31.6
-    },
-    {
-      "asin": "B0FB2CPR89",
-      "name": "Kidilo stroller k12g",
-      "baseline": 6700.0,
-      "price": 4623.0,
+      "asin": "B0C8TZNCLG",
+      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
+      "baseline": 37477.0,
+      "price": 25859.13,
       "drop_pct": 31.0
     },
     {
@@ -125,6 +83,20 @@
       "baseline": 6500.0,
       "price": 4485.21,
       "drop_pct": 31.0
+    },
+    {
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -132,24 +104,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 437,
+      "light": 841,
       "total": 1250,
-      "rate": 35.0
+      "rate": 67.3
     },
     "1": {
-      "light": 478,
+      "light": 748,
       "total": 1250,
-      "rate": 38.2
+      "rate": 59.8
     },
     "2": {
-      "light": 393,
+      "light": 919,
       "total": 1250,
-      "rate": 31.4
+      "rate": 73.5
     },
     "3": {
-      "light": 475,
+      "light": 905,
       "total": 1250,
-      "rate": 38.0
+      "rate": 72.4
     }
   }
 }
