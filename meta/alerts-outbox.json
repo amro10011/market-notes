@@ -1,85 +1,40 @@
 {
-  "updated_at": "2026-12-21T04:30:01.635938+00:00",
+  "updated_at": "2026-12-21T05:00:01.624952+00:00",
   "items": [
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 441.4,
-      "drop_pct": 69.3,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1688.67,
-      "drop_pct": 48.4,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 545.0,
-      "drop_pct": 46.3,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
-      "status": "pending_verify"
-    },
     {
       "asin": "B0FQ42VBQD",
       "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
       "baseline": 599.99,
       "price": 329.99,
       "drop_pct": 45.0,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "run_at": "2026-12-21T01:54:25.604869+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0DVT6PQC4",
-      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
-      "baseline": 994.93,
-      "price": 587.5,
-      "drop_pct": 41.0,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "asin": "B0FPDFWGSG",
+      "name": "Zak For Men Falcon Eau De Toilette 175 Ml",
+      "baseline": 285.04,
+      "price": 165.0,
+      "drop_pct": 42.1,
+      "run_at": "2026-12-21T01:54:25.604869+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 610.24,
-      "drop_pct": 38.2,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "asin": "B0B3JBYXG8",
+      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
+      "baseline": 7999.0,
+      "price": 4888.0,
+      "drop_pct": 38.9,
+      "run_at": "2026-12-21T01:54:25.604869+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0DXS893B7",
-      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
-      "baseline": 270.0,
-      "price": 170.0,
-      "drop_pct": 37.0,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B08NVQ93NG",
-      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
-      "baseline": 415.0,
-      "price": 273.9,
-      "drop_pct": 34.0,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "asin": "B091Q7TL1D",
+      "name": "Argo baby stroller - grey",
+      "baseline": 2502.43,
+      "price": 1641.88,
+      "drop_pct": 34.4,
+      "run_at": "2026-12-21T01:54:25.604869+00:00",
       "status": "pending_verify"
     },
     {
@@ -88,16 +43,7 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4485.21,
-      "drop_pct": 31.0,
-      "run_at": "2026-12-20T17:25:10.411612+00:00",
+      "run_at": "2026-12-21T01:54:25.604869+00:00",
       "status": "pending_verify"
     }
   ]
