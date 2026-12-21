@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-21T17:32:33.210391+00:00",
+  "run_at": "2026-12-21T19:17:15.869167+00:00",
   "total": 5000,
-  "priced": 4038,
-  "blocked": 129,
-  "no_price": 250,
-  "out_of_stock": 583,
-  "priced_rate": 80.8,
-  "light_pages": 0,
-  "light_rate": 0.0,
+  "priced": 2572,
+  "blocked": 108,
+  "no_price": 1948,
+  "out_of_stock": 372,
+  "priced_rate": 51.4,
+  "light_pages": 1801,
+  "light_rate": 36.0,
   "routes": {
-    "direct": 2280,
-    "proxy": 2720
+    "direct": 1783,
+    "proxy": 3217
   },
   "duration_secs": null,
   "candidates": [
@@ -20,13 +20,6 @@
       "baseline": 1437.5,
       "price": 406.01,
       "drop_pct": 71.8
-    },
-    {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
     },
     {
       "asin": "B0HJW4ZQP4",
@@ -50,32 +43,18 @@
       "drop_pct": 58.6
     },
     {
-      "asin": "B0FK3PTT6T",
-      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
-      "baseline": 3270.28,
-      "price": 1529.64,
-      "drop_pct": 53.2
-    },
-    {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 241.89,
-      "drop_pct": 52.2
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 3160.82,
-      "drop_pct": 52.2
-    },
-    {
       "asin": "B0DTJNT7H7",
       "name": "Reebok Viz Court Sneakers, Unisex",
       "baseline": 4269.0,
       "price": 2082.09,
       "drop_pct": 51.2
+    },
+    {
+      "asin": "B0HJ8VGHZL",
+      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
+      "baseline": 398.7,
+      "price": 199.0,
+      "drop_pct": 50.1
     },
     {
       "asin": "B0CBKQZXT7",
@@ -106,27 +85,6 @@
       "drop_pct": 45.8
     },
     {
-      "asin": "B0FQ42VBQD",
-      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
-      "baseline": 599.99,
-      "price": 329.99,
-      "drop_pct": 45.0
-    },
-    {
-      "asin": "B0BP2WFCDC",
-      "name": "Kidilo baby stroller with handle remover",
-      "baseline": 6096.32,
-      "price": 3360.19,
-      "drop_pct": 44.9
-    },
-    {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9
-    },
-    {
       "asin": "B08T4BWZKG",
       "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
       "baseline": 462.66,
@@ -134,8 +92,8 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
@@ -148,53 +106,11 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0B3JBYXG8",
-      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
-      "baseline": 7999.0,
-      "price": 4888.0,
-      "drop_pct": 38.9
-    },
-    {
       "asin": "B0G5Q646CF",
       "name": "Levi&#x27;s",
       "baseline": 987.0,
       "price": 610.24,
       "drop_pct": 38.2
-    },
-    {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5394.72,
-      "drop_pct": 37.6
-    },
-    {
-      "asin": "B0DXS893B7",
-      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
-      "baseline": 270.0,
-      "price": 170.0,
-      "drop_pct": 37.0
-    },
-    {
-      "asin": "B0HJVY4MP9",
-      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
-      "baseline": 313.95,
-      "price": 199.0,
-      "drop_pct": 36.6
-    },
-    {
-      "asin": "B072KPWDJS",
-      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
-      "baseline": 5595.0,
-      "price": 3580.8,
-      "drop_pct": 36.0
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
     },
     {
       "asin": "B091Q7TL1D",
@@ -211,13 +127,6 @@
       "drop_pct": 34.4
     },
     {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5983.56,
-      "drop_pct": 34.2
-    },
-    {
       "asin": "B08NVQ93NG",
       "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
       "baseline": 415.0,
@@ -232,25 +141,11 @@
       "drop_pct": 33.7
     },
     {
-      "asin": "B0BDSFR4J3",
-      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
-      "baseline": 922.69,
-      "price": 611.63,
-      "drop_pct": 33.7
-    },
-    {
       "asin": "B0B5VHWMQ1",
       "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
       "baseline": 411.0,
       "price": 273.14,
       "drop_pct": 33.5
-    },
-    {
-      "asin": "B0G6VGLZBS",
-      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
-      "baseline": 4178.52,
-      "price": 2800.0,
-      "drop_pct": 33.0
     },
     {
       "asin": "B0HR9FNP12",
@@ -295,13 +190,6 @@
       "drop_pct": 31.0
     },
     {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4485.21,
-      "drop_pct": 31.0
-    },
-    {
       "asin": "B07NP4TVV6",
       "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
       "baseline": 210.0,
@@ -335,24 +223,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 0,
+      "light": 388,
       "total": 1250,
-      "rate": 0.0
+      "rate": 31.0
     },
     "1": {
-      "light": 0,
+      "light": 477,
       "total": 1250,
-      "rate": 0.0
+      "rate": 38.2
     },
     "2": {
-      "light": 0,
+      "light": 480,
       "total": 1250,
-      "rate": 0.0
+      "rate": 38.4
     },
     "3": {
-      "light": 0,
+      "light": 456,
       "total": 1250,
-      "rate": 0.0
+      "rate": 36.5
     }
   }
 }
