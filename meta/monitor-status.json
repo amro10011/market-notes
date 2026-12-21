@@ -1,19 +1,40 @@
 {
-  "run_at": "2026-12-21T21:48:57.900838+00:00",
+  "run_at": "2026-12-21T22:06:22.666493+00:00",
   "total": 5000,
-  "priced": 1491,
-  "blocked": 1415,
-  "no_price": 1872,
-  "out_of_stock": 222,
-  "priced_rate": 29.8,
-  "light_pages": 1789,
-  "light_rate": 35.8,
+  "priced": 1695,
+  "blocked": 1196,
+  "no_price": 1879,
+  "out_of_stock": 230,
+  "priced_rate": 33.9,
+  "light_pages": 1783,
+  "light_rate": 35.7,
   "routes": {
-    "direct": 4521,
-    "proxy": 479
+    "direct": 3943,
+    "proxy": 1057
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
+    },
+    {
+      "asin": "B0D9YZJ3V7",
+      "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
+      "baseline": 12349.0,
+      "price": 5114.17,
+      "drop_pct": 58.6
+    },
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1529.64,
+      "drop_pct": 53.2
+    },
     {
       "asin": "B0BTZ8F768",
       "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
@@ -29,13 +50,6 @@
       "drop_pct": 51.2
     },
     {
-      "asin": "B0HJ8VGHZL",
-      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
-      "baseline": 398.7,
-      "price": 199.0,
-      "drop_pct": 50.1
-    },
-    {
       "asin": "B0CBKQZXT7",
       "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
       "baseline": 23850.0,
@@ -43,39 +57,39 @@
       "drop_pct": 49.7
     },
     {
-      "asin": "B0BP2WFCDC",
-      "name": "Kidilo baby stroller with handle remover",
-      "baseline": 6096.32,
-      "price": 3360.19,
-      "drop_pct": 44.9
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
     },
     {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9
+      "asin": "B0G5Q646CF",
+      "name": "Levi&#x27;s",
+      "baseline": 987.0,
+      "price": 610.24,
+      "drop_pct": 38.2
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5394.72,
+      "drop_pct": 37.6
     },
     {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
-      "drop_pct": 33.7
+      "asin": "B072KPWDJS",
+      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
+      "baseline": 5595.0,
+      "price": 3580.8,
+      "drop_pct": 36.0
     },
     {
-      "asin": "B0BDSFR4J3",
-      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
-      "baseline": 922.69,
-      "price": 611.63,
-      "drop_pct": 33.7
+      "asin": "B08NVQ93NG",
+      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
+      "baseline": 415.0,
+      "price": 273.9,
+      "drop_pct": 34.0
     },
     {
       "asin": "B0B5VHWMQ1",
@@ -83,6 +97,13 @@
       "baseline": 411.0,
       "price": 273.14,
       "drop_pct": 33.5
+    },
+    {
+      "asin": "B0HJWGHCGD",
+      "name": "LC WAIKIKI Brooklyn Printed Crew Neck Men's T-Shirt",
+      "baseline": 336.75,
+      "price": 229.0,
+      "drop_pct": 32.0
     },
     {
       "asin": "B0DF3347G8",
@@ -99,11 +120,11 @@
       "drop_pct": 31.0
     },
     {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 4697.55,
-      "drop_pct": 30.0
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4485.21,
+      "drop_pct": 31.0
     }
   ],
   "gate_flips_7d": 0,
@@ -111,24 +132,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 266,
+      "light": 437,
       "total": 1250,
-      "rate": 21.3
+      "rate": 35.0
     },
     "1": {
-      "light": 399,
+      "light": 478,
       "total": 1250,
-      "rate": 31.9
+      "rate": 38.2
     },
     "2": {
-      "light": 527,
+      "light": 393,
       "total": 1250,
-      "rate": 42.2
+      "rate": 31.4
     },
     "3": {
-      "light": 597,
+      "light": 475,
       "total": 1250,
-      "rate": 47.8
+      "rate": 38.0
     }
   }
 }
