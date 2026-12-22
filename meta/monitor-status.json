@@ -1,81 +1,39 @@
 {
-  "run_at": "2026-12-21T23:25:21.255674+00:00",
+  "run_at": "2026-12-22T01:32:07.524500+00:00",
   "total": 5000,
-  "priced": 1205,
-  "blocked": 105,
-  "no_price": 3476,
-  "out_of_stock": 214,
-  "priced_rate": 24.1,
-  "light_pages": 3413,
-  "light_rate": 68.3,
+  "priced": 655,
+  "blocked": 133,
+  "no_price": 4102,
+  "out_of_stock": 110,
+  "priced_rate": 13.1,
+  "light_pages": 4058,
+  "light_rate": 81.2,
   "routes": {
-    "direct": 992,
-    "proxy": 4008
+    "direct": 613,
+    "proxy": 4387
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
+      "asin": "B0BTZ8F768",
+      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
+      "baseline": 6608.48,
+      "price": 3160.82,
+      "drop_pct": 52.2
     },
     {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 3522.24,
+      "drop_pct": 45.8
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
-    },
-    {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 610.24,
-      "drop_pct": 38.2
-    },
-    {
-      "asin": "B0HJVY4MP9",
-      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
-      "baseline": 313.95,
-      "price": 199.0,
-      "drop_pct": 36.6
-    },
-    {
-      "asin": "B08NVQ93NG",
-      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
-      "baseline": 415.0,
-      "price": 273.9,
-      "drop_pct": 34.0
-    },
-    {
-      "asin": "B0H1N8LLLS",
-      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
-      "baseline": 1849.0,
-      "price": 1225.0,
-      "drop_pct": 33.7
-    },
-    {
-      "asin": "B0HJWGHCGD",
-      "name": "LC WAIKIKI Brooklyn Printed Crew Neck Men's T-Shirt",
-      "baseline": 336.75,
-      "price": 229.0,
-      "drop_pct": 32.0
-    },
-    {
-      "asin": "B0C8TZNCLG",
-      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
-      "baseline": 37477.0,
-      "price": 25859.13,
-      "drop_pct": 31.0
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0
     },
     {
       "asin": "B0C62KN2LY",
@@ -85,17 +43,17 @@
       "drop_pct": 31.0
     },
     {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
+      "asin": "B07NP4TVV6",
+      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
+      "baseline": 210.0,
+      "price": 146.0,
+      "drop_pct": 30.5
     },
     {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 4697.55,
       "drop_pct": 30.0
     }
   ],
@@ -104,24 +62,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 841,
+      "light": 977,
       "total": 1250,
-      "rate": 67.3
+      "rate": 78.2
     },
     "1": {
-      "light": 748,
+      "light": 1017,
       "total": 1250,
-      "rate": 59.8
+      "rate": 81.4
     },
     "2": {
-      "light": 919,
+      "light": 958,
       "total": 1250,
-      "rate": 73.5
+      "rate": 76.6
     },
     "3": {
-      "light": 905,
+      "light": 1106,
       "total": 1250,
-      "rate": 72.4
+      "rate": 88.5
     }
   }
 }
