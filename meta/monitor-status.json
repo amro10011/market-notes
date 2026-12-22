@@ -1,19 +1,26 @@
 {
-  "run_at": "2026-12-22T01:32:07.524500+00:00",
+  "run_at": "2026-12-22T13:27:57.629424+00:00",
   "total": 5000,
-  "priced": 655,
-  "blocked": 133,
-  "no_price": 4102,
-  "out_of_stock": 110,
-  "priced_rate": 13.1,
-  "light_pages": 4058,
-  "light_rate": 81.2,
+  "priced": 459,
+  "blocked": 45,
+  "no_price": 4399,
+  "out_of_stock": 97,
+  "priced_rate": 9.2,
+  "light_pages": 4379,
+  "light_rate": 87.6,
   "routes": {
-    "direct": 613,
-    "proxy": 4387
+    "direct": 761,
+    "proxy": 4239
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
     {
       "asin": "B0BTZ8F768",
       "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
@@ -22,38 +29,38 @@
       "drop_pct": 52.2
     },
     {
-      "asin": "B0BRG448N8",
-      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
-      "baseline": 6499.0,
-      "price": 3522.24,
-      "drop_pct": 45.8
+      "asin": "B0HJ8VGHZL",
+      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
+      "baseline": 398.7,
+      "price": 199.0,
+      "drop_pct": 50.1
     },
     {
-      "asin": "B0G6VGLZBS",
-      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
-      "baseline": 4178.52,
-      "price": 2800.0,
-      "drop_pct": 33.0
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 528.75,
+      "drop_pct": 46.9
     },
     {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4485.21,
-      "drop_pct": 31.0
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 5429.53,
+      "drop_pct": 41.9
     },
     {
-      "asin": "B07NP4TVV6",
-      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
-      "baseline": 210.0,
-      "price": 146.0,
-      "drop_pct": 30.5
+      "asin": "B0HJVY4MP9",
+      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
+      "baseline": 313.95,
+      "price": 199.0,
+      "drop_pct": 36.6
     },
     {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 4697.55,
+      "asin": "B0HKW9W197",
+      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
+      "baseline": 420.0,
+      "price": 294.0,
       "drop_pct": 30.0
     }
   ],
@@ -62,24 +69,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 977,
+      "light": 1114,
       "total": 1250,
-      "rate": 78.2
+      "rate": 89.1
     },
     "1": {
-      "light": 1017,
+      "light": 1101,
       "total": 1250,
-      "rate": 81.4
+      "rate": 88.1
     },
     "2": {
-      "light": 958,
-      "total": 1250,
-      "rate": 76.6
-    },
-    "3": {
       "light": 1106,
       "total": 1250,
       "rate": 88.5
+    },
+    "3": {
+      "light": 1058,
+      "total": 1250,
+      "rate": 84.6
     }
   }
 }
