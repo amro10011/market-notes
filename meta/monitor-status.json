@@ -1,33 +1,19 @@
 {
-  "run_at": "2026-12-22T13:27:57.629424+00:00",
+  "run_at": "2026-12-22T19:20:21.400199+00:00",
   "total": 5000,
-  "priced": 459,
-  "blocked": 45,
-  "no_price": 4399,
-  "out_of_stock": 97,
-  "priced_rate": 9.2,
-  "light_pages": 4379,
-  "light_rate": 87.6,
+  "priced": 635,
+  "blocked": 48,
+  "no_price": 4206,
+  "out_of_stock": 111,
+  "priced_rate": 12.7,
+  "light_pages": 4177,
+  "light_rate": 83.5,
   "routes": {
-    "direct": 761,
-    "proxy": 4239
+    "direct": 1112,
+    "proxy": 3888
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 3160.82,
-      "drop_pct": 52.2
-    },
     {
       "asin": "B0HJ8VGHZL",
       "name": "شنطة يد نسائي Trendora بقفل ذهبي",
@@ -36,32 +22,11 @@
       "drop_pct": 50.1
     },
     {
-      "asin": "B0DVT6PQC4",
-      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
-      "baseline": 994.93,
-      "price": 528.75,
-      "drop_pct": 46.9
-    },
-    {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9
-    },
-    {
-      "asin": "B0HJVY4MP9",
-      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
-      "baseline": 313.95,
-      "price": 199.0,
-      "drop_pct": 36.6
-    },
-    {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0
+      "asin": "B0FB2CPR89",
+      "name": "Kidilo stroller k12g",
+      "baseline": 6700.0,
+      "price": 4623.0,
+      "drop_pct": 31.0
     }
   ],
   "gate_flips_7d": 0,
@@ -69,24 +34,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1114,
+      "light": 1002,
       "total": 1250,
-      "rate": 89.1
+      "rate": 80.2
     },
     "1": {
-      "light": 1101,
+      "light": 1108,
       "total": 1250,
-      "rate": 88.1
+      "rate": 88.6
     },
     "2": {
-      "light": 1106,
+      "light": 1004,
       "total": 1250,
-      "rate": 88.5
+      "rate": 80.3
     },
     "3": {
-      "light": 1058,
+      "light": 1063,
       "total": 1250,
-      "rate": 84.6
+      "rate": 85.0
     }
   }
 }
