@@ -1,19 +1,26 @@
 {
-  "run_at": "2026-12-22T19:20:21.400199+00:00",
+  "run_at": "2026-12-22T22:01:22.725814+00:00",
   "total": 5000,
-  "priced": 635,
-  "blocked": 48,
-  "no_price": 4206,
-  "out_of_stock": 111,
-  "priced_rate": 12.7,
-  "light_pages": 4177,
-  "light_rate": 83.5,
+  "priced": 1604,
+  "blocked": 90,
+  "no_price": 3025,
+  "out_of_stock": 281,
+  "priced_rate": 32.1,
+  "light_pages": 2931,
+  "light_rate": 58.6,
   "routes": {
-    "direct": 1112,
-    "proxy": 3888
+    "direct": 1708,
+    "proxy": 3292
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1529.64,
+      "drop_pct": 53.2
+    },
     {
       "asin": "B0HJ8VGHZL",
       "name": "شنطة يد نسائي Trendora بقفل ذهبي",
@@ -22,11 +29,74 @@
       "drop_pct": 50.1
     },
     {
+      "asin": "B0BP2WFCDC",
+      "name": "Kidilo baby stroller with handle remover",
+      "baseline": 6096.32,
+      "price": 3360.19,
+      "drop_pct": 44.9
+    },
+    {
+      "asin": "B08T4BWZKG",
+      "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
+      "baseline": 462.66,
+      "price": 277.83,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4
+    },
+    {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 270.41,
+      "drop_pct": 34.2
+    },
+    {
+      "asin": "B0BDSFR4J3",
+      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
+      "baseline": 922.69,
+      "price": 611.63,
+      "drop_pct": 33.7
+    },
+    {
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0
+    },
+    {
       "asin": "B0FB2CPR89",
       "name": "Kidilo stroller k12g",
       "baseline": 6700.0,
       "price": 4623.0,
       "drop_pct": 31.0
+    },
+    {
+      "asin": "B0FSX97XZS",
+      "name": "Queen by Lord Vanilla Coconut Deodorant Spray, Aluminum Free, 24h Protection, Fast Absorbing Formula, 150ml",
+      "baseline": 250.0,
+      "price": 175.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -34,24 +104,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1002,
+      "light": 752,
       "total": 1250,
-      "rate": 80.2
+      "rate": 60.2
     },
     "1": {
-      "light": 1108,
+      "light": 574,
       "total": 1250,
-      "rate": 88.6
+      "rate": 45.9
     },
     "2": {
-      "light": 1004,
+      "light": 662,
       "total": 1250,
-      "rate": 80.3
+      "rate": 53.0
     },
     "3": {
-      "light": 1063,
+      "light": 943,
       "total": 1250,
-      "rate": 85.0
+      "rate": 75.4
     }
   }
 }
