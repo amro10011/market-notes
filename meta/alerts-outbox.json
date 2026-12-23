@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:30:01.634755+00:00",
+  "updated_at": "2026-12-23T05:00:01.282197+00:00",
   "items": [
     {
       "asin": "B0DT6FLT94",
@@ -7,7 +7,16 @@
       "baseline": 1437.5,
       "price": 406.01,
       "drop_pct": 71.8,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0C8TZNCLG",
+      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
+      "baseline": 37477.0,
+      "price": 10909.01,
+      "drop_pct": 70.9,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -16,7 +25,7 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,7 +34,7 @@
       "baseline": 534.0,
       "price": 179.9,
       "drop_pct": 66.3,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -34,16 +43,16 @@
       "baseline": 600.0,
       "price": 220.0,
       "drop_pct": 63.3,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
       "asin": "B0D9YZJ3V7",
       "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
       "baseline": 12349.0,
-      "price": 5114.17,
-      "drop_pct": 58.6,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "price": 5750.0,
+      "drop_pct": 53.4,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,7 +61,7 @@
       "baseline": 3270.28,
       "price": 1529.64,
       "drop_pct": 53.2,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -61,7 +70,7 @@
       "baseline": 505.72,
       "price": 241.89,
       "drop_pct": 52.2,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -70,7 +79,7 @@
       "baseline": 6608.48,
       "price": 3160.82,
       "drop_pct": 52.2,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -79,7 +88,16 @@
       "baseline": 4269.0,
       "price": 2082.09,
       "drop_pct": 51.2,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HJ8VGHZL",
+      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
+      "baseline": 398.7,
+      "price": 199.0,
+      "drop_pct": 50.1,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -88,7 +106,7 @@
       "baseline": 23850.0,
       "price": 11999.0,
       "drop_pct": 49.7,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -97,16 +115,16 @@
       "baseline": 994.93,
       "price": 528.75,
       "drop_pct": 46.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 545.0,
-      "drop_pct": 46.3,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 4978.86,
+      "drop_pct": 46.7,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -115,34 +133,43 @@
       "baseline": 6499.0,
       "price": 3522.24,
       "drop_pct": 45.8,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0FQ42VBQD",
-      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
-      "baseline": 599.99,
-      "price": 329.99,
-      "drop_pct": 45.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
       "asin": "B0BP2WFCDC",
       "name": "Kidilo baby stroller with handle remover",
       "baseline": 6096.32,
-      "price": 3360.19,
-      "drop_pct": 44.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "price": 3414.34,
+      "drop_pct": 44.0,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5429.53,
-      "drop_pct": 41.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "asin": "B0FZDZX35B",
+      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
+      "baseline": 1547.0,
+      "price": 913.48,
+      "drop_pct": 41.0,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B091Q7TL1D",
+      "name": "Argo baby stroller - grey",
+      "baseline": 2502.43,
+      "price": 1477.69,
+      "drop_pct": 40.9,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B08NVQ93NG",
+      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
+      "baseline": 415.0,
+      "price": 246.51,
+      "drop_pct": 40.6,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -151,7 +178,7 @@
       "baseline": 462.66,
       "price": 277.83,
       "drop_pct": 39.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -160,7 +187,7 @@
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -169,52 +196,16 @@
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0B3JBYXG8",
-      "name": "BRAUN SHAVER 51-B1000s BLU EURO",
-      "baseline": 7999.0,
-      "price": 4888.0,
-      "drop_pct": 38.9,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0G5Q646CF",
-      "name": "Levi&#x27;s",
-      "baseline": 987.0,
-      "price": 610.24,
-      "drop_pct": 38.2,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5394.72,
-      "drop_pct": 37.6,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0DXS893B7",
-      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
-      "baseline": 270.0,
-      "price": 170.0,
-      "drop_pct": 37.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HJVY4MP9",
-      "name": "LC WAIKIKI Crew Neck Men's Sport T-Shirt",
-      "baseline": 313.95,
-      "price": 199.0,
-      "drop_pct": 36.6,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "asin": "B0GCJHY9RH",
+      "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
+      "baseline": 577.82,
+      "price": 367.73,
+      "drop_pct": 36.4,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -223,34 +214,16 @@
       "baseline": 5595.0,
       "price": 3580.8,
       "drop_pct": 36.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B091Q7TL1D",
-      "name": "Argo baby stroller - grey",
-      "baseline": 2502.43,
-      "price": 1641.88,
-      "drop_pct": 34.4,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0FZDZX35B",
-      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
-      "baseline": 1547.0,
-      "price": 1014.98,
-      "drop_pct": 34.4,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 267.71,
+      "drop_pct": 34.9,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -259,16 +232,7 @@
       "baseline": 9099.29,
       "price": 5983.56,
       "drop_pct": 34.2,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B08NVQ93NG",
-      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
-      "baseline": 415.0,
-      "price": 273.9,
-      "drop_pct": 34.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -277,7 +241,7 @@
       "baseline": 1849.0,
       "price": 1225.0,
       "drop_pct": 33.7,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -286,16 +250,7 @@
       "baseline": 922.69,
       "price": 611.63,
       "drop_pct": 33.7,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 273.14,
-      "drop_pct": 33.5,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -304,7 +259,7 @@
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -313,16 +268,7 @@
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HJWGHCGD",
-      "name": "LC WAIKIKI Brooklyn Printed Crew Neck Men's T-Shirt",
-      "baseline": 336.75,
-      "price": 229.0,
-      "drop_pct": 32.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -331,7 +277,7 @@
       "baseline": 1520.62,
       "price": 1039.53,
       "drop_pct": 31.6,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -340,16 +286,7 @@
       "baseline": 170.0,
       "price": 116.37,
       "drop_pct": 31.5,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0C8TZNCLG",
-      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
-      "baseline": 37477.0,
-      "price": 25859.13,
-      "drop_pct": 31.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -358,7 +295,7 @@
       "baseline": 6700.0,
       "price": 4623.0,
       "drop_pct": 31.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -367,7 +304,25 @@
       "baseline": 6500.0,
       "price": 4485.21,
       "drop_pct": 31.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B077PD5W25",
+      "name": "Hasbro classic jenga block game - 6 years & above",
+      "baseline": 1014.1,
+      "price": 700.37,
+      "drop_pct": 30.9,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DF53N3TK",
+      "name": "Kids Scooter - Kids Kick Scooter with Adjustable Height Handlebars | Scooters for Kids with Adjustable Height, Lean to Steer, Extra-Wide Deck, Light Up Wheels for Children",
+      "baseline": 636.65,
+      "price": 442.56,
+      "drop_pct": 30.5,
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -376,25 +331,16 @@
       "baseline": 210.0,
       "price": 146.0,
       "drop_pct": 30.5,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 4697.55,
+      "asin": "B0FSX97XZS",
+      "name": "Queen by Lord Vanilla Coconut Deodorant Spray, Aluminum Free, 24h Protection, Fast Absorbing Formula, 150ml",
+      "baseline": 250.0,
+      "price": 175.0,
       "drop_pct": 30.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HKW9W197",
-      "name": "Wireless Bluetooth Earbuds Pro with Silicone Case, IPX5 Waterproof Earphones, Touch Control, HD Mic for Clear Calls, Stereo Sound, USB-C Charging Case, Compatible with iPhone &amp; Android - White",
-      "baseline": 420.0,
-      "price": 294.0,
-      "drop_pct": 30.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     },
     {
@@ -403,7 +349,7 @@
       "baseline": 2250.0,
       "price": 1575.0,
       "drop_pct": 30.0,
-      "run_at": "2026-12-21T17:32:33.210391+00:00",
+      "run_at": "2026-12-23T04:19:02.391578+00:00",
       "status": "pending_verify"
     }
   ]
