@@ -1,25 +1,39 @@
 {
-  "run_at": "2026-12-23T14:43:23.531087+00:00",
+  "run_at": "2026-12-23T16:12:30.415931+00:00",
   "total": 5000,
-  "priced": 2745,
-  "blocked": 158,
-  "no_price": 1639,
-  "out_of_stock": 458,
-  "priced_rate": 54.9,
-  "light_pages": 1460,
-  "light_rate": 29.2,
+  "priced": 3066,
+  "blocked": 111,
+  "no_price": 1344,
+  "out_of_stock": 479,
+  "priced_rate": 61.3,
+  "light_pages": 1157,
+  "light_rate": 23.1,
   "routes": {
-    "direct": 1654,
-    "proxy": 3346
+    "direct": 1915,
+    "proxy": 3085
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 406.01,
+      "drop_pct": 71.8
+    },
     {
       "asin": "B0C8TZNCLG",
       "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
       "baseline": 37477.0,
       "price": 10909.01,
       "drop_pct": 70.9
+    },
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
     },
     {
       "asin": "B0HJW4ZQP4",
@@ -36,11 +50,18 @@
       "drop_pct": 63.3
     },
     {
-      "asin": "B0D9YZJ3V7",
-      "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
-      "baseline": 12349.0,
-      "price": 5750.0,
-      "drop_pct": 53.4
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1529.64,
+      "drop_pct": 53.2
+    },
+    {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 241.89,
+      "drop_pct": 52.2
     },
     {
       "asin": "B0DTJNT7H7",
@@ -55,6 +76,13 @@
       "baseline": 398.7,
       "price": 199.0,
       "drop_pct": 50.1
+    },
+    {
+      "asin": "B0CBKQZXT7",
+      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
+      "baseline": 23850.0,
+      "price": 11999.0,
+      "drop_pct": 49.7
     },
     {
       "asin": "B0DVT6PQC4",
@@ -99,32 +127,18 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
     },
     {
-      "asin": "B0977KB6X2",
-      "name": "Almas Sainte Valere Woody Eau De Parfum For Men 100Ml",
-      "baseline": 991.8,
-      "price": 600.0,
-      "drop_pct": 39.5
-    },
-    {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5394.72,
-      "drop_pct": 37.6
-    },
-    {
-      "asin": "B0DXS893B7",
-      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
-      "baseline": 270.0,
-      "price": 170.0,
-      "drop_pct": 37.0
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
     },
     {
       "asin": "B0GCJHY9RH",
@@ -134,11 +148,11 @@
       "drop_pct": 36.4
     },
     {
-      "asin": "B072KPWDJS",
-      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
-      "baseline": 5595.0,
-      "price": 3580.8,
-      "drop_pct": 36.0
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 267.71,
+      "drop_pct": 34.9
     },
     {
       "asin": "B0CKL6FZZR",
@@ -162,6 +176,13 @@
       "drop_pct": 33.7
     },
     {
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0
+    },
+    {
       "asin": "B0HR9FNP12",
       "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
       "baseline": 275.0,
@@ -176,38 +197,10 @@
       "drop_pct": 31.6
     },
     {
-      "asin": "B09V27DY78",
-      "name": "Large 4-inch board game for children aged 3-8, Blue",
-      "baseline": 170.0,
-      "price": 116.37,
-      "drop_pct": 31.5
-    },
-    {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4485.21,
-      "drop_pct": 31.0
-    },
-    {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 700.37,
-      "drop_pct": 30.9
-    },
-    {
       "asin": "B0DF53N3TK",
       "name": "Kids Scooter - Kids Kick Scooter with Adjustable Height Handlebars | Scooters for Kids with Adjustable Height, Lean to Steer, Extra-Wide Deck, Light Up Wheels for Children",
       "baseline": 636.65,
       "price": 442.56,
-      "drop_pct": 30.5
-    },
-    {
-      "asin": "B07NP4TVV6",
-      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
-      "baseline": 210.0,
-      "price": 146.0,
       "drop_pct": 30.5
     },
     {
@@ -218,10 +211,10 @@
       "drop_pct": 30.0
     },
     {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 4697.55,
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
       "drop_pct": 30.0
     }
   ],
@@ -230,24 +223,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 439,
+      "light": 177,
       "total": 1250,
-      "rate": 35.1
+      "rate": 14.2
     },
     "1": {
-      "light": 249,
+      "light": 297,
       "total": 1250,
-      "rate": 19.9
+      "rate": 23.8
     },
     "2": {
-      "light": 571,
+      "light": 254,
       "total": 1250,
-      "rate": 45.7
+      "rate": 20.3
     },
     "3": {
-      "light": 201,
+      "light": 429,
       "total": 1250,
-      "rate": 16.1
+      "rate": 34.3
     }
   }
 }
