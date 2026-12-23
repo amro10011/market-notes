@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-23T05:41:05.488036+00:00",
+  "run_at": "2026-12-23T07:44:33.893377+00:00",
   "total": 5000,
-  "priced": 3039,
-  "blocked": 83,
-  "no_price": 1395,
-  "out_of_stock": 483,
-  "priced_rate": 60.8,
-  "light_pages": 1216,
-  "light_rate": 24.3,
+  "priced": 2708,
+  "blocked": 1455,
+  "no_price": 464,
+  "out_of_stock": 373,
+  "priced_rate": 54.2,
+  "light_pages": 261,
+  "light_rate": 5.2,
   "routes": {
-    "direct": 1916,
-    "proxy": 3084
+    "direct": 4110,
+    "proxy": 890
   },
   "duration_secs": null,
   "candidates": [
@@ -29,25 +29,18 @@
       "drop_pct": 70.9
     },
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
-    {
-      "asin": "B0HJW4ZQP4",
-      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
-      "baseline": 534.0,
-      "price": 179.9,
-      "drop_pct": 66.3
-    },
-    {
       "asin": "B0DT1NGTXF",
       "name": "M28 Wireless Earbuds T.WS Bluetooth 5.1 Gaming Monster Earphones | Touch Control Headphones Microphone Mirror Screen Mini LED Display - Excellent Sound Ensure Fast & Stable Connection",
       "baseline": 600.0,
       "price": 220.0,
       "drop_pct": 63.3
+    },
+    {
+      "asin": "B0D9YZJ3V7",
+      "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
+      "baseline": 12349.0,
+      "price": 5750.0,
+      "drop_pct": 53.4
     },
     {
       "asin": "B0FK3PTT6T",
@@ -61,6 +54,13 @@
       "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
       "baseline": 505.72,
       "price": 241.89,
+      "drop_pct": 52.2
+    },
+    {
+      "asin": "B0BTZ8F768",
+      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
+      "baseline": 6608.48,
+      "price": 3160.82,
       "drop_pct": 52.2
     },
     {
@@ -85,13 +85,6 @@
       "drop_pct": 49.7
     },
     {
-      "asin": "B0DVT6PQC4",
-      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
-      "baseline": 994.93,
-      "price": 528.75,
-      "drop_pct": 46.9
-    },
-    {
       "asin": "B0F85GXN5Q",
       "name": "Baby Twins Stroller LB100 Twins black",
       "baseline": 9342.07,
@@ -113,6 +106,13 @@
       "drop_pct": 44.0
     },
     {
+      "asin": "B0FZDZX35B",
+      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
+      "baseline": 1547.0,
+      "price": 913.48,
+      "drop_pct": 41.0
+    },
+    {
       "asin": "B08NVQ93NG",
       "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
       "baseline": 415.0,
@@ -120,18 +120,18 @@
       "drop_pct": 40.6
     },
     {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
+      "asin": "B08T4BWZKG",
+      "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
+      "baseline": 462.66,
+      "price": 277.83,
       "drop_pct": 39.9
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
+      "asin": "B0977KB6X2",
+      "name": "Almas Sainte Valere Woody Eau De Parfum For Men 100Ml",
+      "baseline": 991.8,
+      "price": 600.0,
+      "drop_pct": 39.5
     },
     {
       "asin": "B0C8V1DG8M",
@@ -141,18 +141,18 @@
       "drop_pct": 37.6
     },
     {
-      "asin": "B0DXS893B7",
-      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
-      "baseline": 270.0,
-      "price": 170.0,
-      "drop_pct": 37.0
-    },
-    {
       "asin": "B0GCJHY9RH",
       "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
       "baseline": 577.82,
       "price": 367.73,
       "drop_pct": 36.4
+    },
+    {
+      "asin": "B072KPWDJS",
+      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
+      "baseline": 5595.0,
+      "price": 3580.8,
+      "drop_pct": 36.0
     },
     {
       "asin": "B0B5VHWMQ1",
@@ -176,18 +176,11 @@
       "drop_pct": 33.7
     },
     {
-      "asin": "B0G6VGLZBS",
-      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
-      "baseline": 4178.52,
-      "price": 2800.0,
-      "drop_pct": 33.0
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7
+      "asin": "B0BDSFR4J3",
+      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
+      "baseline": 922.69,
+      "price": 611.63,
+      "drop_pct": 33.7
     },
     {
       "asin": "B0DF3347G8",
@@ -258,13 +251,6 @@
       "baseline": 6712.32,
       "price": 4697.55,
       "drop_pct": 30.0
-    },
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
-      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -272,24 +258,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 278,
+      "light": 75,
       "total": 1250,
-      "rate": 22.2
+      "rate": 6.0
     },
     "1": {
-      "light": 311,
+      "light": 0,
       "total": 1250,
-      "rate": 24.9
+      "rate": 0.0
     },
     "2": {
-      "light": 230,
+      "light": 7,
       "total": 1250,
-      "rate": 18.4
+      "rate": 0.6
     },
     "3": {
-      "light": 397,
+      "light": 179,
       "total": 1250,
-      "rate": 31.8
+      "rate": 14.3
     }
   }
 }
