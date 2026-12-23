@@ -1,32 +1,39 @@
 {
-  "run_at": "2026-12-23T07:44:33.893377+00:00",
+  "run_at": "2026-12-23T10:14:00.920395+00:00",
   "total": 5000,
-  "priced": 2708,
-  "blocked": 1455,
-  "no_price": 464,
-  "out_of_stock": 373,
-  "priced_rate": 54.2,
-  "light_pages": 261,
-  "light_rate": 5.2,
+  "priced": 3639,
+  "blocked": 161,
+  "no_price": 617,
+  "out_of_stock": 583,
+  "priced_rate": 72.8,
+  "light_pages": 387,
+  "light_rate": 7.7,
   "routes": {
-    "direct": 4110,
-    "proxy": 890
+    "direct": 1922,
+    "proxy": 3078
   },
   "duration_secs": null,
   "candidates": [
-    {
-      "asin": "B0DT6FLT94",
-      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
-      "baseline": 1437.5,
-      "price": 406.01,
-      "drop_pct": 71.8
-    },
     {
       "asin": "B0C8TZNCLG",
       "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
       "baseline": 37477.0,
       "price": 10909.01,
       "drop_pct": 70.9
+    },
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
       "asin": "B0DT1NGTXF",
@@ -85,6 +92,13 @@
       "drop_pct": 49.7
     },
     {
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 528.75,
+      "drop_pct": 46.9
+    },
+    {
       "asin": "B0F85GXN5Q",
       "name": "Baby Twins Stroller LB100 Twins black",
       "baseline": 9342.07,
@@ -97,13 +111,6 @@
       "baseline": 6499.0,
       "price": 3522.24,
       "drop_pct": 45.8
-    },
-    {
-      "asin": "B0BP2WFCDC",
-      "name": "Kidilo baby stroller with handle remover",
-      "baseline": 6096.32,
-      "price": 3414.34,
-      "drop_pct": 44.0
     },
     {
       "asin": "B0FZDZX35B",
@@ -127,6 +134,20 @@
       "drop_pct": 39.9
     },
     {
+      "asin": "B0HJVPH391",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "baseline": 299.25,
+      "price": 179.9,
+      "drop_pct": 39.9
+    },
+    {
       "asin": "B0977KB6X2",
       "name": "Almas Sainte Valere Woody Eau De Parfum For Men 100Ml",
       "baseline": 991.8,
@@ -141,25 +162,18 @@
       "drop_pct": 37.6
     },
     {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
+    },
+    {
       "asin": "B0GCJHY9RH",
       "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
       "baseline": 577.82,
       "price": 367.73,
       "drop_pct": 36.4
-    },
-    {
-      "asin": "B072KPWDJS",
-      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
-      "baseline": 5595.0,
-      "price": 3580.8,
-      "drop_pct": 36.0
-    },
-    {
-      "asin": "B0B5VHWMQ1",
-      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
-      "baseline": 411.0,
-      "price": 267.71,
-      "drop_pct": 34.9
     },
     {
       "asin": "B0CKL6FZZR",
@@ -183,11 +197,18 @@
       "drop_pct": 33.7
     },
     {
-      "asin": "B0DF3347G8",
-      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
-      "baseline": 1520.62,
-      "price": 1039.53,
-      "drop_pct": 31.6
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
     },
     {
       "asin": "B09V27DY78",
@@ -251,6 +272,13 @@
       "baseline": 6712.32,
       "price": 4697.55,
       "drop_pct": 30.0
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -258,24 +286,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 75,
-      "total": 1250,
-      "rate": 6.0
-    },
-    "1": {
       "light": 0,
       "total": 1250,
       "rate": 0.0
     },
-    "2": {
-      "light": 7,
+    "1": {
+      "light": 238,
       "total": 1250,
-      "rate": 0.6
+      "rate": 19.0
+    },
+    "2": {
+      "light": 149,
+      "total": 1250,
+      "rate": 11.9
     },
     "3": {
-      "light": 179,
+      "light": 0,
       "total": 1250,
-      "rate": 14.3
+      "rate": 0.0
     }
   }
 }
