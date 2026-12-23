@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-23T04:19:02.391578+00:00",
+  "run_at": "2026-12-23T05:41:05.488036+00:00",
   "total": 5000,
-  "priced": 3737,
-  "blocked": 106,
-  "no_price": 595,
-  "out_of_stock": 562,
-  "priced_rate": 74.7,
-  "light_pages": 358,
-  "light_rate": 7.2,
+  "priced": 3039,
+  "blocked": 83,
+  "no_price": 1395,
+  "out_of_stock": 483,
+  "priced_rate": 60.8,
+  "light_pages": 1216,
+  "light_rate": 24.3,
   "routes": {
-    "direct": 2319,
-    "proxy": 2681
+    "direct": 1916,
+    "proxy": 3084
   },
   "duration_secs": null,
   "candidates": [
@@ -50,13 +50,6 @@
       "drop_pct": 63.3
     },
     {
-      "asin": "B0D9YZJ3V7",
-      "name": "سامسونج سماعات اذن جالكسي بادز 3 برو بتقنية ترو لاسلكية بتقنية الذكاء الاصطناعي، بخاصية الغاء الضوضاء، تحسين الصوت، مترجم في الوقت الحقيقي، مقاس مريح معاد تصميمه، فضي [اصدار الولايات المتحدة، ضمان سنة من سامسونج] | بادز اونلي",
-      "baseline": 12349.0,
-      "price": 5750.0,
-      "drop_pct": 53.4
-    },
-    {
       "asin": "B0FK3PTT6T",
       "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
       "baseline": 3270.28,
@@ -68,13 +61,6 @@
       "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
       "baseline": 505.72,
       "price": 241.89,
-      "drop_pct": 52.2
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 3160.82,
       "drop_pct": 52.2
     },
     {
@@ -127,32 +113,11 @@
       "drop_pct": 44.0
     },
     {
-      "asin": "B0FZDZX35B",
-      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
-      "baseline": 1547.0,
-      "price": 913.48,
-      "drop_pct": 41.0
-    },
-    {
-      "asin": "B091Q7TL1D",
-      "name": "Argo baby stroller - grey",
-      "baseline": 2502.43,
-      "price": 1477.69,
-      "drop_pct": 40.9
-    },
-    {
       "asin": "B08NVQ93NG",
       "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
       "baseline": 415.0,
       "price": 246.51,
       "drop_pct": 40.6
-    },
-    {
-      "asin": "B08T4BWZKG",
-      "name": "Control Expert Remote Control for Samsung Bn5901330a UHD 4k Smart TV Amazon Netflix, Direct Control, no Need to Program, Infrared",
-      "baseline": 462.66,
-      "price": 277.83,
-      "drop_pct": 39.9
     },
     {
       "asin": "B0HJVPH391",
@@ -169,18 +134,25 @@
       "drop_pct": 39.9
     },
     {
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5394.72,
+      "drop_pct": 37.6
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
+    },
+    {
       "asin": "B0GCJHY9RH",
       "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
       "baseline": 577.82,
       "price": 367.73,
       "drop_pct": 36.4
-    },
-    {
-      "asin": "B072KPWDJS",
-      "name": "WAHL 09888-1216 Multi Purpose Grooming Kit",
-      "baseline": 5595.0,
-      "price": 3580.8,
-      "drop_pct": 36.0
     },
     {
       "asin": "B0B5VHWMQ1",
@@ -201,13 +173,6 @@
       "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
       "baseline": 1849.0,
       "price": 1225.0,
-      "drop_pct": 33.7
-    },
-    {
-      "asin": "B0BDSFR4J3",
-      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
-      "baseline": 922.69,
-      "price": 611.63,
       "drop_pct": 33.7
     },
     {
@@ -274,10 +239,24 @@
       "drop_pct": 30.5
     },
     {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1726.37,
+      "drop_pct": 30.2
+    },
+    {
       "asin": "B0FSX97XZS",
       "name": "Queen by Lord Vanilla Coconut Deodorant Spray, Aluminum Free, 24h Protection, Fast Absorbing Formula, 150ml",
       "baseline": 250.0,
       "price": 175.0,
+      "drop_pct": 30.0
+    },
+    {
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 4697.55,
       "drop_pct": 30.0
     },
     {
@@ -293,24 +272,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 58,
+      "light": 278,
       "total": 1250,
-      "rate": 4.6
+      "rate": 22.2
     },
     "1": {
-      "light": 96,
+      "light": 311,
       "total": 1250,
-      "rate": 7.7
+      "rate": 24.9
     },
     "2": {
-      "light": 0,
+      "light": 230,
       "total": 1250,
-      "rate": 0.0
+      "rate": 18.4
     },
     "3": {
-      "light": 204,
+      "light": 397,
       "total": 1250,
-      "rate": 16.3
+      "rate": 31.8
     }
   }
 }
