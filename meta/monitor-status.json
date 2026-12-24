@@ -1,42 +1,64 @@
 {
-  "run_at": "2026-12-24T11:39:43.164236+00:00",
+  "run_at": "2026-12-24T16:14:48.047482+00:00",
   "total": 5000,
-  "priced": 316,
-  "blocked": 1550,
-  "no_price": 3068,
-  "out_of_stock": 66,
-  "priced_rate": 6.3,
-  "light_pages": 3061,
-  "light_rate": 61.2,
+  "priced": 215,
+  "blocked": 588,
+  "no_price": 4150,
+  "out_of_stock": 47,
+  "priced_rate": 4.3,
+  "light_pages": 4145,
+  "light_rate": 82.9,
   "routes": {
-    "direct": 4728,
-    "proxy": 272
+    "direct": 3085,
+    "proxy": 1915
   },
   "duration_secs": null,
-  "candidates": [],
+  "candidates": [
+    {
+      "asin": "B0HKSYH7Q3",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "baseline": 598.5,
+      "price": 179.9,
+      "drop_pct": 69.9
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
+    },
+    {
+      "asin": "B0FB2CPR89",
+      "name": "Kidilo stroller k12g",
+      "baseline": 6700.0,
+      "price": 4623.0,
+      "drop_pct": 31.0
+    }
+  ],
   "gate_flips_7d": 0,
   "gate_flips": [],
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 761,
+      "light": 1183,
       "total": 1250,
-      "rate": 60.9
+      "rate": 94.6
     },
     "1": {
-      "light": 777,
+      "light": 821,
       "total": 1250,
-      "rate": 62.2
+      "rate": 65.7
     },
     "2": {
-      "light": 793,
+      "light": 1015,
       "total": 1250,
-      "rate": 63.4
+      "rate": 81.2
     },
     "3": {
-      "light": 730,
+      "light": 1126,
       "total": 1250,
-      "rate": 58.4
+      "rate": 90.1
     }
   }
 }
