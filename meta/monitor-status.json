@@ -1,39 +1,25 @@
 {
-  "run_at": "2026-12-24T05:46:20.976754+00:00",
+  "run_at": "2026-12-24T10:15:06.098200+00:00",
   "total": 5000,
-  "priced": 305,
-  "blocked": 1129,
-  "no_price": 3507,
-  "out_of_stock": 59,
-  "priced_rate": 6.1,
-  "light_pages": 3498,
-  "light_rate": 70.0,
+  "priced": 199,
+  "blocked": 312,
+  "no_price": 4442,
+  "out_of_stock": 47,
+  "priced_rate": 4.0,
+  "light_pages": 4433,
+  "light_rate": 88.7,
   "routes": {
-    "direct": 4056,
-    "proxy": 944
+    "direct": 3224,
+    "proxy": 1776
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9
-    },
-    {
-      "asin": "B0HJVPH391",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
+      "asin": "B0HJWCH544",
+      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
-    },
-    {
-      "asin": "B0FB2CPR89",
-      "name": "Kidilo stroller k12g",
-      "baseline": 6700.0,
-      "price": 4623.0,
-      "drop_pct": 31.0
     }
   ],
   "gate_flips_7d": 0,
@@ -41,24 +27,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 817,
+      "light": 1196,
       "total": 1250,
-      "rate": 65.4
+      "rate": 95.7
     },
     "1": {
-      "light": 1187,
+      "light": 1154,
       "total": 1250,
-      "rate": 95.0
+      "rate": 92.3
     },
     "2": {
-      "light": 684,
+      "light": 1091,
       "total": 1250,
-      "rate": 54.7
+      "rate": 87.3
     },
     "3": {
-      "light": 810,
+      "light": 992,
       "total": 1250,
-      "rate": 64.8
+      "rate": 79.4
     }
   }
 }
