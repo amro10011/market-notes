@@ -1,31 +1,157 @@
 {
-  "updated_at": "2026-12-25T21:00:01.389303+00:00",
+  "updated_at": "2026-12-25T21:30:01.248796+00:00",
   "items": [
     {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9,
-      "run_at": "2026-12-24T16:14:48.047482+00:00",
+      "asin": "B0C8TZNCLG",
+      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
+      "baseline": 37477.0,
+      "price": 9818.11,
+      "drop_pct": 73.8,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7,
-      "run_at": "2026-12-24T16:14:48.047482+00:00",
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 241.89,
+      "drop_pct": 52.2,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0FB2CPR89",
-      "name": "Kidilo stroller k12g",
-      "baseline": 6700.0,
-      "price": 4623.0,
-      "drop_pct": 31.0,
-      "run_at": "2026-12-24T16:14:48.047482+00:00",
+      "asin": "B0DVT6PQC4",
+      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
+      "baseline": 994.93,
+      "price": 488.74,
+      "drop_pct": 50.9,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HJ8VGHZL",
+      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
+      "baseline": 398.7,
+      "price": 199.0,
+      "drop_pct": 50.1,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0FZDZX35B",
+      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
+      "baseline": 1547.0,
+      "price": 825.86,
+      "drop_pct": 46.6,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 3522.24,
+      "drop_pct": 45.8,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B08NVQ93NG",
+      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
+      "baseline": 415.0,
+      "price": 225.73,
+      "drop_pct": 45.6,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B07NP4TVV6",
+      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
+      "baseline": 210.0,
+      "price": 120.0,
+      "drop_pct": 42.9,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 349.99,
+      "drop_pct": 41.7,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0BDSFR4J3",
+      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
+      "baseline": 922.69,
+      "price": 550.47,
+      "drop_pct": 40.3,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0977KB6X2",
+      "name": "Almas Sainte Valere Woody Eau De Parfum For Men 100Ml",
+      "baseline": 991.8,
+      "price": 600.0,
+      "drop_pct": 39.5,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1600.0,
+      "drop_pct": 35.4,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5983.56,
+      "drop_pct": 34.2,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0H1N8LLLS",
+      "name": "Activ womens ACTIVNEO FASHION SHOES Sneaker",
+      "baseline": 1849.0,
+      "price": 1225.0,
+      "drop_pct": 33.7,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 4697.55,
+      "drop_pct": 30.0,
+      "run_at": "2026-12-25T19:15:19.243261+00:00",
       "status": "pending_verify"
     }
   ]
