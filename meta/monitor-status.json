@@ -1,25 +1,25 @@
 {
-  "run_at": "2026-12-27T01:31:30.560572+00:00",
+  "run_at": "2026-12-27T02:38:09.942229+00:00",
   "total": 5000,
-  "priced": 950,
-  "blocked": 51,
-  "no_price": 3826,
-  "out_of_stock": 173,
-  "priced_rate": 19.0,
-  "light_pages": 3782,
-  "light_rate": 75.6,
+  "priced": 1231,
+  "blocked": 192,
+  "no_price": 3365,
+  "out_of_stock": 212,
+  "priced_rate": 24.6,
+  "light_pages": 3293,
+  "light_rate": 65.9,
   "routes": {
-    "direct": 1585,
-    "proxy": 3415
+    "direct": 2286,
+    "proxy": 2714
   },
   "duration_secs": null,
   "candidates": [
     {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 2951.78,
-      "drop_pct": 55.3
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 1686.49,
+      "drop_pct": 60.5
     },
     {
       "asin": "B0HJ8VGHZL",
@@ -29,11 +29,11 @@
       "drop_pct": 50.1
     },
     {
-      "asin": "B07NP4TVV6",
-      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
-      "baseline": 210.0,
-      "price": 120.0,
-      "drop_pct": 42.9
+      "asin": "B0FZDZX35B",
+      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
+      "baseline": 1547.0,
+      "price": 825.86,
+      "drop_pct": 46.6
     },
     {
       "asin": "B0GCJHY9RH",
@@ -43,13 +43,6 @@
       "drop_pct": 42.7
     },
     {
-      "asin": "B0FQ42VBQD",
-      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
-      "baseline": 599.99,
-      "price": 349.99,
-      "drop_pct": 41.7
-    },
-    {
       "asin": "B0CKL6FZZR",
       "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
       "baseline": 9099.29,
@@ -57,11 +50,32 @@
       "drop_pct": 40.8
     },
     {
-      "asin": "B077PD5W25",
-      "name": "Hasbro classic jenga block game - 6 years & above",
-      "baseline": 1014.1,
-      "price": 700.37,
-      "drop_pct": 30.9
+      "asin": "B0BPXRVCKY",
+      "name": "Generic Baby Lightweight Travel Stroller with Handle, Black",
+      "baseline": 5000.0,
+      "price": 3131.42,
+      "drop_pct": 37.4
+    },
+    {
+      "asin": "B0C4Z5XC5Z",
+      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
+      "baseline": 505.72,
+      "price": 337.46,
+      "drop_pct": 33.3
+    },
+    {
+      "asin": "B09V27DY78",
+      "name": "Large 4-inch board game for children aged 3-8, Blue",
+      "baseline": 170.0,
+      "price": 116.16,
+      "drop_pct": 31.7
+    },
+    {
+      "asin": "B0HQXB8V51",
+      "name": "Starter Men Helix Mesh Performance Sneaker",
+      "baseline": 2250.0,
+      "price": 1575.0,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -69,24 +83,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1007,
+      "light": 615,
       "total": 1250,
-      "rate": 80.6
+      "rate": 49.2
     },
     "1": {
-      "light": 984,
+      "light": 929,
       "total": 1250,
-      "rate": 78.7
+      "rate": 74.3
     },
     "2": {
-      "light": 871,
+      "light": 805,
       "total": 1250,
-      "rate": 69.7
+      "rate": 64.4
     },
     "3": {
-      "light": 920,
+      "light": 944,
       "total": 1250,
-      "rate": 73.6
+      "rate": 75.5
     }
   }
 }
