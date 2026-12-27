@@ -1,22 +1,31 @@
 {
-  "updated_at": "2026-12-27T14:00:01.566114+00:00",
+  "updated_at": "2026-12-27T14:30:01.636104+00:00",
   "items": [
     {
-      "asin": "B0C8TZNCLG",
-      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
-      "baseline": 37477.0,
-      "price": 9818.11,
-      "drop_pct": 73.8,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "asin": "B0DT6FLT94",
+      "name": "KOTON men's modern slim-fit T-shirt, pack of 1, Marine/L",
+      "baseline": 1437.5,
+      "price": 328.87,
+      "drop_pct": 77.1,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 241.89,
-      "drop_pct": 52.2,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0FK3PTT6T",
+      "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
+      "baseline": 3270.28,
+      "price": 1529.64,
+      "drop_pct": 53.2,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,7 +34,7 @@
       "baseline": 994.93,
       "price": 488.74,
       "drop_pct": 50.9,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -34,16 +43,16 @@
       "baseline": 398.7,
       "price": 199.0,
       "drop_pct": 50.1,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0FZDZX35B",
-      "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
-      "baseline": 1547.0,
-      "price": 825.86,
-      "drop_pct": 46.6,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "asin": "B0BDSFR4J3",
+      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
+      "baseline": 922.69,
+      "price": 495.42,
+      "drop_pct": 46.3,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -52,16 +61,7 @@
       "baseline": 6499.0,
       "price": 3522.24,
       "drop_pct": 45.8,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B08NVQ93NG",
-      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
-      "baseline": 415.0,
-      "price": 225.73,
-      "drop_pct": 45.6,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -70,7 +70,16 @@
       "baseline": 210.0,
       "price": 120.0,
       "drop_pct": 42.9,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0GCJHY9RH",
+      "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
+      "baseline": 577.82,
+      "price": 330.96,
+      "drop_pct": 42.7,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -79,16 +88,25 @@
       "baseline": 599.99,
       "price": 349.99,
       "drop_pct": 41.7,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0BDSFR4J3",
-      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
-      "baseline": 922.69,
-      "price": 550.47,
-      "drop_pct": 40.3,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 5532.06,
+      "drop_pct": 40.8,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 5385.2,
+      "drop_pct": 40.8,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -97,7 +115,25 @@
       "baseline": 991.8,
       "price": 600.0,
       "drop_pct": 39.5,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0C8V1DG8M",
+      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
+      "baseline": 8646.77,
+      "price": 5394.72,
+      "drop_pct": 37.6,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0BPXRVCKY",
+      "name": "Generic Baby Lightweight Travel Stroller with Handle, Black",
+      "baseline": 5000.0,
+      "price": 3131.42,
+      "drop_pct": 37.4,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -106,7 +142,25 @@
       "baseline": 270.0,
       "price": 170.0,
       "drop_pct": 37.0,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0FDF5T65V",
+      "name": "عربة أطفال خفيفة الوزن قابلة للطي، مقعد دوار، مسند ظهر قابل للتعديل، أبيض وبيج (لون أسود)",
+      "baseline": 4098.25,
+      "price": 2597.19,
+      "drop_pct": 36.6,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0B5VHWMQ1",
+      "name": "Eau de Parfum Fogg Scent Elite 100 Ml Scent",
+      "baseline": 411.0,
+      "price": 262.38,
+      "drop_pct": 36.2,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -115,16 +169,43 @@
       "baseline": 2475.0,
       "price": 1600.0,
       "drop_pct": 35.4,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 5983.56,
-      "drop_pct": 34.2,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "asin": "B0FJBG4PH7",
+      "name": "Kids Plasma Ride-On Car(SH-222), Smooth Glide Design, Safe and Stable, Ages 3-8 Years-BY HAPPY KIDDO (Multicolor)",
+      "baseline": 1691.12,
+      "price": 1098.35,
+      "drop_pct": 35.1,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4230.44,
+      "drop_pct": 34.9,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G26Z3VVD",
+      "name": "Men's full-zip hoodie with built-in face mask, White",
+      "baseline": 1299.0,
+      "price": 850.0,
+      "drop_pct": 34.6,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0BKZCQKB4",
+      "name": "The Moon Neo Plus lightweight travel stroller, Fire Red",
+      "baseline": 6011.93,
+      "price": 3972.78,
+      "drop_pct": 33.9,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -133,7 +214,7 @@
       "baseline": 1849.0,
       "price": 1225.0,
       "drop_pct": 33.7,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -142,7 +223,34 @@
       "baseline": 4178.52,
       "price": 2800.0,
       "drop_pct": 33.0,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0CG26X7SX",
+      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
+      "baseline": 4990.0,
+      "price": 3399.95,
+      "drop_pct": 31.9,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0DF3347G8",
+      "name": "Magic Two-Way Stroller, Lightweight Stroller for Boys and Girls",
+      "baseline": 1520.62,
+      "price": 1039.53,
+      "drop_pct": 31.6,
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     },
     {
@@ -151,7 +259,7 @@
       "baseline": 6712.32,
       "price": 4697.55,
       "drop_pct": 30.0,
-      "run_at": "2026-12-25T19:15:19.243261+00:00",
+      "run_at": "2026-12-27T11:33:26.796553+00:00",
       "status": "pending_verify"
     }
   ]
