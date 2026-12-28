@@ -1,50 +1,42 @@
 {
-  "run_at": "2026-12-27T19:03:14.819403+00:00",
+  "run_at": "2026-12-28T08:58:28.072899+00:00",
   "total": 5000,
-  "priced": 312,
-  "blocked": 98,
-  "no_price": 4531,
-  "out_of_stock": 59,
-  "priced_rate": 6.2,
-  "light_pages": 4519,
-  "light_rate": 90.4,
+  "priced": 171,
+  "blocked": 97,
+  "no_price": 4696,
+  "out_of_stock": 36,
+  "priced_rate": 3.4,
+  "light_pages": 4690,
+  "light_rate": 93.8,
   "routes": {
-    "direct": 1107,
-    "proxy": 3893
+    "direct": 910,
+    "proxy": 4090
   },
   "duration_secs": null,
-  "candidates": [
-    {
-      "asin": "B0HQXB8V51",
-      "name": "Starter Men Helix Mesh Performance Sneaker",
-      "baseline": 2250.0,
-      "price": 1575.0,
-      "drop_pct": 30.0
-    }
-  ],
+  "candidates": [],
   "gate_flips_7d": 0,
   "gate_flips": [],
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1136,
+      "light": 1209,
       "total": 1250,
-      "rate": 90.9
+      "rate": 96.7
     },
     "1": {
-      "light": 1150,
+      "light": 1186,
       "total": 1250,
-      "rate": 92.0
+      "rate": 94.9
     },
     "2": {
-      "light": 1114,
+      "light": 1143,
       "total": 1250,
-      "rate": 89.1
+      "rate": 91.4
     },
     "3": {
-      "light": 1119,
+      "light": 1152,
       "total": 1250,
-      "rate": 89.5
+      "rate": 92.2
     }
   }
 }
