@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-29T17:32:07.948758+00:00",
+  "run_at": "2026-12-29T21:05:52.715038+00:00",
   "total": 5000,
-  "priced": 4068,
-  "blocked": 124,
-  "no_price": 258,
-  "out_of_stock": 550,
-  "priced_rate": 81.4,
-  "light_pages": 0,
-  "light_rate": 0.0,
+  "priced": 3975,
+  "blocked": 84,
+  "no_price": 392,
+  "out_of_stock": 549,
+  "priced_rate": 79.5,
+  "light_pages": 137,
+  "light_rate": 2.7,
   "routes": {
-    "direct": 2401,
-    "proxy": 2599
+    "direct": 2208,
+    "proxy": 2792
   },
   "duration_secs": null,
   "candidates": [
@@ -34,6 +34,13 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9
+    },
+    {
+      "asin": "B0HJW4ZQP4",
+      "name": "LC WAIKIKI Crew Neck Printed Jersey Men's T-Shirt",
+      "baseline": 534.0,
+      "price": 179.9,
+      "drop_pct": 66.3
     },
     {
       "asin": "B0DTJNT7H7",
@@ -64,6 +71,13 @@
       "drop_pct": 53.2
     },
     {
+      "asin": "B0CKL6FZZR",
+      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
+      "baseline": 9099.29,
+      "price": 4362.01,
+      "drop_pct": 52.1
+    },
+    {
       "asin": "B0BDSFR4J3",
       "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
       "baseline": 922.69,
@@ -92,20 +106,6 @@
       "drop_pct": 49.7
     },
     {
-      "asin": "B0GCJHY9RH",
-      "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
-      "baseline": 577.82,
-      "price": 302.18,
-      "drop_pct": 47.7
-    },
-    {
-      "asin": "B0CKL6FZZR",
-      "name": "High Quality Flip Arm Umbrella Stroller x7 plus - Black",
-      "baseline": 9099.29,
-      "price": 4846.68,
-      "drop_pct": 46.7
-    },
-    {
       "asin": "B0FZDZX35B",
       "name": "هودي بسحاب مع سروال للرجال من ريد سيركل، هودي بسحاب مع سروال",
       "baseline": 1547.0,
@@ -116,7 +116,7 @@
       "asin": "B0BRG448N8",
       "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
       "baseline": 6499.0,
-      "price": 3522.24,
+      "price": 3523.36,
       "drop_pct": 45.8
     },
     {
@@ -169,6 +169,13 @@
       "drop_pct": 39.5
     },
     {
+      "asin": "B01N6CJ1QW",
+      "name": "LEGO Botanicals Mini Orchid 10343",
+      "baseline": 3783.0,
+      "price": 2299.0,
+      "drop_pct": 39.2
+    },
+    {
       "asin": "B0H7XVGRSX",
       "name": "Vacation Antiperspirant Fragrance Free 200 ml",
       "baseline": 224.0,
@@ -183,6 +190,13 @@
       "drop_pct": 37.6
     },
     {
+      "asin": "B0DPCTJ9GS",
+      "name": "HAPPY KIDDO Baby Stroller, Four-wheeled, Two-way Seat, Suitable for 1-5 Years, Multicolor",
+      "baseline": 2354.0,
+      "price": 1482.26,
+      "drop_pct": 37.0
+    },
+    {
       "asin": "B0DXS893B7",
       "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
       "baseline": 270.0,
@@ -190,11 +204,25 @@
       "drop_pct": 37.0
     },
     {
+      "asin": "B0DF53N3TK",
+      "name": "Kids Scooter - Kids Kick Scooter with Adjustable Height Handlebars | Scooters for Kids with Adjustable Height, Lean to Steer, Extra-Wide Deck, Light Up Wheels for Children",
+      "baseline": 636.65,
+      "price": 402.73,
+      "drop_pct": 36.7
+    },
+    {
       "asin": "B0FDF5T65V",
       "name": "عربة أطفال خفيفة الوزن قابلة للطي، مقعد دوار، مسند ظهر قابل للتعديل، أبيض وبيج (لون أسود)",
       "baseline": 4098.25,
       "price": 2597.19,
       "drop_pct": 36.6
+    },
+    {
+      "asin": "B08NVQ93NG",
+      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
+      "baseline": 415.0,
+      "price": 265.93,
+      "drop_pct": 35.9
     },
     {
       "asin": "B0DF71MFX5",
@@ -209,13 +237,6 @@
       "baseline": 1691.12,
       "price": 1098.35,
       "drop_pct": 35.1
-    },
-    {
-      "asin": "B0DF53N3TK",
-      "name": "Kids Scooter - Kids Kick Scooter with Adjustable Height Handlebars | Scooters for Kids with Adjustable Height, Lean to Steer, Extra-Wide Deck, Light Up Wheels for Children",
-      "baseline": 636.65,
-      "price": 414.0,
-      "drop_pct": 35.0
     },
     {
       "asin": "B0FDQX981W",
@@ -244,6 +265,20 @@
       "baseline": 1299.0,
       "price": 850.0,
       "drop_pct": 34.6
+    },
+    {
+      "asin": "B07HKSTC16",
+      "name": "Intex Pink Daisy Flower Mat",
+      "baseline": 1058.49,
+      "price": 694.48,
+      "drop_pct": 34.4
+    },
+    {
+      "asin": "B0GCJHY9RH",
+      "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
+      "baseline": 577.82,
+      "price": 382.98,
+      "drop_pct": 33.7
     },
     {
       "asin": "B0H1N8LLLS",
@@ -335,20 +370,6 @@
       "baseline": 1014.1,
       "price": 700.37,
       "drop_pct": 30.9
-    },
-    {
-      "asin": "B0DPCTJ9GS",
-      "name": "HAPPY KIDDO Baby Stroller, Four-wheeled, Two-way Seat, Suitable for 1-5 Years, Multicolor",
-      "baseline": 2354.0,
-      "price": 1646.95,
-      "drop_pct": 30.0
-    },
-    {
-      "asin": "B0B7QMV8PQ",
-      "name": "Umbrella Baby Stroller X5 Black",
-      "baseline": 6712.32,
-      "price": 4697.55,
-      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -361,9 +382,9 @@
       "rate": 0.0
     },
     "1": {
-      "light": 0,
+      "light": 54,
       "total": 1250,
-      "rate": 0.0
+      "rate": 4.3
     },
     "2": {
       "light": 0,
@@ -371,9 +392,9 @@
       "rate": 0.0
     },
     "3": {
-      "light": 0,
+      "light": 83,
       "total": 1250,
-      "rate": 0.0
+      "rate": 6.6
     }
   }
 }
