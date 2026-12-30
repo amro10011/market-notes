@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-29T21:05:52.715038+00:00",
+  "run_at": "2026-12-30T06:55:05.562305+00:00",
   "total": 5000,
-  "priced": 3975,
-  "blocked": 84,
-  "no_price": 392,
-  "out_of_stock": 549,
-  "priced_rate": 79.5,
-  "light_pages": 137,
-  "light_rate": 2.7,
+  "priced": 2306,
+  "blocked": 129,
+  "no_price": 2228,
+  "out_of_stock": 337,
+  "priced_rate": 46.1,
+  "light_pages": 2092,
+  "light_rate": 41.8,
   "routes": {
-    "direct": 2208,
-    "proxy": 2792
+    "direct": 1612,
+    "proxy": 3388
   },
   "duration_secs": null,
   "candidates": [
@@ -20,13 +20,6 @@
       "baseline": 1437.5,
       "price": 295.98,
       "drop_pct": 79.4
-    },
-    {
-      "asin": "B0C8TZNCLG",
-      "name": "TEKNUM AIR-1 Travel Stroller | 0 to 3Years | 0-22kg | Ultra Compact folding | Lightweight | Carry Bag | 5 point Harness | Wide Seat & Canopy | Multi Position Recline | Extendable Foot Rest | Black",
-      "baseline": 37477.0,
-      "price": 10909.01,
-      "drop_pct": 70.9
     },
     {
       "asin": "B0HKSYH7Q3",
@@ -50,25 +43,11 @@
       "drop_pct": 64.4
     },
     {
-      "asin": "B0DT1NGTXF",
-      "name": "M28 Wireless Earbuds T.WS Bluetooth 5.1 Gaming Monster Earphones | Touch Control Headphones Microphone Mirror Screen Mini LED Display - Excellent Sound Ensure Fast & Stable Connection",
-      "baseline": 600.0,
-      "price": 220.0,
-      "drop_pct": 63.3
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 2951.78,
-      "drop_pct": 55.3
-    },
-    {
       "asin": "B0FK3PTT6T",
       "name": "Children's bicycle with two seats, front basket and training wheels, 20 in, pink",
       "baseline": 3270.28,
-      "price": 1529.64,
-      "drop_pct": 53.2
+      "price": 1442.97,
+      "drop_pct": 55.9
     },
     {
       "asin": "B0CKL6FZZR",
@@ -78,32 +57,11 @@
       "drop_pct": 52.1
     },
     {
-      "asin": "B0BDSFR4J3",
-      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
-      "baseline": 922.69,
-      "price": 445.88,
-      "drop_pct": 51.7
-    },
-    {
       "asin": "B0DVT6PQC4",
       "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
       "baseline": 994.93,
       "price": 488.74,
       "drop_pct": 50.9
-    },
-    {
-      "asin": "B0HJ8VGHZL",
-      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
-      "baseline": 398.7,
-      "price": 199.0,
-      "drop_pct": 50.1
-    },
-    {
-      "asin": "B0CBKQZXT7",
-      "name": "Sony WF-1000XM5 Wireless Noise Cancelling Earbuds, Bluetooth, In-Ear Headphones with Microphone, Up to 24 hours battery life and Quick Charge, IPX4 rating, Works with iOS & Android - Black",
-      "baseline": 23850.0,
-      "price": 11999.0,
-      "drop_pct": 49.7
     },
     {
       "asin": "B0FZDZX35B",
@@ -120,13 +78,6 @@
       "drop_pct": 45.8
     },
     {
-      "asin": "B0BPXRVCKY",
-      "name": "Generic Baby Lightweight Travel Stroller with Handle, Black",
-      "baseline": 5000.0,
-      "price": 2818.28,
-      "drop_pct": 43.6
-    },
-    {
       "asin": "B07NP4TVV6",
       "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
       "baseline": 210.0,
@@ -134,25 +85,11 @@
       "drop_pct": 42.9
     },
     {
-      "asin": "B0FQ42VBQD",
-      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
-      "baseline": 599.99,
-      "price": 349.99,
-      "drop_pct": 41.7
-    },
-    {
-      "asin": "B0F85GXN5Q",
-      "name": "Baby Twins Stroller LB100 Twins black",
-      "baseline": 9342.07,
-      "price": 5532.06,
-      "drop_pct": 40.8
-    },
-    {
-      "asin": "B0BKZCQKB4",
-      "name": "The Moon Neo Plus lightweight travel stroller, Fire Red",
-      "baseline": 6011.93,
-      "price": 3575.5,
-      "drop_pct": 40.5
+      "asin": "B0FDF5T65V",
+      "name": "عربة أطفال خفيفة الوزن قابلة للطي، مقعد دوار، مسند ظهر قابل للتعديل، أبيض وبيج (لون أسود)",
+      "baseline": 4098.25,
+      "price": 2394.31,
+      "drop_pct": 41.6
     },
     {
       "asin": "B0HJWCH544",
@@ -162,60 +99,11 @@
       "drop_pct": 39.9
     },
     {
-      "asin": "B0977KB6X2",
-      "name": "Almas Sainte Valere Woody Eau De Parfum For Men 100Ml",
-      "baseline": 991.8,
-      "price": 600.0,
-      "drop_pct": 39.5
-    },
-    {
       "asin": "B01N6CJ1QW",
       "name": "LEGO Botanicals Mini Orchid 10343",
       "baseline": 3783.0,
       "price": 2299.0,
       "drop_pct": 39.2
-    },
-    {
-      "asin": "B0H7XVGRSX",
-      "name": "Vacation Antiperspirant Fragrance Free 200 ml",
-      "baseline": 224.0,
-      "price": 137.5,
-      "drop_pct": 38.6
-    },
-    {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5394.72,
-      "drop_pct": 37.6
-    },
-    {
-      "asin": "B0DPCTJ9GS",
-      "name": "HAPPY KIDDO Baby Stroller, Four-wheeled, Two-way Seat, Suitable for 1-5 Years, Multicolor",
-      "baseline": 2354.0,
-      "price": 1482.26,
-      "drop_pct": 37.0
-    },
-    {
-      "asin": "B0DXS893B7",
-      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
-      "baseline": 270.0,
-      "price": 170.0,
-      "drop_pct": 37.0
-    },
-    {
-      "asin": "B0DF53N3TK",
-      "name": "Kids Scooter - Kids Kick Scooter with Adjustable Height Handlebars | Scooters for Kids with Adjustable Height, Lean to Steer, Extra-Wide Deck, Light Up Wheels for Children",
-      "baseline": 636.65,
-      "price": 402.73,
-      "drop_pct": 36.7
-    },
-    {
-      "asin": "B0FDF5T65V",
-      "name": "عربة أطفال خفيفة الوزن قابلة للطي، مقعد دوار، مسند ظهر قابل للتعديل، أبيض وبيج (لون أسود)",
-      "baseline": 4098.25,
-      "price": 2597.19,
-      "drop_pct": 36.6
     },
     {
       "asin": "B08NVQ93NG",
@@ -225,53 +113,18 @@
       "drop_pct": 35.9
     },
     {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1600.0,
-      "drop_pct": 35.4
+      "asin": "B09NRR2DR2",
+      "name": "Red Push and Go Stroller",
+      "baseline": 2283.5,
+      "price": 1507.7,
+      "drop_pct": 34.0
     },
     {
-      "asin": "B0FJBG4PH7",
-      "name": "Kids Plasma Ride-On Car(SH-222), Smooth Glide Design, Safe and Stable, Ages 3-8 Years-BY HAPPY KIDDO (Multicolor)",
-      "baseline": 1691.12,
-      "price": 1098.35,
-      "drop_pct": 35.1
-    },
-    {
-      "asin": "B0FDQX981W",
-      "name": "Petit Bebe Speedy Baby Stroller, Grey",
-      "baseline": 4950.0,
-      "price": 3215.22,
-      "drop_pct": 35.0
-    },
-    {
-      "asin": "B09CTV6W8L",
-      "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
-      "baseline": 190.0,
-      "price": 123.75,
-      "drop_pct": 34.9
-    },
-    {
-      "asin": "B0C62KN2LY",
-      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
-      "baseline": 6500.0,
-      "price": 4230.44,
-      "drop_pct": 34.9
-    },
-    {
-      "asin": "B0G26Z3VVD",
-      "name": "Men's full-zip hoodie with built-in face mask, White",
-      "baseline": 1299.0,
-      "price": 850.0,
-      "drop_pct": 34.6
-    },
-    {
-      "asin": "B07HKSTC16",
-      "name": "Intex Pink Daisy Flower Mat",
-      "baseline": 1058.49,
-      "price": 694.48,
-      "drop_pct": 34.4
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 6198.05,
+      "drop_pct": 33.7
     },
     {
       "asin": "B0GCJHY9RH",
@@ -288,10 +141,10 @@
       "drop_pct": 33.7
     },
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 337.46,
+      "asin": "B0DRPRVPHM",
+      "name": "GB Stroller Qbit+",
+      "baseline": 14992.49,
+      "price": 9997.07,
       "drop_pct": 33.3
     },
     {
@@ -302,18 +155,25 @@
       "drop_pct": 33.0
     },
     {
-      "asin": "B08S5BFW9T",
-      "name": "Moon Ritzi lightweight foldable travel stroller, black leather",
-      "baseline": 5012.98,
-      "price": 3365.4,
-      "drop_pct": 32.9
-    },
-    {
       "asin": "B0HR9FNP12",
       "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
       "baseline": 275.0,
       "price": 185.0,
       "drop_pct": 32.7
+    },
+    {
+      "asin": "B0FPXCRQV5",
+      "name": "LEGO Disney The Aristocats Adorable Marie 43286 | Cat Animal Figure Toy, Textile Bow Accessories, DIY Bedroom Decor, Gift for 7+ Year Old Girls &amp; Boys, 369 Pieces",
+      "baseline": 3749.0,
+      "price": 2533.29,
+      "drop_pct": 32.4
+    },
+    {
+      "asin": "B0FKSV2GW2",
+      "name": "Soundcore C50i by Anker, Open-Ear Headphones, Clip-on Earbuds, Ultra-Comfort, FlexiClip Design, 12 mm Drivers for Powerful Bass, AI Clear Calls, 28H Playtime, Secure Fit, Hi-Res, IP55, Bluetooth 6.0",
+      "baseline": 4999.0,
+      "price": 3390.0,
+      "drop_pct": 32.2
     },
     {
       "asin": "B09V27DY78",
@@ -323,18 +183,11 @@
       "drop_pct": 32.1
     },
     {
-      "asin": "B0FKSV2GW2",
-      "name": "Soundcore C50i by Anker, Open-Ear Headphones, Clip-on Earbuds, Ultra-Comfort, FlexiClip Design, 12 mm Drivers for Powerful Bass, AI Clear Calls, 28H Playtime, Secure Fit, Hi-Res, IP55, Bluetooth 6.0",
-      "baseline": 4999.0,
-      "price": 3399.0,
-      "drop_pct": 32.0
-    },
-    {
-      "asin": "B0CG26X7SX",
-      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
-      "baseline": 4990.0,
-      "price": 3399.95,
-      "drop_pct": 31.9
+      "asin": "B0DXCLKVBD",
+      "name": "Kidilo K868 Baby Stroller | Conveniently Convertible &amp; Foldable with One Hand | 5-Point Safety Belts | BY HAPPY KIDDO Black",
+      "baseline": 6097.86,
+      "price": 4159.61,
+      "drop_pct": 31.8
     },
     {
       "asin": "B0DF3347G8",
@@ -344,13 +197,6 @@
       "drop_pct": 31.6
     },
     {
-      "asin": "B0GNSY2L6M",
-      "name": "burbay, Baby Stroller -DM-535, Convertible and Foldable, Comfortably One-Handed, 5-Point Safety Belts,Caver, Fits up to 30 kg -(light grey)",
-      "baseline": 4474.17,
-      "price": 3083.81,
-      "drop_pct": 31.1
-    },
-    {
       "asin": "B0FCCRMJ59",
       "name": "Kidillo 6521 baby stroller",
       "baseline": 6872.42,
@@ -358,18 +204,18 @@
       "drop_pct": 31.0
     },
     {
-      "asin": "B0CMSXCQF6",
-      "name": "Premium Folding Arm Stroller by G Baby,black",
-      "baseline": 6320.16,
-      "price": 4360.91,
-      "drop_pct": 31.0
-    },
-    {
       "asin": "B077PD5W25",
       "name": "Hasbro classic jenga block game - 6 years & above",
       "baseline": 1014.1,
-      "price": 700.37,
+      "price": 700.31,
       "drop_pct": 30.9
+    },
+    {
+      "asin": "B0DF71MFX5",
+      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
+      "baseline": 2475.0,
+      "price": 1726.37,
+      "drop_pct": 30.2
     }
   ],
   "gate_flips_7d": 0,
@@ -377,24 +223,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 0,
+      "light": 470,
       "total": 1250,
-      "rate": 0.0
+      "rate": 37.6
     },
     "1": {
-      "light": 54,
+      "light": 345,
       "total": 1250,
-      "rate": 4.3
+      "rate": 27.6
     },
     "2": {
-      "light": 0,
+      "light": 425,
       "total": 1250,
-      "rate": 0.0
+      "rate": 34.0
     },
     "3": {
-      "light": 83,
+      "light": 852,
       "total": 1250,
-      "rate": 6.6
+      "rate": 68.2
     }
   }
 }
