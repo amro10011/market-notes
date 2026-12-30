@@ -1,16 +1,16 @@
 {
-  "run_at": "2026-12-30T12:28:07.830450+00:00",
+  "run_at": "2026-12-30T17:16:04.688033+00:00",
   "total": 5000,
-  "priced": 2049,
-  "blocked": 173,
-  "no_price": 2515,
-  "out_of_stock": 263,
-  "priced_rate": 41.0,
-  "light_pages": 2394,
-  "light_rate": 47.9,
+  "priced": 2549,
+  "blocked": 216,
+  "no_price": 1891,
+  "out_of_stock": 344,
+  "priced_rate": 51.0,
+  "light_pages": 1726,
+  "light_rate": 34.5,
   "routes": {
-    "direct": 2123,
-    "proxy": 2877
+    "direct": 2486,
+    "proxy": 2514
   },
   "duration_secs": null,
   "candidates": [
@@ -27,6 +27,20 @@
       "baseline": 598.5,
       "price": 179.9,
       "drop_pct": 69.9
+    },
+    {
+      "asin": "B0DTJNT7H7",
+      "name": "Reebok Viz Court Sneakers, Unisex",
+      "baseline": 4269.0,
+      "price": 1517.84,
+      "drop_pct": 64.4
+    },
+    {
+      "asin": "B0DT1NGTXF",
+      "name": "M28 Wireless Earbuds T.WS Bluetooth 5.1 Gaming Monster Earphones | Touch Control Headphones Microphone Mirror Screen Mini LED Display - Excellent Sound Ensure Fast & Stable Connection",
+      "baseline": 600.0,
+      "price": 220.0,
+      "drop_pct": 63.3
     },
     {
       "asin": "B0FK3PTT6T",
@@ -71,6 +85,20 @@
       "drop_pct": 46.6
     },
     {
+      "asin": "B0BRG448N8",
+      "name": "Teknum Reversible Look at Me Stroller - Dark Grey",
+      "baseline": 6499.0,
+      "price": 3523.36,
+      "drop_pct": 45.8
+    },
+    {
+      "asin": "B0BPXRVCKY",
+      "name": "Generic Baby Lightweight Travel Stroller with Handle, Black",
+      "baseline": 5000.0,
+      "price": 2818.28,
+      "drop_pct": 43.6
+    },
+    {
       "asin": "B07NP4TVV6",
       "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
       "baseline": 210.0,
@@ -78,15 +106,22 @@
       "drop_pct": 42.9
     },
     {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 349.99,
+      "drop_pct": 41.7
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
+      "asin": "B0FDF5T65V",
+      "name": "عربة أطفال خفيفة الوزن قابلة للطي، مقعد دوار، مسند ظهر قابل للتعديل، أبيض وبيج (لون أسود)",
+      "baseline": 4098.25,
+      "price": 2394.31,
+      "drop_pct": 41.6
+    },
+    {
+      "asin": "B0HJW9KVM9",
+      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
       "baseline": 299.25,
       "price": 179.9,
       "drop_pct": 39.9
@@ -99,6 +134,34 @@
       "drop_pct": 39.5
     },
     {
+      "asin": "B0FJBG4PH7",
+      "name": "Kids Plasma Ride-On Car(SH-222), Smooth Glide Design, Safe and Stable, Ages 3-8 Years-BY HAPPY KIDDO (Multicolor)",
+      "baseline": 1691.12,
+      "price": 1025.65,
+      "drop_pct": 39.4
+    },
+    {
+      "asin": "B01N6CJ1QW",
+      "name": "LEGO Botanicals Mini Orchid 10343",
+      "baseline": 3783.0,
+      "price": 2299.0,
+      "drop_pct": 39.2
+    },
+    {
+      "asin": "B0H7XVGRSX",
+      "name": "Vacation Antiperspirant Fragrance Free 200 ml",
+      "baseline": 224.0,
+      "price": 137.5,
+      "drop_pct": 38.6
+    },
+    {
+      "asin": "B0DXS893B7",
+      "name": "Second or third wire refrigerator shelf, compatible with Toshiba, 14 feet, 16 feet, two door, shelf size 57 cm *37 cm",
+      "baseline": 270.0,
+      "price": 170.0,
+      "drop_pct": 37.0
+    },
+    {
       "asin": "B08NVQ93NG",
       "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
       "baseline": 415.0,
@@ -106,11 +169,11 @@
       "drop_pct": 35.9
     },
     {
-      "asin": "B09CTV6W8L",
-      "name": "Hola Super Construction Vehicle 6Pcs Assorted, 18+ 3116C",
-      "baseline": 190.0,
-      "price": 123.75,
-      "drop_pct": 34.9
+      "asin": "B0G26Z3VVD",
+      "name": "Men's full-zip hoodie with built-in face mask, White",
+      "baseline": 1299.0,
+      "price": 850.0,
+      "drop_pct": 34.6
     },
     {
       "asin": "B07HKSTC16",
@@ -120,11 +183,18 @@
       "drop_pct": 34.4
     },
     {
-      "asin": "B0C4Z5XC5Z",
-      "name": "Trendyol men's shirt TMNSS20GO0189, buttoned, slim fit, long sleeves, 100% cotton, dark green, size M",
-      "baseline": 505.72,
-      "price": 337.46,
+      "asin": "B0DRPRVPHM",
+      "name": "GB Stroller Qbit+",
+      "baseline": 14992.49,
+      "price": 9997.07,
       "drop_pct": 33.3
+    },
+    {
+      "asin": "B0G6VGLZBS",
+      "name": "Hand Blender 4 in 1, 200W Immersion Blender with Chopper, Whisk and 500ml Beaker, Turbo Variable Speed, Stainless Steel Blades, Detachable Easy-Clean Attachments, KM1092, Black",
+      "baseline": 4178.52,
+      "price": 2800.0,
+      "drop_pct": 33.0
     },
     {
       "asin": "B0C8V1DG8M",
@@ -162,6 +232,13 @@
       "drop_pct": 32.1
     },
     {
+      "asin": "B0CG26X7SX",
+      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
+      "baseline": 4990.0,
+      "price": 3399.95,
+      "drop_pct": 31.9
+    },
+    {
       "asin": "B0DXCLKVBD",
       "name": "Kidilo K868 Baby Stroller | Conveniently Convertible &amp; Foldable with One Hand | 5-Point Safety Belts | BY HAPPY KIDDO Black",
       "baseline": 6097.86,
@@ -176,17 +253,17 @@
       "drop_pct": 31.6
     },
     {
+      "asin": "B0FCCRMJ59",
+      "name": "Kidillo 6521 baby stroller",
+      "baseline": 6872.42,
+      "price": 4742.14,
+      "drop_pct": 31.0
+    },
+    {
       "asin": "B0CMSXCQF6",
       "name": "Premium Folding Arm Stroller by G Baby,black",
       "baseline": 6320.16,
       "price": 4360.91,
-      "drop_pct": 31.0
-    },
-    {
-      "asin": "B0FXH2R824",
-      "name": "Cottonil set of 3 Relax Boxer 0251204 - Multi color - L",
-      "baseline": 444.0,
-      "price": 306.36,
       "drop_pct": 31.0
     },
     {
@@ -195,6 +272,13 @@
       "baseline": 2475.0,
       "price": 1726.37,
       "drop_pct": 30.2
+    },
+    {
+      "asin": "B0B7QMV8PQ",
+      "name": "Umbrella Baby Stroller X5 Black",
+      "baseline": 6712.32,
+      "price": 4697.55,
+      "drop_pct": 30.0
     }
   ],
   "gate_flips_7d": 0,
@@ -202,24 +286,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 525,
+      "light": 408,
       "total": 1250,
-      "rate": 42.0
+      "rate": 32.6
     },
     "1": {
-      "light": 657,
+      "light": 426,
       "total": 1250,
-      "rate": 52.6
+      "rate": 34.1
     },
     "2": {
-      "light": 663,
+      "light": 356,
       "total": 1250,
-      "rate": 53.0
+      "rate": 28.5
     },
     "3": {
-      "light": 549,
+      "light": 536,
       "total": 1250,
-      "rate": 43.9
+      "rate": 42.9
     }
   }
 }
