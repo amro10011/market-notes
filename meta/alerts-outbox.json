@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:00:01.222392+00:00",
+  "updated_at": "2026-12-31T09:30:01.272376+00:00",
   "items": [
     {
       "asin": "B0DT6FLT94",
@@ -7,16 +7,7 @@
       "baseline": 1437.5,
       "price": 295.98,
       "drop_pct": 79.4,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HKSYH7Q3",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt",
-      "baseline": 598.5,
-      "price": 179.9,
-      "drop_pct": 69.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -25,16 +16,7 @@
       "baseline": 3270.28,
       "price": 1442.97,
       "drop_pct": 55.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0BTZ8F768",
-      "name": "Generic Beleco Stroller x7 Wheel Coach Big Hand Trolley (Boarding) Black",
-      "baseline": 6608.48,
-      "price": 2951.78,
-      "drop_pct": 55.3,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -43,25 +25,7 @@
       "baseline": 9099.29,
       "price": 4362.01,
       "drop_pct": 52.1,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0BDSFR4J3",
-      "name": "COOLBABY 3 Wheeled Scooter for Kids Stand & Cruise Child/Toddlers Toy Folding Kick Scooters w/Adjustable Height, Anti Slip Deck, for Boys/Girls 2 12 Year Old, WHD5058-SRK, KICK_SCOOTER",
-      "baseline": 922.69,
-      "price": 445.88,
-      "drop_pct": 51.7,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HJ8VGHZL",
-      "name": "شنطة يد نسائي Trendora بقفل ذهبي",
-      "baseline": 398.7,
-      "price": 199.0,
-      "drop_pct": 50.1,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -70,52 +34,43 @@
       "baseline": 1547.0,
       "price": 825.86,
       "drop_pct": 46.6,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B07NP4TVV6",
-      "name": "ARMAF Club de Nuit Perfume Body Spray for Men - 200 ml",
-      "baseline": 210.0,
-      "price": 120.0,
-      "drop_pct": 42.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0FQ42VBQD",
+      "name": "Elegant and Comfortable Classic Plain Polo Shirt for Young Men — White",
+      "baseline": 599.99,
+      "price": 349.99,
+      "drop_pct": 41.7,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HJW9KVM9",
-      "name": "LC WAIKIKI Crew Neck Printed Men's T-Shirt",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0FDF5T65V",
+      "name": "عربة أطفال خفيفة الوزن قابلة للطي، مقعد دوار، مسند ظهر قابل للتعديل، أبيض وبيج (لون أسود)",
+      "baseline": 4098.25,
+      "price": 2394.31,
+      "drop_pct": 41.6,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0HJWCH544",
-      "name": "LC WAIKIKI Crew Neck Jersey Men's T-Shirt S Green: Buy Online at Best Price in Egypt - Souq is now Amazon.eg",
-      "baseline": 299.25,
-      "price": 179.9,
-      "drop_pct": 39.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0BKZCQKB4",
+      "name": "The Moon Neo Plus lightweight travel stroller, Fire Red",
+      "baseline": 6011.93,
+      "price": 3575.5,
+      "drop_pct": 40.5,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0977KB6X2",
-      "name": "Almas Sainte Valere Woody Eau De Parfum For Men 100Ml",
-      "baseline": 991.8,
-      "price": 600.0,
-      "drop_pct": 39.5,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B08NVQ93NG",
-      "name": "Caesar men's plain hooded sweatshirt with leather details, Blue, 3XL",
-      "baseline": 415.0,
-      "price": 265.93,
-      "drop_pct": 35.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0DF53N3TK",
+      "name": "Kids Scooter - Kids Kick Scooter with Adjustable Height Handlebars | Scooters for Kids with Adjustable Height, Lean to Steer, Extra-Wide Deck, Light Up Wheels for Children",
+      "baseline": 636.65,
+      "price": 402.73,
+      "drop_pct": 36.7,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -124,16 +79,43 @@
       "baseline": 190.0,
       "price": 123.75,
       "drop_pct": 34.9,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B07HKSTC16",
-      "name": "Intex Pink Daisy Flower Mat",
-      "baseline": 1058.49,
-      "price": 694.48,
-      "drop_pct": 34.4,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0C62KN2LY",
+      "name": "HONYLIVO 4 Wheels Foldable Baby Stroller, Lightweight Easy to Fold Up Stroller, High Style for 1-5 Years Old Baby Portable Airplane",
+      "baseline": 6500.0,
+      "price": 4230.44,
+      "drop_pct": 34.9,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0G26Z3VVD",
+      "name": "Men's full-zip hoodie with built-in face mask, White",
+      "baseline": 1299.0,
+      "price": 850.0,
+      "drop_pct": 34.6,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0F85GXN5Q",
+      "name": "Baby Twins Stroller LB100 Twins black",
+      "baseline": 9342.07,
+      "price": 6198.05,
+      "drop_pct": 33.7,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
+      "status": "pending_verify"
+    },
+    {
+      "asin": "B0GCJHY9RH",
+      "name": "Levi's men's short-sleeve pocket T-shirt, pink, XXL",
+      "baseline": 577.82,
+      "price": 382.98,
+      "drop_pct": 33.7,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -142,25 +124,16 @@
       "baseline": 505.72,
       "price": 337.46,
       "drop_pct": 33.3,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0C8V1DG8M",
-      "name": "TEKNUM STROLL-1 Reversible Travel Stroller | Lightweight Design | Push Button Folding | 5 point Harness | Multirecline Seat | Easy Fold | Wide Canopy & Basket | Newborn | 0-4Years | Upto 22kg | Black",
-      "baseline": 8646.77,
-      "price": 5794.29,
-      "drop_pct": 33.0,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0HR9FNP12",
-      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
-      "baseline": 275.0,
-      "price": 185.0,
-      "drop_pct": 32.7,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0DRPRVPHM",
+      "name": "GB Stroller Qbit+",
+      "baseline": 14992.49,
+      "price": 9997.07,
+      "drop_pct": 33.3,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -169,34 +142,16 @@
       "baseline": 3749.0,
       "price": 2533.29,
       "drop_pct": 32.4,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0FKSV2GW2",
-      "name": "Soundcore C50i by Anker, Open-Ear Headphones, Clip-on Earbuds, Ultra-Comfort, FlexiClip Design, 12 mm Drivers for Powerful Bass, AI Clear Calls, 28H Playtime, Secure Fit, Hi-Res, IP55, Bluetooth 6.0",
-      "baseline": 4999.0,
-      "price": 3390.0,
-      "drop_pct": 32.2,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B09V27DY78",
-      "name": "Large 4-inch board game for children aged 3-8, Blue",
-      "baseline": 170.0,
-      "price": 115.37,
-      "drop_pct": 32.1,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0DXCLKVBD",
-      "name": "Kidilo K868 Baby Stroller | Conveniently Convertible &amp; Foldable with One Hand | 5-Point Safety Belts | BY HAPPY KIDDO Black",
-      "baseline": 6097.86,
-      "price": 4159.61,
-      "drop_pct": 31.8,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "asin": "B0CG26X7SX",
+      "name": "Braun 9-in-1 Style Kit 5 MGK5420 Beard, Body, Ear & Nose. With 100-min Runtime, Pouch - Black/Grey",
+      "baseline": 4990.0,
+      "price": 3399.95,
+      "drop_pct": 31.9,
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -205,7 +160,7 @@
       "baseline": 1520.62,
       "price": 1039.53,
       "drop_pct": 31.6,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
@@ -214,25 +169,16 @@
       "baseline": 6320.16,
       "price": 4360.91,
       "drop_pct": 31.0,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     },
     {
-      "asin": "B0FXH2R824",
-      "name": "Cottonil set of 3 Relax Boxer 0251204 - Multi color - L",
-      "baseline": 444.0,
-      "price": 306.36,
+      "asin": "B0FDQX981W",
+      "name": "Petit Bebe Speedy Baby Stroller, Grey",
+      "baseline": 4950.0,
+      "price": 3415.5,
       "drop_pct": 31.0,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
-      "status": "pending_verify"
-    },
-    {
-      "asin": "B0DF71MFX5",
-      "name": "لعبة سيارة بهلوانية رائعة تعمل بريموت كنترول وبعجلات ثمانية الدفع ومستشعر ايماءات للأولاد من سن 8 و7 و13 و14 سنة من نكس بوكس",
-      "baseline": 2475.0,
-      "price": 1726.37,
-      "drop_pct": 30.2,
-      "run_at": "2026-12-30T12:28:07.830450+00:00",
+      "run_at": "2026-12-30T20:38:37.950269+00:00",
       "status": "pending_verify"
     }
   ]
