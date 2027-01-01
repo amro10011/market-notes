@@ -1,19 +1,26 @@
 {
-  "run_at": "2027-01-01T07:19:43.692135+00:00",
+  "run_at": "2027-01-01T23:54:34.276245+00:00",
   "total": 5000,
-  "priced": 263,
-  "blocked": 126,
-  "no_price": 4568,
-  "out_of_stock": 43,
-  "priced_rate": 5.3,
-  "light_pages": 4557,
-  "light_rate": 91.1,
+  "priced": 233,
+  "blocked": 112,
+  "no_price": 4591,
+  "out_of_stock": 64,
+  "priced_rate": 4.7,
+  "light_pages": 4583,
+  "light_rate": 91.7,
   "routes": {
-    "direct": 1484,
-    "proxy": 3516
+    "direct": 1086,
+    "proxy": 3914
   },
   "duration_secs": null,
   "candidates": [
+    {
+      "asin": "B07HKSTC16",
+      "name": "Intex Pink Daisy Flower Mat",
+      "baseline": 1058.49,
+      "price": 625.03,
+      "drop_pct": 41.0
+    },
     {
       "asin": "B0H7XVGRSX",
       "name": "Vacation Antiperspirant Fragrance Free 200 ml",
@@ -22,11 +29,11 @@
       "drop_pct": 38.6
     },
     {
-      "asin": "B0DVT6PQC4",
-      "name": "Levi's Mens Graphic Vintage Fit T-Shirt Modern (pack of 1)",
-      "baseline": 994.93,
-      "price": 664.24,
-      "drop_pct": 33.2
+      "asin": "B0HR9FNP12",
+      "name": "Tangram Magnetic Puzzle, Wooden Pattern Game Book for Kids, IQ Educational Toy, Jigsaw Dissection with Solution, Gifts, Travel Games",
+      "baseline": 275.0,
+      "price": 185.0,
+      "drop_pct": 32.7
     }
   ],
   "gate_flips_7d": 0,
@@ -34,24 +41,24 @@
   "gate_pinned": [],
   "light_by_shard": {
     "0": {
-      "light": 1129,
+      "light": 1146,
       "total": 1250,
-      "rate": 90.3
+      "rate": 91.7
     },
     "1": {
-      "light": 1168,
+      "light": 1154,
       "total": 1250,
-      "rate": 93.4
+      "rate": 92.3
     },
     "2": {
-      "light": 1127,
+      "light": 1148,
       "total": 1250,
-      "rate": 90.2
+      "rate": 91.8
     },
     "3": {
-      "light": 1133,
+      "light": 1135,
       "total": 1250,
-      "rate": 90.6
+      "rate": 90.8
     }
   }
 }
